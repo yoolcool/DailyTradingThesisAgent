@@ -8,15 +8,15 @@
 
 ## 시장 국면 판단
 
-- 최종 판정: 중립-상승 (59점)
-- 전일 대비: 중립에서 중립-상승으로 개선됐다(+15점).
+- 최종 판정: 중립-상승 (58점)
+- 전일 대비: 중립에서 중립-상승으로 개선됐다(+12점).
 - 판정 신뢰도: 높음 (100점) - 핵심 지수와 매크로 데이터가 대부분 직접 수집되어 판정 신뢰도가 높다.
 - 행동 바이어스: 눌림 매수와 돌파 확인 병행
-- 한 줄 결론: S&P 500 중심으로 상승 우위지만, 매크로 점수 51라 추격보다 확인 매수가 낫다.
+- 한 줄 결론: S&P 500 중심으로 상승 우위지만, 매크로 점수 50라 추격보다 확인 매수가 낫다.
 - 기술적 지표: 상승 추세 유지 (63점, 가중치 65%)
 - S&P 500: 68점 | 50일선 아래, 200일선 위, 20일 -3.68%, 60일 -3.00%, 52주 고점 대비 -5.59% -> 기술 점수 68
 - Nasdaq 100: 58점 | 50일선 아래, 200일선 위, 20일 -2.91%, 60일 -6.00%, 52주 고점 대비 -11.96% -> 기술 점수 58
-- 매크로 시황: 매크로 중립 (51점, 가중치 35%)
+- 매크로 시황: 매크로 중립 (50점, 가중치 35%)
 - 매크로 요약: 신용/유동성은 우호적이나 금리, 환율/글로벌 부담이 남아 있다.
 - 금리: 부담 43점 / 금리 부담 / confidence HIGH
   - 주요 근거: US 10Y yield 20일 +3.72%, 5일 +4.70%; US 3M yield 20일 +4.67%, 단기금리 방향 확인; US long-duration bonds 20일 -2.31%, 장기채 가격 기준 할인율 부담 확인
@@ -27,8 +27,8 @@
 - 정책: 중립 50점 / 정책 이벤트 확인 전 중립 / confidence LOW
   - 주요 근거: 정책 톤은 1차 버전에서 일정/이벤트 리스크 기반 중립값으로 반영한다.
   - 확인 사항: FOMC, CPI, PCE, 고용지표 발표 전후에는 매크로 confidence를 보수적으로 해석한다.
-- 신용/유동성: 우호 66점 / 신용/유동성 우호 / confidence HIGH
-  - 주요 근거: High yield credit 20일 -1.54%, 하이일드 위험선호 확인; HYG-LQD 20일 상대강도 -0.08%, 신용위험 선호/회피 확인; VIX 20일 -34.49%, 변동성 부담 확인
+- 신용/유동성: 중립-우호 63점 / 신용/유동성 우호 / confidence HIGH
+  - 주요 근거: High yield credit 20일 -1.54%, 하이일드 위험선호 확인; HYG-LQD 20일 상대강도 -0.08%, 신용위험 선호/회피 확인; VIX 20일 -21.22%, 변동성 부담 확인
   - 확인 사항: 추가 확인 이벤트 없음
 - 환율/글로벌: 부담 43점 / 환율/글로벌 부담 / confidence MEDIUM
   - 주요 근거: US dollar 20일 +3.94%, 달러 강세/약세 확인
@@ -42,7 +42,7 @@
 - US dollar: 43점 | 하락 시 주식 우호; 5일 +1.49%, 20일 +3.94% -> 매크로 점수 43
 - High yield credit: 47점 | 상승 시 주식 우호; 5일 -0.25%, 20일 -1.54% -> 매크로 점수 47
 - Investment grade credit: 50점 | 상승 시 주식 우호; 5일 -1.27%, 20일 -1.46% -> 매크로 점수 50
-- VIX: 100점 | 하락 시 주식 우호; 5일 -31.12%, 20일 -34.49% -> 매크로 점수 100
+- VIX: 96점 | 하락 시 주식 우호; 5일 -15.16%, 20일 -21.22% -> 매크로 점수 96
 - 데이터 커버리지: 기술 2/2, 매크로 10/10
 - 데이터 신뢰도 근거:
   - 직접 지수 데이터: S&P 500, Nasdaq 100
@@ -63,12 +63,12 @@
 
 시장 지배 서사:
 1. 사이버보안 지출 재가속 - 지배 - Amplify Cybersecurity ETF(HACK), First Trust NASDAQ Cybersecurity ETF(CIBR), Zscaler Inc.(ZS), CrowdStrike Holdings Inc.(CRWD) 중심으로 5일 +19.93%, 20일 +16.14% 흐름이 형성됨. 직접 촉매 일부 확인.
-2. AI 인프라 재가속 - 약화 - First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF(GRID), iShares Semiconductor ETF(SOXX), Quanta Services(PWR), Eaton(ETN) 중심으로 5일 +14.94%, 20일 -1.63% 흐름이 형성됨. 뉴스 직접성 제한.
+2. AI 인프라 재가속 - 약화 - First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF(GRID), iShares Semiconductor ETF(SOXX), Quanta Services(PWR), Eaton(ETN) 중심으로 5일 +14.94%, 20일 -1.63% 흐름이 형성됨. 직접 촉매 일부 확인.
 3. Bitcoin Mining 자금 유입 - 약화 - iShares Bitcoin Trust ETF(IBIT), Amplify Transformational Data Sharing ETF(BLOK), Cipher Mining(CIFR), Riot Platforms(RIOT) 중심으로 5일 +11.30%, 20일 -2.75% 흐름이 형성됨. 뉴스 직접성 제한.
 
 트렌드 강도:
 1. 사이버보안 지출 재가속 - TSI 89 - 확인 - 진입품질 관찰
-2. AI 인프라 재가속 - TSI 50 - 약화 - 진입품질 낮음
+2. AI 인프라 재가속 - TSI 51 - 약화 - 진입품질 낮음
 3. Bitcoin Mining 자금 유입 - TSI 35 - 잠복 - 진입품질 낮음
 
 오늘 결론:
@@ -89,7 +89,7 @@ ETF 후보 TOP 5:
 2. Amplify Cybersecurity ETF(HACK) - 사이버보안 지출 재가속 - 자금흐름 예외 조건부
 3. iShares Cybersecurity and Tech ETF(IHAK) - 사이버보안 지출 재가속 - 자금흐름 예외 조건부
 4. First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF(GRID) - AI 인프라 재가속 - 제외
-5. Utilities Select Sector SPDR Fund(XLU) - 전력망/원전/인프라 병목 - 거래량 확인 전 관찰
+5. Utilities Select Sector SPDR Fund(XLU) - 전력망/원전/인프라 병목 - 제외
 
 웹 리포트:
 https://yoolcool.github.io/DailyTradingThesisAgent/
@@ -99,14 +99,14 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 오늘 결론: 조건부 진입
 - 신규 진입 후보: 0개
 - 조건부 진입 후보: 8개
-- 관찰 후보: 118개
+- 관찰 후보: 116개
 - 주요 제한 요인: Entry Quality < 40, RVOL 미달, 뉴스 직접성 부족
 - 주문 판단: 시장가 금지 / 지정가 또는 관찰
 - 실전 판단: 진입 후보는 있으나, 전일 고점 돌파와 거래량 확인 후 선별적으로 접근한다.
 
 ### 후보 제한 요인 집계
 
-- RVOL < 1.00x: 116개
+- RVOL < 1.00x: 114개
 - 거래대금 유동성 낮음: 15개
 - Entry Quality 50~54 near miss: 0개
 - Entry Quality 40~49 관찰: 3개
@@ -122,15 +122,15 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 주문 실행 신뢰도: LOW
 - ETF breadth 신뢰도: LOW
 - 신뢰도 해석: 테마 확산 판단 제한, 거래대금 유동성 낮음 또는 확인 불가, 프리/애프터마켓 확인 불가
-- 리포트 생성 시각: 2026-12-04 07:00 KST
-- 가격 기준 거래일: 2026-12-03 US regular close
-- 뉴스 수집 시각: 2026-12-04 07:00 KST
-- 가장 최근 뉴스 발행 시각: 2026-12-04 06:59 KST
+- 리포트 생성 시각: 2026-12-04 20:28 KST
+- 가격 기준 거래일: 2026-12-04 US regular close
+- 뉴스 수집 시각: 2026-12-04 20:28 KST
+- 가장 최근 뉴스 발행 시각: 2026-12-04 20:26 KST
 - 뉴스 신선도 상태: FRESH
 - 뉴스 소스: Yahoo Finance RSS, MarketWatch RSS, CNBC Markets RSS, SEC EDGAR RSS, Federal Reserve RSS, Finnhub API
 - 뉴스 소스 상태: Yahoo Finance RSS CONNECTED, MarketWatch RSS CONNECTED, CNBC Markets RSS PARTIAL, SEC EDGAR RSS PARTIAL, Federal Reserve RSS CONNECTED, Finnhub API DISABLED
 - 뉴스 신뢰도: MEDIUM
-- 추천 적용 거래일: 2026-12-03 US regular session
+- 추천 적용 거래일: 2026-12-04 US regular session
 - 가격/거래량 데이터 상태: 일부 연결
 - 뉴스 데이터 상태: 일부 연결
 - ETF 구성종목 확산도 상태: 일부 연결
@@ -147,7 +147,7 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 뉴스: 일부 연결
 - ETF 구성종목 확산도: 일부 연결
 - 거래대금 유동성: 일부 연결
-- 생성 시각: 2026년 12월 4일 금요일 AM 7:00
+- 생성 시각: 2026년 12월 4일 금요일 PM 8:28
 - 시장 상태: 중립
 - 오늘 돈의 방향: 사이버보안 개별 종목 흐름이 ETF 대비 강한지 확인 필요
 - 강한 테마 TOP 3: 사이버보안(100), 사이버보안 ETF(98), 전력망 인프라 ETF(69)
@@ -199,7 +199,7 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - reasonConfidence: LOW
 - 근거 ETF: GRID, SOXX, DRAM, SMH
 - 근거 개별 종목: PWR, ETN, MU, VRT, NVDA
-- 돈이 몰리는 이유: AI 인프라 재가속 관련 First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF(GRID), iShares Semiconductor ETF(SOXX), Roundhill Memory ETF(DRAM)와 Quanta Services(PWR), Eaton(ETN), Micron Technology Inc.(MU), Vertiv(VRT)의 5일(+14.94%)·20일(-1.63%) 흐름을 함께 본다. 평균 상대 거래량은 0.78배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.
+- 돈이 몰리는 이유: AI 인프라 재가속 관련 First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF(GRID), iShares Semiconductor ETF(SOXX), Roundhill Memory ETF(DRAM)와 Quanta Services(PWR), Eaton(ETN), Micron Technology Inc.(MU), Vertiv(VRT)의 5일(+14.94%)·20일(-1.63%) 흐름을 함께 본다. 평균 상대 거래량은 0.78배이고, ETF 확산도는 추가 확인이 필요하다. 직접 뉴스/이벤트가 일부 확인된다.
 - 다음 매수 주체: AI 인프라 CAPEX와 데이터센터 병목을 사는 반도체/전력망 ETF 자금과 신고가 모멘텀 추종 자금
 - 가장 좋은 트레이딩 수단: ETF 우선: SMH, SOXX, DRAM / 개별 종목 우선: NVDA, MU, VRT
 - 서사가 깨지는 조건: SMH/SOXX/DRAM 20일선 이탈, 관련 반도체와 전력 인프라 종목 절반 이상 5일선 이탈
@@ -232,7 +232,7 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - reasonConfidence: LOW
 - 근거 ETF: IBIT, BLOK
 - 근거 개별 종목: CIFR, RIOT, MARA
-- 돈이 몰리는 이유: Bitcoin Mining 자금 유입 관련 iShares Bitcoin Trust ETF(IBIT), Amplify Transformational Data Sharing ETF(BLOK)와 Cipher Mining(CIFR), Riot Platforms(RIOT), MARA Holdings(MARA)의 5일(+11.30%)·20일(-2.75%) 흐름을 함께 본다. 평균 상대 거래량은 1.73배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.
+- 돈이 몰리는 이유: Bitcoin Mining 자금 유입 관련 iShares Bitcoin Trust ETF(IBIT), Amplify Transformational Data Sharing ETF(BLOK)와 Cipher Mining(CIFR), Riot Platforms(RIOT), MARA Holdings(MARA)의 5일(+11.30%)·20일(-2.75%) 흐름을 함께 본다. 평균 상대 거래량은 1.74배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.
 - 다음 매수 주체: Bitcoin Mining 자금 유입을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금
 - 가장 좋은 트레이딩 수단: ETF 우선: IBIT, BLOK / 개별 종목 우선: RIOT, MARA, CIFR
 - 서사가 깨지는 조건: IBIT 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈
@@ -266,18 +266,18 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 | 사이버보안 지출 재가속 | 지배 | 100 | MEDIUM | HACK, CIBR, IHAK | ZS, CRWD | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
 | AI 인프라 재가속 | 약화 | 34 | LOW | GRID, SOXX, DRAM | PWR, ETN, MU, VRT | 추격보다 5일선 지지 후 재상승 확인 |
 | Bitcoin Mining 자금 유입 | 약화 | 33 | LOW | IBIT, BLOK | CIFR, RIOT, MARA | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
-| AI 소프트웨어/사이버보안 확산 | 약화 | 30 | LOW | IGV, QQQ, AIQ | ZS, DDOG, PLTR, TEAM | 추격보다 눌림 후 재상승 확인 |
+| 전력망/원전/인프라 병목 | 약화 | 32 | LOW | GRID, XLU, URA | PWR, CEG, ETN, VRT | ETF 확산도와 거래량이 같이 살아날 때만 진입 |
+| AI 소프트웨어/사이버보안 확산 | 약화 | 31 | LOW | IGV, QQQ, AIQ | ZS, DDOG, PLTR, TEAM | 추격보다 눌림 후 재상승 확인 |
 | 방산/안보 프리미엄 | 약화 | 30 | LOW | XAR, SHLD, ITA | NOC, LMT, PLTR, AVAV | 뉴스 촉매가 직접 확인될 때만 추세 추종 |
-| 전력망/원전/인프라 병목 | 약화 | 30 | LOW | GRID, URA, PAVE | PWR, CEG, ETN, VRT | ETF 확산도와 거래량이 같이 살아날 때만 진입 |
-| 반도체 설계/공급망 재가속 | 소멸 | 27 | LOW | SOXX, SOXQ, SMH | MRVL, AVGO, NXPI, AMD | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
+| 반도체 설계/공급망 재가속 | 소멸 | 26 | LOW | SOXX, SOXQ, SMH | MRVL, NXPI, AMD, TSM | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
 | Aerospace & Defense 자금 유입 | 약화 | 23 | LOW | QQQ, SPY, IWM | LMT, RTX, KTOS | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
 | 위험선호 성장주 재진입 | 소멸 | 21 | LOW | QQQ, IPO, ARKK | ARM, TSLA, COIN | 지수 위험선호가 유지될 때만 선별 진입 |
 | Data Storage 자금 유입 | 약화 | 21 | LOW | QQQ, SPY, IWM | STX, WDC | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
 | 반도체 장비 사이클 재평가 | 소멸 | 20 | LOW | SOXX, SOXQ, SMH | LRCX, ASML | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
-| 바이오/헬스케어 촉매 | 약화 | 19 | LOW | QQQ | INSM, REGN, AMGN, GILD | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
+| 바이오/헬스케어 촉매 | 약화 | 20 | LOW | QQQ | INSM, REGN, AMGN, GILD | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
 | 전력 유틸리티 수요 재평가 | 약화 | 18 | LOW | QQQ, SPY, IWM | GEV, ETN, VRT | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
+| 소프트웨어 실적/AI 수익화 | 약화 | 16 | LOW | IGV, QQQ, AIQ | APP, MSFT | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
 | 비트코인/디지털 자산 위험선호 | 소멸 | 16 | LOW | IBIT, BLOK | CIFR, RIOT, MSTR, COIN | 비트코인 베타가 살아날 때만 단기 매매 |
-| 소프트웨어 실적/AI 수익화 | 약화 | 15 | LOW | IGV, QQQ, AIQ | APP, MSFT | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
 | Telecom Services 자금 유입 | 약화 | 15 | LOW | QQQ, SPY, IWM | CHTR, CMCSA | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
 | Staffing & Employment 자금 유입 | 약화 | 10 | LOW | QQQ, SPY, IWM | ADP, PAYX | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
 | Discount Stores 자금 유입 | 약화 | 9 | LOW | QQQ | COST, WMT | 기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입 |
@@ -317,13 +317,13 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 </details>
 
 ### 2. AI 인프라 재가속
-- Trend Strength Index: 50
+- Trend Strength Index: 51
 - 트렌드 상태 라벨: 약화
 - 테마 확산도: 보통
 - ETF 동조성: 강함
 - 거래량 강도: 부족
 - 과열 위험: 낮음 (24)
-- 오늘 진입 품질: 낮음 (26)
+- 오늘 진입 품질: 낮음 (27)
 - 한 줄 판단: AI 인프라 재가속는 관찰 가능한 흐름은 있으나 가격, 거래량, 확산도 중 일부 확인이 더 필요하다.
 - 오늘 접근법: 상승률이 남아 있어도 First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF(GRID)/iShares Semiconductor ETF(SOXX)/Roundhill Memory ETF(DRAM)와 구성 종목 확산도가 회복될 때까지 신규 진입은 낮춘다.
 
@@ -334,7 +334,7 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 거래량 강도: 거래량 강도 3/20. 평균 RVOL 0.78배.
 - ETF 동조성: ETF 동조성 12/15. 관련 ETF VanEck Semiconductor ETF(SMH), iShares Semiconductor ETF(SOXX), Invesco PHLX Semiconductor ETF(SOXQ), Roundhill Memory ETF(DRAM), First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF(GRID), Global X U.S. Infrastructure Development ETF(PAVE), Global X Artificial Intelligence & Technology ETF(AIQ) 흐름을 기준으로 판단.
 - 테마 확산도: 테마 확산도 12/20. 상위 1~2개 쏠림 감점 0점 반영.
-- 뉴스 촉매: 뉴스/촉매 신선도 2/10. HIGH 직접 촉매 0개.
+- 뉴스 촉매: 뉴스/촉매 신선도 3/10. HIGH 직접 촉매 1개.
 - 과열 리스크: 과열 리스크 24/100. 단기 급등, 고점 근접, ETF-개별주 괴리, 쏠림을 함께 반영.
 - 시장 환경: 시장 환경 5/10. QQQ/SPY/IWM 가격 흐름 기반 위험선호 점수.
 
@@ -355,7 +355,7 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 <summary>트렌드 강도 상세 근거 보기</summary>
 
 - 가격 모멘텀: 가격 모멘텀 13/25. 평균 5D +11.30%, 20D -2.75%.
-- 거래량 강도: 거래량 강도 12/20. 평균 RVOL 1.73배.
+- 거래량 강도: 거래량 강도 12/20. 평균 RVOL 1.74배.
 - ETF 동조성: ETF 동조성 0/15. 관련 ETF iShares Bitcoin Trust ETF(IBIT), Amplify Transformational Data Sharing ETF(BLOK) 흐름을 기준으로 판단.
 - 테마 확산도: 테마 확산도 4/20. 상위 1~2개 쏠림 감점 6점 반영.
 - 뉴스 촉매: 뉴스/촉매 신선도 1/10. HIGH 직접 촉매 0개.
@@ -463,34 +463,34 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 트렌드 판단: 시장 위험선호가 약해 시장 환경 비우호 구간이다.
 - moneyFlowScore: 100
 - finalRawScore: 108
-- reasonConfidence: MEDIUM
-- reasonConfidenceExplanation: 직접 촉매 부재 때문에 HIGH가 아니라 MEDIUM으로 제한했다.
-- tieBreakerReason: 최종 원점수 108, 리스크 패널티 -10, 5일 수익률 +21.95%, 상대 거래량 1.93배 순으로 정렬
-- 후보별 시장 해석: 중립 / 제한적 - Entry Quality 19 < 50이나 moneyFlow 100, confidence MEDIUM, RVOL 1.93x로 강한 자금흐름 예외 조건 충족
-- 게이트 사유: Entry Quality 19 < 50이나 moneyFlow 100, confidence MEDIUM, RVOL 1.93x로 강한 자금흐름 예외 조건 충족
+- reasonConfidence: HIGH
+- reasonConfidenceExplanation: 직접 촉매: Yahoo Finance RSS / general_market / under_6h / positive - Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.
+- tieBreakerReason: 최종 원점수 108, 리스크 패널티 -10, 5일 수익률 +21.95%, 상대 거래량 1.94배 순으로 정렬
+- 후보별 시장 해석: 중립 / 제한적 - Entry Quality 19 < 50이나 moneyFlow 100, confidence HIGH, RVOL 1.94x로 강한 자금흐름 예외 조건 충족
+- 게이트 사유: Entry Quality 19 < 50이나 moneyFlow 100, confidence HIGH, RVOL 1.94x로 강한 자금흐름 예외 조건 충족
 - 주문 실행: 시장가 가능
-
-- 왜 돈이 몰리는가: 20일 +27.20%, 5일 +21.95%, 상대 거래량 1.93배로 가격과 거래량이 함께 개선. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: LIQUID
+- 직접 촉매: Yahoo Finance RSS / general_market / under_6h / positive - Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow
+- 왜 돈이 몰리는가: 20일 +27.20%, 5일 +21.95%, 상대 거래량 1.94배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS general_market/under_6h / 유동성: LIQUID
 - 누가 더 비싸게 사줄 수 있는지: 개별 주도주를 따라붙는 단기 모멘텀 자금과 관련 ETF 강세를 확인한 트레이더
 - 진입 조건: 20일선 위 눌림 후 재상승 확인
 - 무효화 조건: 20일선 이탈 또는 상대 거래량 0.8배 이하 둔화
 - todayActionLabel: 자금흐름 예외 조건부
 #### 최근 뉴스/동향 한국어 요약
 
-- 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-- 직접 촉매 판단: Fortinet Inc.에 대해 강한 직접 촉매는 확인되지 않았습니다.
-- 뉴스 1: YouTube to pay $415 million to air the Oscars in a multiyear deal
-  - 내용: Fortinet Inc. 관련 계약/수주 뉴스입니다. 기사 스니펫상 핵심 내용은 YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.입니다.
-  - 투자 의미: 계약/수주 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: 계약/수주의 금액, 기간, 실적 반영 시점
-- 뉴스 2: Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX
-  - 내용: Fortinet Inc. 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.입니다.
-  - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-- 뉴스 3: Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
-  - 내용: Fortinet Inc. 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Tesla and SpaceX are in "heated negotiations" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.입니다.
-  - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
+- 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Why Is Fortinet Stock Surging Today?"입니다.
+- 직접 촉매 판단: Fortinet Inc.에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 "Why Is Fortinet Stock Surging Today?"이며, 가이던스 재료로 봅니다.
+- 뉴스 1: Why Is Fortinet Stock Surging Today?
+  - 내용: Fortinet Inc. 관련 기사는 Why Is Fortinet Stock Surging Today? 이슈를 다루며, 주가 변동률 +1.00%를 핵심 내용으로 봅니다.
+  - 투자 의미: Fortinet Inc.의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+- 뉴스 2: Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow
+  - 내용: Fortinet Inc. 관련 기사는 Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow 이슈를 다루며, 주가 변동률 +220.70%를 핵심 내용으로 봅니다.
+  - 투자 의미: Fortinet Inc.의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+- 뉴스 3: Fortinet Sees AI Security Demand Grow as Supply Lead Times Lengthen
+  - 내용: Fortinet Inc. 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Fortinet (NASDAQ:FTNT) executives said demand for network security remains strong as customers modernize their infrastructure and respond to artificial intelligence-related thre...입니다.
+  - 투자 의미: 단기 혼재 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
+  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
 - 매매 해석: 매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다.
 - 차트: ![FTNT chart](charts/FTNT.png)
 
@@ -499,40 +499,40 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - linkedNarrative: AI 인프라 재가속
 - narrativeStatus: 약화
 - narrativeScore: 34
-- Trend Strength Index: 50
+- Trend Strength Index: 51
 - Exhaustion Risk: 24 (낮음)
 - Entry Quality Score: 42 (관찰)
 - 트렌드 판단: 시장 위험선호가 약해 시장 환경 비우호 구간이다.
 - moneyFlowScore: 85
 - finalRawScore: 85
-- reasonConfidence: MEDIUM
-- reasonConfidenceExplanation: 직접 촉매 부재 때문에 HIGH가 아니라 MEDIUM으로 제한했다.
+- reasonConfidence: HIGH
+- reasonConfidenceExplanation: 직접 촉매: Yahoo Finance RSS / earnings / under_6h / positive - Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.
 - tieBreakerReason: 최종 원점수 85, 리스크 패널티 -6, 5일 수익률 +20.30%, 상대 거래량 1.07배 순으로 정렬
-- 후보별 시장 해석: 중립 / 제한적 - Entry Quality 42 < 50이나 moneyFlow 85, confidence MEDIUM, RVOL 1.07x로 강한 자금흐름 예외 조건 충족
-- 게이트 사유: Entry Quality 42 < 50이나 moneyFlow 85, confidence MEDIUM, RVOL 1.07x로 강한 자금흐름 예외 조건 충족
+- 후보별 시장 해석: 중립 / 제한적 - Entry Quality 42 < 50이나 moneyFlow 85, confidence HIGH, RVOL 1.07x로 강한 자금흐름 예외 조건 충족
+- 게이트 사유: Entry Quality 42 < 50이나 moneyFlow 85, confidence HIGH, RVOL 1.07x로 강한 자금흐름 예외 조건 충족
 - 주문 실행: 시장가 가능
-
-- 왜 돈이 몰리는가: 20일 +17.20%, 5일 +20.30%, 상대 거래량 1.07배로 가격과 거래량이 함께 개선. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: LIQUID
+- 직접 촉매: Yahoo Finance RSS / earnings / under_6h / positive - Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus
+- 왜 돈이 몰리는가: 20일 +17.20%, 5일 +20.30%, 상대 거래량 1.07배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS earnings/under_6h / 유동성: LIQUID
 - 누가 더 비싸게 사줄 수 있는지: 개별 주도주를 따라붙는 단기 모멘텀 자금과 관련 ETF 강세를 확인한 트레이더
 - 진입 조건: 20일선 위 눌림 후 재상승 확인
 - 무효화 조건: 20일선 이탈 또는 상대 거래량 0.8배 이하 둔화
 - todayActionLabel: 자금흐름 예외 조건부
 #### 최근 뉴스/동향 한국어 요약
 
-- 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-- 직접 촉매 판단: Quanta Services에 대해 강한 직접 촉매는 확인되지 않았습니다.
-- 뉴스 1: YouTube to pay $415 million to air the Oscars in a multiyear deal
-  - 내용: Quanta Services 관련 계약/수주 뉴스입니다. 기사 스니펫상 핵심 내용은 YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.입니다.
-  - 투자 의미: 계약/수주 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: 계약/수주의 금액, 기간, 실적 반영 시점
-- 뉴스 2: Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX
-  - 내용: Quanta Services 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.입니다.
-  - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-- 뉴스 3: Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
-  - 내용: Quanta Services 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Tesla and SpaceX are in "heated negotiations" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.입니다.
-  - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
+- 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus"입니다.
+- 직접 촉매 판단: Quanta Services에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 "Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus"이며, 실적 재료로 봅니다.
+- 뉴스 1: Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus
+  - 내용: Quanta Services 관련 기사는 Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus 이슈를 다루며, 주가 변동률 +10.00%, 동반 비교 수치 +9.00%를 핵심 내용으로 봅니다.
+  - 투자 의미: Quanta Services의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+- 뉴스 2: Wall Street Bulls Look Optimistic About Quanta Services (PWR): Should You Buy?
+  - 내용: Quanta Services 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 The average brokerage recommendation (ABR) for Quanta Services (PWR) is equivalent to a Buy.입니다.
+  - 투자 의미: 단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
+  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
+- 뉴스 3: What Sent Quanta Services Stock Higher?
+  - 내용: Quanta Services 관련 기사는 What Sent Quanta Services Stock Higher? 이슈를 다루며, 주가 변동률 +9.00%, 동반 비교 수치 +0.80%를 핵심 내용으로 봅니다.
+  - 투자 의미: Quanta Services의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
 - 매매 해석: 매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다.
 - 차트: ![PWR chart](charts/PWR.png)
 
@@ -561,19 +561,19 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - todayActionLabel: 자금흐름 예외 조건부
 #### 최근 뉴스/동향 한국어 요약
 
-- 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-- 직접 촉매 판단: First Trust NASDAQ Cybersecurity ETF에 대해 강한 직접 촉매는 확인되지 않았습니다.
-- 뉴스 1: AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;
-  - 내용: First Trust NASDAQ Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration입니다.
-  - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-- 뉴스 2: Should you worry about AI cracking the encryption on your bank account? Here&#x2019;s what to know.
-  - 내용: First Trust NASDAQ Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Tech giants are sounding the alarm on cybersecurity.입니다.
-  - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-- 뉴스 3: Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
-  - 내용: First Trust NASDAQ Cybersecurity ETF 관련 시장 일반 뉴스입니다. 현재 방향성은 긍정으로 분류됩니다.
-  - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
+- 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake"입니다.
+- 직접 촉매 판단: First Trust NASDAQ Cybersecurity ETF에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 "Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake"이며, 실적 재료로 봅니다.
+- 뉴스 1: Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake
+  - 내용: First Trust NASDAQ Cybersecurity ETF 관련 기사는 목표가 변화를 다룹니다. 기사 스니펫상 핵심은 Rubrik topped estimates, raised its outlook, and still got hammered on guidance.입니다.
+  - 투자 의미: 애널리스트 상향은 단기 수급에 우호적일 수 있으나, 목표가 변화가 이미 주가에 반영됐는지 확인해야 합니다.
+  - 확인할 점: 매출/마진/가이던스 수치, 컨센서스 대비 차이
+- 뉴스 2: Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look
+  - 내용: First Trust NASDAQ Cybersecurity ETF 관련 기사는 Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look 이슈를 다루며, 주가 변동률 +49.00%, 동반 비교 수치 +55.00%를 핵심 내용으로 봅니다.
+  - 투자 의미: First Trust NASDAQ Cybersecurity ETF의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+- 뉴스 3: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+  - 내용: First Trust NASDAQ Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 For analysts at the firm, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.입니다.
+  - 투자 의미: 단기 혼재 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
   - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
 - 매매 해석: 매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다.
 - 차트: ![CIBR chart](charts/CIBR.png)
@@ -603,8 +603,8 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 사이버보안: PANW, CRWD, FTNT, ZS | 평균 moneyFlowScore 100 | 단일 종목 이벤트보다 테마 단위 자금 흐름이 선명한 구간으로 본다.
 - 사이버보안 ETF: CIBR, HACK, IHAK | 평균 moneyFlowScore 98 | 단일 종목 이벤트보다 테마 단위 자금 흐름이 선명한 구간으로 본다.
 - 전력망 인프라 ETF: GRID | 평균 moneyFlowScore 69 | 추세는 확인되지만 선별 진입이 필요한 중간 강도의 테마로 본다.
+- 전력/유틸리티 ETF: XLU | 평균 moneyFlowScore 60 | 추세는 확인되지만 선별 진입이 필요한 중간 강도의 테마로 본다.
 - AI 반도체 ETF: SMH, SOXX, SOXQ | 평균 moneyFlowScore 36 | 관심은 유지하되 우선순위는 낮추고 추가 거래량 확인을 기다린다.
-- 전력/유틸리티 ETF: XLU | 평균 moneyFlowScore 36 | 관심은 유지하되 우선순위는 낮추고 추가 거래량 확인을 기다린다.
 - 기술 기타: INTC, CSCO, TXN, QCOM, ADI, NXPI, MPWR, MCHP | 평균 moneyFlowScore 34 | 관심은 유지하되 우선순위는 낮추고 추가 거래량 확인을 기다린다.
 
 ## 1. ETF 트레이딩 보고서
@@ -648,19 +648,19 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - whyThisCouldTradeHigher: 52주 고점 부근이라 돌파가 확인되면 신고가 추종 매수가 붙을 수 있음
 #### 최근 뉴스/동향 한국어 요약
 
-- 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-- 직접 촉매 판단: First Trust NASDAQ Cybersecurity ETF에 대해 강한 직접 촉매는 확인되지 않았습니다.
-- 뉴스 1: AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;
-  - 내용: First Trust NASDAQ Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration입니다.
-  - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-- 뉴스 2: Should you worry about AI cracking the encryption on your bank account? Here&#x2019;s what to know.
-  - 내용: First Trust NASDAQ Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Tech giants are sounding the alarm on cybersecurity.입니다.
-  - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-- 뉴스 3: Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
-  - 내용: First Trust NASDAQ Cybersecurity ETF 관련 시장 일반 뉴스입니다. 현재 방향성은 긍정으로 분류됩니다.
-  - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
+- 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake"입니다.
+- 직접 촉매 판단: First Trust NASDAQ Cybersecurity ETF에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 "Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake"이며, 실적 재료로 봅니다.
+- 뉴스 1: Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake
+  - 내용: First Trust NASDAQ Cybersecurity ETF 관련 기사는 목표가 변화를 다룹니다. 기사 스니펫상 핵심은 Rubrik topped estimates, raised its outlook, and still got hammered on guidance.입니다.
+  - 투자 의미: 애널리스트 상향은 단기 수급에 우호적일 수 있으나, 목표가 변화가 이미 주가에 반영됐는지 확인해야 합니다.
+  - 확인할 점: 매출/마진/가이던스 수치, 컨센서스 대비 차이
+- 뉴스 2: Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look
+  - 내용: First Trust NASDAQ Cybersecurity ETF 관련 기사는 Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look 이슈를 다루며, 주가 변동률 +49.00%, 동반 비교 수치 +55.00%를 핵심 내용으로 봅니다.
+  - 투자 의미: First Trust NASDAQ Cybersecurity ETF의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+- 뉴스 3: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+  - 내용: First Trust NASDAQ Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 For analysts at the firm, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.입니다.
+  - 투자 의미: 단기 혼재 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
   - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
 - 매매 해석: 매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다.
 - 진입 조건: 전일 고점 돌파와 5일선 유지 확인
@@ -722,12 +722,12 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
   - 중요 공시 수: 0
   - 직접 촉매: Yahoo Finance RSS / earnings / under_72h / positive - Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake
   - 보조 뉴스: MarketWatch RSS sector_theme / general_market / under_6h
-  - 뉴스 수집 시각: 2026-12-04 07:00 KST
-  - 가장 최근 뉴스 발행 시각: 2026-12-04 06:39 KST
+  - 뉴스 수집 시각: 2026-12-04 20:28 KST
+  - 가장 최근 뉴스 발행 시각: 2026-12-04 20:26 KST
   - 뉴스 신선도 상태: FRESH
   - 뉴스 이후 가격 반응: 긍정
   - 가격 반응 점수 제한: 뉴스 이후 가격 반응과 점수 제한 특이사항 없음
-  - 핵심 뉴스 요약: Anthropic shares reach a new high as cybersecurity fears spike
+  - 핵심 뉴스 요약: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
   - 원점수/상한 점수: +25 / +12
   - 점수 반영: +12
   - 주의: CNBC Markets RSS: HTTP 403 from https://www.cnbc.com/id/100003114/device/rss/rss.html; SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
@@ -745,36 +745,36 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 거래대금 유동성:
   - 데이터 상태: 일부 연결
   - 거래대금 기준 유동성: ACCEPTABLE
-  - 거래대금: $747,763,434
-  - 평균 거래대금: $299,323,686
+  - 거래대금: $748,735,288
+  - 평균 거래대금: $299,372,301
   - 주문 영향: 지정가 권장
   - 매매 영향: 거래대금은 허용 가능하나 지정가를 우선한다
 - reasonConfidence 근거: 가격/거래량, 뉴스, 거래대금 유동성, 관련 ETF 상대강도은 확인됐지만 일부 보조 데이터가 미연결 또는 fallback이라 중간으로 제한한다.
 - 후보 선정 후 뉴스/동향 재확인:
   - 재확인 상태: 일부 연결
-  - 재확인 시각: 2026-12-04 07:00 KST
-  - 최근 발행 시각: 2026-12-04 06:59 KST
+  - 재확인 시각: 2026-12-04 20:28 KST
+  - 최근 발행 시각: 2026-12-04 20:26 KST
   - 신선도: FRESH
-  - 출처: CNBC Markets RSS, MarketWatch RSS
-  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS FAILED; Finnhub API DISABLED
-  - 한국어 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-  - 직접 촉매: 없음
-  - 한국어 뉴스 요약 1: AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;
-    - 내용: First Trust NASDAQ Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration입니다.
-    - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
+  - 출처: MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS
+  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS FAILED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
+  - 한국어 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake"입니다.
+  - 직접 촉매: Yahoo Finance RSS / earnings / under_72h - Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake
+  - 한국어 뉴스 요약 1: Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake
+    - 내용: First Trust NASDAQ Cybersecurity ETF 관련 기사는 목표가 변화를 다룹니다. 기사 스니펫상 핵심은 Rubrik topped estimates, raised its outlook, and still got hammered on guidance.입니다.
+    - 투자 의미: 애널리스트 상향은 단기 수급에 우호적일 수 있으나, 목표가 변화가 이미 주가에 반영됐는지 확인해야 합니다.
+    - 확인할 점: 매출/마진/가이던스 수치, 컨센서스 대비 차이
+  - 한국어 뉴스 요약 2: Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look
+    - 내용: First Trust NASDAQ Cybersecurity ETF 관련 기사는 Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look 이슈를 다루며, 주가 변동률 +49.00%, 동반 비교 수치 +55.00%를 핵심 내용으로 봅니다.
+    - 투자 의미: First Trust NASDAQ Cybersecurity ETF의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+    - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+  - 한국어 뉴스 요약 3: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+    - 내용: First Trust NASDAQ Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 For analysts at the firm, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.입니다.
+    - 투자 의미: 단기 혼재 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
     - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-  - 한국어 뉴스 요약 2: Should you worry about AI cracking the encryption on your bank account? Here&#x2019;s what to know.
-    - 내용: First Trust NASDAQ Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Tech giants are sounding the alarm on cybersecurity.입니다.
-    - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-    - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-  - 한국어 뉴스 요약 3: Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
-    - 내용: First Trust NASDAQ Cybersecurity ETF 관련 시장 일반 뉴스입니다. 현재 방향성은 긍정으로 분류됩니다.
-    - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-    - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-  - 원문 헤드라인 1: CNBC Markets RSS / general_market / under_6h / positive - AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;
-  - 원문 헤드라인 2: MarketWatch RSS / general_market / under_6h / positive - Should you worry about AI cracking the encryption on your bank account? Here&#x2019;s what to know.
-  - 원문 헤드라인 3: CNBC Markets RSS / general_market / under_6h / positive - Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
-  - 주의: SEC EDGAR RSS: no matching RSS items; Federal Reserve RSS: HTTP 404 from https://www.federalreserve.gov/feeds/press_all.xml; Finnhub API: FINNHUB_API_KEY not configured
+  - 원문 헤드라인 1: Yahoo Finance RSS / earnings / under_72h / positive - Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake
+  - 원문 헤드라인 2: Yahoo Finance RSS / general_market / stale / positive - Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look
+  - 원문 헤드라인 3: MarketWatch RSS / general_market / under_6h / mixed - Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+  - 주의: CNBC Markets RSS: HTTP 403 from https://www.cnbc.com/id/100003114/device/rss/rss.html; SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - 차트 요약: 최근 20거래일 기준 5일선이 20일선 위에 있음
 - 기준일 2026-12-03 | 종가 $110.74 | 1일 +8.33% | 5일 +16.78% | 20일 +13.74% | 상대 거래량 2.50배 | 52주 고점 대비 -1.56% | 데이터 소스: yfinance
 
@@ -790,7 +790,7 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - narrativeScore: 100
 - moneyFlowScore: 100
 - finalRawScore: 105
-- tieBreakerReason: 최종 원점수 105, 리스크 패널티 -10, 5일 수익률 +17.43%, 상대 거래량 2.46배 순으로 정렬
+- tieBreakerReason: 최종 원점수 105, 리스크 패널티 -10, 5일 수익률 +17.43%, 상대 거래량 2.47배 순으로 정렬
 - 과열 리스크: 높음
 - reasonConfidence: MEDIUM
 - reasonConfidenceExplanation: ETF 확산도 제한 때문에 HIGH가 아니라 MEDIUM으로 제한했다.
@@ -802,27 +802,27 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 1일 수익률: +9.84%
 - 5일 수익률: +17.43%
 - 20일 수익률: +18.18%
-- 상대 거래량: 2.46배
-- 52주 고점 대비 위치: -1.26%
-- whyMoneyIsFlowing: 20일 +18.18%, 5일 +17.43%, 상대 거래량 2.46배로 가격과 거래량이 함께 개선. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: ACCEPTABLE
+- 상대 거래량: 2.47배
+- 52주 고점 대비 위치: -1.27%
+- whyMoneyIsFlowing: 20일 +18.18%, 5일 +17.43%, 상대 거래량 2.47배로 가격과 거래량이 함께 개선. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: ACCEPTABLE
 - likelyNextBuyer: 섹터 베타를 노리는 단기 모멘텀 자금과 리밸런싱 자금
 - whyThisCouldTradeHigher: 52주 고점 부근이라 돌파가 확인되면 신고가 추종 매수가 붙을 수 있음
 #### 최근 뉴스/동향 한국어 요약
 
-- 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-- 직접 촉매 판단: Amplify Cybersecurity ETF에 대해 강한 직접 촉매는 확인되지 않았습니다.
-- 뉴스 1: AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;
-  - 내용: Amplify Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration입니다.
-  - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-- 뉴스 2: Should you worry about AI cracking the encryption on your bank account? Here&#x2019;s what to know.
-  - 내용: Amplify Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Tech giants are sounding the alarm on cybersecurity.입니다.
-  - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-- 뉴스 3: Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
-  - 내용: Amplify Cybersecurity ETF 관련 시장 일반 뉴스입니다. 현재 방향성은 긍정으로 분류됩니다.
-  - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
+- 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look"입니다.
+- 직접 촉매 판단: Amplify Cybersecurity ETF에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 "Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look"이며, 시장 일반 재료로 봅니다.
+- 뉴스 1: Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look
+  - 내용: Amplify Cybersecurity ETF 관련 기사는 Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look 이슈를 다루며, 주가 변동률 +49.00%, 동반 비교 수치 +55.00%를 핵심 내용으로 봅니다.
+  - 투자 의미: Amplify Cybersecurity ETF의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+- 뉴스 2: SentinelOne’s Well-Timed Earnings Beat Is Wowing Cybersecurity Stock Watchers
+  - 내용: Amplify Cybersecurity ETF의 실적 또는 가이던스 관련 뉴스입니다. 긍정 재료로 분류됩니다.
+  - 투자 의미: 실적/가이던스 재료는 다음 분기 기대치 변화로 이어질 수 있어 컨센서스 변화와 주가 반응 지속성을 함께 봅니다.
+  - 확인할 점: 매출/마진/가이던스 수치, 컨센서스 대비 차이
+- 뉴스 3: 3 ETFs For Owning Palo Alto Networks Without The Same Bet
+  - 내용: Amplify Cybersecurity ETF 관련 기사는 3 ETFs For Owning Palo Alto Networks Without The Same Bet 이슈를 다루며, 주가 변동률 +3.70%, 동반 비교 수치 +11.70%를 핵심 내용으로 봅니다.
+  - 투자 의미: Amplify Cybersecurity ETF의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
 - 매매 해석: 매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다.
 - 진입 조건: 전일 고점 돌파와 5일선 유지 확인
 - 무효화 조건: 20일선 이탈 또는 상대 거래량 0.8배 이하 둔화
@@ -875,20 +875,20 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
   - 관련 ETF 상대강도: 사용
 - 뉴스 확인:
   - 최근 뉴스 상태: 일부 연결
-  - 뉴스 소스: CNBC Markets RSS, MarketWatch RSS
+  - 뉴스 소스: MarketWatch RSS, CNBC Markets RSS
   - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
-  - 긍정/중립/부정: 12/4/0
+  - 긍정/중립/부정: 14/2/0
   - 직접성/방향성/신선도: 2/1/4
-  - 강한 촉매 수: 3
+  - 강한 촉매 수: 2
   - 중요 공시 수: 0
   - 직접 촉매: 없음
-  - 보조 뉴스: CNBC Markets RSS sector_theme / general_market / under_6h
-  - 뉴스 수집 시각: 2026-12-04 07:00 KST
-  - 가장 최근 뉴스 발행 시각: 2026-12-04 06:59 KST
+  - 보조 뉴스: MarketWatch RSS sector_theme / general_market / under_6h
+  - 뉴스 수집 시각: 2026-12-04 20:28 KST
+  - 가장 최근 뉴스 발행 시각: 2026-12-04 20:26 KST
   - 뉴스 신선도 상태: FRESH
   - 뉴스 이후 가격 반응: 긍정
   - 가격 반응 점수 제한: 뉴스 이후 가격 반응과 점수 제한 특이사항 없음
-  - 핵심 뉴스 요약: Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up
+  - 핵심 뉴스 요약: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
   - 원점수/상한 점수: +25 / +12
   - 점수 반영: +12
   - 주의: SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
@@ -906,38 +906,38 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 거래대금 유동성:
   - 데이터 상태: 일부 연결
   - 거래대금 기준 유동성: ACCEPTABLE
-  - 거래대금: $208,057,494
-  - 평균 거래대금: $84,459,705
+  - 거래대금: $208,620,328
+  - 평균 거래대금: $84,487,981
   - 주문 영향: 지정가 권장
   - 매매 영향: 거래대금은 허용 가능하나 지정가를 우선한다
 - reasonConfidence 근거: 가격/거래량, 뉴스, 거래대금 유동성, 관련 ETF 상대강도은 확인됐지만 일부 보조 데이터가 미연결 또는 fallback이라 중간으로 제한한다.
 - 후보 선정 후 뉴스/동향 재확인:
   - 재확인 상태: 일부 연결
-  - 재확인 시각: 2026-12-04 07:00 KST
-  - 최근 발행 시각: 2026-12-04 06:59 KST
+  - 재확인 시각: 2026-12-04 20:28 KST
+  - 최근 발행 시각: 2026-12-04 20:26 KST
   - 신선도: FRESH
-  - 출처: CNBC Markets RSS, MarketWatch RSS
-  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS FAILED; Federal Reserve RSS FAILED; Finnhub API DISABLED
-  - 한국어 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-  - 직접 촉매: 없음
-  - 한국어 뉴스 요약 1: AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;
-    - 내용: Amplify Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration입니다.
-    - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-    - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-  - 한국어 뉴스 요약 2: Should you worry about AI cracking the encryption on your bank account? Here&#x2019;s what to know.
-    - 내용: Amplify Cybersecurity ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Tech giants are sounding the alarm on cybersecurity.입니다.
-    - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-    - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-  - 한국어 뉴스 요약 3: Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
-    - 내용: Amplify Cybersecurity ETF 관련 시장 일반 뉴스입니다. 현재 방향성은 긍정으로 분류됩니다.
-    - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-    - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-  - 원문 헤드라인 1: CNBC Markets RSS / general_market / under_6h / positive - AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;
-  - 원문 헤드라인 2: MarketWatch RSS / general_market / under_6h / positive - Should you worry about AI cracking the encryption on your bank account? Here&#x2019;s what to know.
-  - 원문 헤드라인 3: CNBC Markets RSS / general_market / under_6h / positive - Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
-  - 주의: SEC EDGAR RSS: This operation was aborted; Federal Reserve RSS: HTTP 404 from https://www.federalreserve.gov/feeds/press_all.xml; Finnhub API: FINNHUB_API_KEY not configured
+  - 출처: MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS
+  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS FAILED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
+  - 한국어 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look"입니다.
+  - 직접 촉매: Yahoo Finance RSS / general_market / stale - Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look
+  - 한국어 뉴스 요약 1: Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look
+    - 내용: Amplify Cybersecurity ETF 관련 기사는 Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look 이슈를 다루며, 주가 변동률 +49.00%, 동반 비교 수치 +55.00%를 핵심 내용으로 봅니다.
+    - 투자 의미: Amplify Cybersecurity ETF의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+    - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+  - 한국어 뉴스 요약 2: SentinelOne’s Well-Timed Earnings Beat Is Wowing Cybersecurity Stock Watchers
+    - 내용: Amplify Cybersecurity ETF의 실적 또는 가이던스 관련 뉴스입니다. 긍정 재료로 분류됩니다.
+    - 투자 의미: 실적/가이던스 재료는 다음 분기 기대치 변화로 이어질 수 있어 컨센서스 변화와 주가 반응 지속성을 함께 봅니다.
+    - 확인할 점: 매출/마진/가이던스 수치, 컨센서스 대비 차이
+  - 한국어 뉴스 요약 3: 3 ETFs For Owning Palo Alto Networks Without The Same Bet
+    - 내용: Amplify Cybersecurity ETF 관련 기사는 3 ETFs For Owning Palo Alto Networks Without The Same Bet 이슈를 다루며, 주가 변동률 +3.70%, 동반 비교 수치 +11.70%를 핵심 내용으로 봅니다.
+    - 투자 의미: Amplify Cybersecurity ETF의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+    - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+  - 원문 헤드라인 1: Yahoo Finance RSS / general_market / stale / positive - Recent Tech Outages Put Cybersecurity Back in Focus—3 ETFs Worth a Closer Look
+  - 원문 헤드라인 2: Yahoo Finance RSS / earnings / under_24h / positive - SentinelOne’s Well-Timed Earnings Beat Is Wowing Cybersecurity Stock Watchers
+  - 원문 헤드라인 3: Yahoo Finance RSS / mna / stale / mixed - 3 ETFs For Owning Palo Alto Networks Without The Same Bet
+  - 주의: CNBC Markets RSS: HTTP 403 from https://www.cnbc.com/id/100003114/device/rss/rss.html; SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - 차트 요약: 최근 20거래일 기준 5일선이 20일선 위에 있음
-- 기준일 2026-12-03 | 종가 $141.38 | 1일 +9.84% | 5일 +17.43% | 20일 +18.18% | 상대 거래량 2.46배 | 52주 고점 대비 -1.26% | 데이터 소스: yfinance
+- 기준일 2026-12-03 | 종가 $141.38 | 1일 +9.84% | 5일 +17.43% | 20일 +18.18% | 상대 거래량 2.47배 | 52주 고점 대비 -1.27% | 데이터 소스: yfinance
 
 </details>
 
@@ -965,23 +965,23 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 20일 수익률: +18.57%
 - 상대 거래량: 2.54배
 - 52주 고점 대비 위치: -1.06%
-- whyMoneyIsFlowing: 20일 +18.57%, 5일 +16.82%, 상대 거래량 2.54배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS analyst_upgrade/under_6h
+- whyMoneyIsFlowing: 20일 +18.57%, 5일 +16.82%, 상대 거래량 2.54배로 가격과 거래량이 함께 개선. 뉴스: MarketWatch RSS general_market/under_6h
 - likelyNextBuyer: 섹터 베타를 노리는 단기 모멘텀 자금과 리밸런싱 자금
 - whyThisCouldTradeHigher: 52주 고점 부근이라 돌파가 확인되면 신고가 추종 매수가 붙을 수 있음
 #### 최근 뉴스/동향 한국어 요약
 
-- 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-- 직접 촉매 판단: iShares Cybersecurity and Tech ETF에 대해 강한 직접 촉매는 확인되지 않았습니다.
-- 뉴스 1: YouTube to pay $415 million to air the Oscars in a multiyear deal
-  - 내용: iShares Cybersecurity and Tech ETF 관련 계약/수주 뉴스입니다. 기사 스니펫상 핵심 내용은 YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.입니다.
-  - 투자 의미: 계약/수주 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: 계약/수주의 금액, 기간, 실적 반영 시점
-- 뉴스 2: Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
-  - 내용: iShares Cybersecurity and Tech ETF 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Tesla and SpaceX are in "heated negotiations" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.입니다.
+- 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "3 Funds With Software Exposure As Post Quantum Encryption Looms"입니다.
+- 직접 촉매 판단: iShares Cybersecurity and Tech ETF에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 "3 Funds With Software Exposure As Post Quantum Encryption Looms"이며, 애널리스트 상향 재료로 봅니다.
+- 뉴스 1: 3 Funds With Software Exposure As Post Quantum Encryption Looms
+  - 내용: iShares Cybersecurity and Tech ETF 관련 애널리스트 상향 뉴스입니다. 기사 스니펫상 핵심 내용은 Funds built around software, cybersecurity and tech often look interchangeable from their tickers.입니다.
+  - 투자 의미: 애널리스트 상향은 단기 수급에 우호적일 수 있으나, 목표가 변화가 이미 주가에 반영됐는지 확인해야 합니다.
+  - 확인할 점: 상향 기관, 목표가 변화폭, 같은 섹터 동반 반응
+- 뉴스 2: Tesla&#x2019;s annual meeting covers everything under the sun &#x2014; except what investors care about most
+  - 내용: iShares Cybersecurity and Tech ETF 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Elon Musk discusses robot hands, &#x201c;magic cats&#x201d; and the Cybercab, but the company doesn&#x2019;t share much new detail on SpaceX merger prospects.입니다.
   - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
   - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-- 뉴스 3: Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up
-  - 내용: iShares Cybersecurity and Tech ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.입니다.
+- 뉴스 3: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+  - 내용: iShares Cybersecurity and Tech ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 For analysts at the firm, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.입니다.
   - 투자 의미: 단기 혼재 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
   - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
 - 매매 해석: 매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다.
@@ -1037,23 +1037,23 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
   - 관련 ETF 상대강도: 사용
 - 뉴스 확인:
   - 최근 뉴스 상태: 일부 연결
-  - 뉴스 소스: MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS
-  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS FAILED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
-  - 긍정/중립/부정: 7/9/0
-  - 직접성/방향성/신선도: 4/1/4
-  - 강한 촉매 수: 1
+  - 뉴스 소스: MarketWatch RSS, CNBC Markets RSS
+  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
+  - 긍정/중립/부정: 14/2/0
+  - 직접성/방향성/신선도: 2/1/4
+  - 강한 촉매 수: 2
   - 중요 공시 수: 0
-  - 직접 촉매: Yahoo Finance RSS / analyst_upgrade / under_6h / positive - 3 Funds With Software Exposure As Post Quantum Encryption Looms
+  - 직접 촉매: 없음
   - 보조 뉴스: MarketWatch RSS sector_theme / general_market / under_6h
-  - 뉴스 수집 시각: 2026-12-04 07:00 KST
-  - 가장 최근 뉴스 발행 시각: 2026-12-04 06:39 KST
+  - 뉴스 수집 시각: 2026-12-04 20:28 KST
+  - 가장 최근 뉴스 발행 시각: 2026-12-04 20:26 KST
   - 뉴스 신선도 상태: FRESH
   - 뉴스 이후 가격 반응: 긍정
   - 가격 반응 점수 제한: 뉴스 이후 가격 반응과 점수 제한 특이사항 없음
-  - 핵심 뉴스 요약: Anthropic shares reach a new high as cybersecurity fears spike
-  - 원점수/상한 점수: +20 / +12
+  - 핵심 뉴스 요약: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+  - 원점수/상한 점수: +25 / +12
   - 점수 반영: +12
-  - 주의: CNBC Markets RSS: HTTP 403 from https://www.cnbc.com/id/100003114/device/rss/rss.html; SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
+  - 주의: SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - ETF 구성종목 확산도:
   - 구성종목 데이터 상태: 미연결
   - 샘플 수: 0/0
@@ -1068,36 +1068,36 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 거래대금 유동성:
   - 데이터 상태: 일부 연결
   - 거래대금 기준 유동성: LOW
-  - 거래대금: $73,025,971
-  - 평균 거래대금: $28,777,322
+  - 거래대금: $73,138,680
+  - 평균 거래대금: $28,782,971
   - 주문 영향: 추격 금지
   - 매매 영향: 유동성 부족으로 추격 금지 또는 우선순위 하향
 - reasonConfidence 근거: 가격/거래량, 뉴스, 거래대금 유동성, 관련 ETF 상대강도은 확인됐지만 일부 보조 데이터가 미연결 또는 fallback이라 중간으로 제한한다.
 - 후보 선정 후 뉴스/동향 재확인:
   - 재확인 상태: 일부 연결
-  - 재확인 시각: 2026-12-04 07:00 KST
-  - 최근 발행 시각: 2026-12-04 06:59 KST
+  - 재확인 시각: 2026-12-04 20:28 KST
+  - 최근 발행 시각: 2026-12-04 20:26 KST
   - 신선도: FRESH
-  - 출처: CNBC Markets RSS, MarketWatch RSS
-  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS FAILED; Finnhub API DISABLED
-  - 한국어 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-  - 직접 촉매: 없음
-  - 한국어 뉴스 요약 1: YouTube to pay $415 million to air the Oscars in a multiyear deal
-    - 내용: iShares Cybersecurity and Tech ETF 관련 계약/수주 뉴스입니다. 기사 스니펫상 핵심 내용은 YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.입니다.
-    - 투자 의미: 계약/수주 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-    - 확인할 점: 계약/수주의 금액, 기간, 실적 반영 시점
-  - 한국어 뉴스 요약 2: Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
-    - 내용: iShares Cybersecurity and Tech ETF 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Tesla and SpaceX are in "heated negotiations" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.입니다.
+  - 출처: MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS
+  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS FAILED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
+  - 한국어 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "3 Funds With Software Exposure As Post Quantum Encryption Looms"입니다.
+  - 직접 촉매: Yahoo Finance RSS / analyst_upgrade / under_24h - 3 Funds With Software Exposure As Post Quantum Encryption Looms
+  - 한국어 뉴스 요약 1: 3 Funds With Software Exposure As Post Quantum Encryption Looms
+    - 내용: iShares Cybersecurity and Tech ETF 관련 애널리스트 상향 뉴스입니다. 기사 스니펫상 핵심 내용은 Funds built around software, cybersecurity and tech often look interchangeable from their tickers.입니다.
+    - 투자 의미: 애널리스트 상향은 단기 수급에 우호적일 수 있으나, 목표가 변화가 이미 주가에 반영됐는지 확인해야 합니다.
+    - 확인할 점: 상향 기관, 목표가 변화폭, 같은 섹터 동반 반응
+  - 한국어 뉴스 요약 2: Tesla&#x2019;s annual meeting covers everything under the sun &#x2014; except what investors care about most
+    - 내용: iShares Cybersecurity and Tech ETF 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Elon Musk discusses robot hands, &#x201c;magic cats&#x201d; and the Cybercab, but the company doesn&#x2019;t share much new detail on SpaceX merger prospects.입니다.
     - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
     - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-  - 한국어 뉴스 요약 3: Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up
-    - 내용: iShares Cybersecurity and Tech ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.입니다.
+  - 한국어 뉴스 요약 3: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+    - 내용: iShares Cybersecurity and Tech ETF 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 For analysts at the firm, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.입니다.
     - 투자 의미: 단기 혼재 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
     - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-  - 원문 헤드라인 1: CNBC Markets RSS / contract / under_6h / positive - YouTube to pay $415 million to air the Oscars in a multiyear deal
-  - 원문 헤드라인 2: CNBC Markets RSS / mna / under_6h / positive - Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
-  - 원문 헤드라인 3: CNBC Markets RSS / general_market / under_6h / mixed - Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up
-  - 주의: SEC EDGAR RSS: no matching RSS items; Federal Reserve RSS: HTTP 404 from https://www.federalreserve.gov/feeds/press_all.xml; Finnhub API: FINNHUB_API_KEY not configured
+  - 원문 헤드라인 1: Yahoo Finance RSS / analyst_upgrade / under_24h / positive - 3 Funds With Software Exposure As Post Quantum Encryption Looms
+  - 원문 헤드라인 2: MarketWatch RSS / mna / under_24h / positive - Tesla&#x2019;s annual meeting covers everything under the sun &#x2014; except what investors care about most
+  - 원문 헤드라인 3: MarketWatch RSS / general_market / under_6h / mixed - Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+  - 주의: CNBC Markets RSS: HTTP 403 from https://www.cnbc.com/id/100003114/device/rss/rss.html; SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - 차트 요약: 최근 20거래일 기준 5일선이 20일선 위에 있음
 - 기준일 2026-12-03 | 종가 $84.3 | 1일 +9.47% | 5일 +16.82% | 20일 +18.57% | 상대 거래량 2.54배 | 52주 고점 대비 -1.06% | 데이터 소스: yfinance
 
@@ -1127,7 +1127,7 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 20일 수익률: +1.50%
 - 상대 거래량: 1.94배
 - 52주 고점 대비 위치: -17.66%
-- whyMoneyIsFlowing: 20일 +1.50%, 5일 +9.77%, 상대 거래량 1.94배로 가격과 거래량이 함께 개선. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: ACCEPTABLE
+- whyMoneyIsFlowing: 20일 +1.50%, 5일 +9.77%, 상대 거래량 1.94배로 가격과 거래량이 함께 개선. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: ACCEPTABLE
 - likelyNextBuyer: 섹터 베타를 노리는 단기 모멘텀 자금과 리밸런싱 자금
 - whyThisCouldTradeHigher: 단기 추세가 유지되고 거래량이 1.0배 이상이면 눌림 이후 재상승을 시도할 수 있음
 #### 최근 뉴스/동향 한국어 요약
@@ -1182,23 +1182,23 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
   - 관련 ETF 상대강도: 사용
 - 뉴스 확인:
   - 최근 뉴스 상태: 일부 연결
-  - 뉴스 소스: CNBC Markets RSS, MarketWatch RSS
-  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
-  - 긍정/중립/부정: 12/4/0
+  - 뉴스 소스: MarketWatch RSS, Federal Reserve RSS, Yahoo Finance RSS
+  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS FAILED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
+  - 긍정/중립/부정: 7/9/0
   - 직접성/방향성/신선도: 2/1/4
-  - 강한 촉매 수: 3
+  - 강한 촉매 수: 1
   - 중요 공시 수: 0
   - 직접 촉매: 없음
-  - 보조 뉴스: CNBC Markets RSS sector_theme / general_market / under_6h
-  - 뉴스 수집 시각: 2026-12-04 07:00 KST
-  - 가장 최근 뉴스 발행 시각: 2026-12-04 06:59 KST
+  - 보조 뉴스: MarketWatch RSS sector_theme / general_market / under_6h
+  - 뉴스 수집 시각: 2026-12-04 20:28 KST
+  - 가장 최근 뉴스 발행 시각: 2026-12-04 20:26 KST
   - 뉴스 신선도 상태: FRESH
   - 뉴스 이후 가격 반응: 긍정
   - 가격 반응 점수 제한: 뉴스 이후 가격 반응과 점수 제한 특이사항 없음
-  - 핵심 뉴스 요약: Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up
-  - 원점수/상한 점수: +25 / +12
+  - 핵심 뉴스 요약: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+  - 원점수/상한 점수: +18 / +12
   - 점수 반영: +12
-  - 주의: SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
+  - 주의: CNBC Markets RSS: HTTP 403 from https://www.cnbc.com/id/100003114/device/rss/rss.html; SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - ETF 구성종목 확산도:
   - 구성종목 데이터 상태: 미연결
   - 샘플 수: 0/0
@@ -1213,8 +1213,8 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 거래대금 유동성:
   - 데이터 상태: 일부 연결
   - 거래대금 기준 유동성: ACCEPTABLE
-  - 거래대금: $262,229,845
-  - 평균 거래대금: $135,047,151
+  - 거래대금: $262,285,836
+  - 평균 거래대금: $135,049,951
   - 주문 영향: 지정가 권장
   - 매매 영향: 거래대금은 허용 가능하나 지정가를 우선한다
 - reasonConfidence 근거: 가격/거래량, 뉴스, 거래대금 유동성, 관련 ETF 상대강도은 확인됐지만 일부 보조 데이터가 미연결 또는 fallback이라 중간으로 제한한다.
@@ -1229,34 +1229,34 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 자산 유형: ETF
 - ETF 세부 카테고리: 전력/유틸리티 ETF
 - ETF 역할: 테마 베타 매수
-- 상태: 관찰
+- 상태: 매매 금지
 - linkedNarrative: 전력망/원전/인프라 병목
 - narrativeStatus: 약화
-- narrativeScore: 30
-- moneyFlowScore: 36
-- finalRawScore: 36
-- tieBreakerReason: 최종 원점수 36, 리스크 패널티 0, 5일 수익률 +2.38%, 상대 거래량 0.99배 순으로 정렬
+- narrativeScore: 32
+- moneyFlowScore: 60
+- finalRawScore: 60
+- tieBreakerReason: 최종 원점수 60, 리스크 패널티 0, 5일 수익률 +2.38%, 상대 거래량 1.00배 순으로 정렬
 - 과열 리스크: 낮음
-- reasonConfidence: LOW
-- reasonConfidenceExplanation: 가격/거래량이 약하거나 핵심 보조 근거가 부족해 LOW로 분류했다.
+- reasonConfidence: MEDIUM
+- reasonConfidenceExplanation: ETF 확산도 제한 때문에 HIGH가 아니라 MEDIUM으로 제한했다.
 
-- todayActionLabel: 거래량 확인 전 관찰
+- todayActionLabel: 제외
 - 주문 실행: 시장가 가능
 - 기준일: 2026-12-03
 - 종가: $44.65
 - 1일 수익률: +0.34%
 - 5일 수익률: +2.38%
 - 20일 수익률: +2.38%
-- 상대 거래량: 0.99배
+- 상대 거래량: 1.00배
 - 52주 고점 대비 위치: -6.59%
-- whyMoneyIsFlowing: 최근 수익률은 확인되지만 상대 거래량 0.99배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: LIQUID
+- whyMoneyIsFlowing: 20일 +2.38%, 5일 +2.38%, 상대 거래량 1.00배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS general_market/stale / 유동성: LIQUID
 - likelyNextBuyer: 섹터 베타를 노리는 단기 모멘텀 자금과 리밸런싱 자금
 - whyThisCouldTradeHigher: 단기 추세가 유지되고 거래량이 1.0배 이상이면 눌림 이후 재상승을 시도할 수 있음
 #### 최근 뉴스/동향 한국어 요약
 
 - 요약: 후보 선정 후 재확인 뉴스 데이터 없음
-- 진입 조건: 상대 거래량 1.0배 회복 후 관찰
-- 무효화 조건: 거래량 회복 실패
+- 진입 조건: 20일선 위 눌림 후 재상승 확인
+- 무효화 조건: 20일선 이탈 또는 상대 거래량 0.8배 이하 둔화
 - 차트: ![XLU chart](charts/XLU.png)
 
 #### 상세 근거
@@ -1264,24 +1264,24 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 <summary>Utilities Select Sector SPDR Fund(XLU) 상세 근거 펼치기</summary>
 
 - moneyFlowScore(최종) 산정 근거:
-  - moneyFlowScore(1차): 19
-  - 최종 원점수: 36
-  - 최종 표시 점수: 36
+  - moneyFlowScore(1차): 43
+  - 최종 원점수: 60
+  - 최종 표시 점수: 60
   - cap 적용: cap 미적용
-  - 계산식: +19 + +12 + 0 + +5 + 0 + 0 + 0 = 36
-  - 점수 해석: 매매 금지 또는 우선순위 낮은 후보.
-  - 가격/거래량 1차 점수: +19
-    - 추세: +3
+  - 계산식: +43 + +12 + 0 + +5 + 0 + 0 + 0 = 60
+  - 점수 해석: 관찰 후보. 흐름은 있으나 우선순위는 낮음.
+  - 가격/거래량 1차 점수: +43
+    - 추세: +9
     - 단기 모멘텀: +2
     - 중기 모멘텀: +2
-    - 거래량: -8
+    - 거래량: +10
     - 신고가 근접: +6
     - 이동평균: +14
   - 하위 점수 cap:
-    - 가격 모멘텀: 원점수 +3, 상한 적용 +3 / 최대 25
+    - 가격 모멘텀: 원점수 +9, 상한 적용 +9 / 최대 25
     - 단기 모멘텀: 원점수 +2, 상한 적용 +2 / 최대 20
     - 중기 모멘텀: 원점수 +2, 상한 적용 +2 / 최대 16
-    - 거래량: 원점수 -8, 상한 적용 -8 / 최대 20
+    - 거래량: 원점수 +10, 상한 적용 +10 / 최대 20
     - 신고가 근접: 원점수 +6, 상한 적용 +6 / 최대 12
     - 이동평균: 원점수 +14, 상한 적용 +14 / 최대 14
   - 추가 데이터 가감점:
@@ -1289,7 +1289,7 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
     - 유동성: +5
   - ETF 확산도: 0
   - 리스크 패널티: 0
-  - 주요 근거: 1차 19, 최종 원점수 36, 표시 36. 이동평균 위 추세 유지, 뉴스 흐름이 가격/거래량 근거 보강, 거래대금 기준 유동성 양호. 주의: ETF 구성종목 확산도 데이터 미연결.
+  - 주요 근거: 1차 43, 최종 원점수 60, 표시 60. 이동평균 위 추세 유지, 뉴스 흐름이 가격/거래량 근거 보강, 거래대금 기준 유동성 양호. 주의: ETF 구성종목 확산도 데이터 미연결.
   - 리스크 패널티 산정 근거:
     - 총 리스크 패널티: 0
     - 리스크 등급: LOW
@@ -1304,23 +1304,23 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
   - 관련 ETF 상대강도: 사용
 - 뉴스 확인:
   - 최근 뉴스 상태: 일부 연결
-  - 뉴스 소스: CNBC Markets RSS, MarketWatch RSS
-  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
-  - 긍정/중립/부정: 12/4/0
-  - 직접성/방향성/신선도: 2/1/4
+  - 뉴스 소스: MarketWatch RSS, Federal Reserve RSS, Yahoo Finance RSS
+  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS FAILED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
+  - 긍정/중립/부정: 10/5/1
+  - 직접성/방향성/신선도: 4/1/4
   - 강한 촉매 수: 3
   - 중요 공시 수: 0
-  - 직접 촉매: 없음
-  - 보조 뉴스: CNBC Markets RSS sector_theme / general_market / under_6h
-  - 뉴스 수집 시각: 2026-12-04 07:00 KST
-  - 가장 최근 뉴스 발행 시각: 2026-12-04 06:59 KST
+  - 직접 촉매: Yahoo Finance RSS / general_market / stale / negative - State Street Utilities SPDR (XLU) Sells $32.8 Million of NextEra on Nov. 23
+  - 보조 뉴스: MarketWatch RSS sector_theme / general_market / under_6h
+  - 뉴스 수집 시각: 2026-12-04 20:28 KST
+  - 가장 최근 뉴스 발행 시각: 2026-12-04 20:26 KST
   - 뉴스 신선도 상태: FRESH
   - 뉴스 이후 가격 반응: 긍정
   - 가격 반응 점수 제한: 뉴스 이후 가격 반응과 점수 제한 특이사항 없음
-  - 핵심 뉴스 요약: Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up
-  - 원점수/상한 점수: +25 / +12
+  - 핵심 뉴스 요약: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+  - 원점수/상한 점수: +27 / +12
   - 점수 반영: +12
-  - 주의: SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
+  - 주의: CNBC Markets RSS: HTTP 403 from https://www.cnbc.com/id/100003114/device/rss/rss.html; SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - ETF 구성종목 확산도:
   - 구성종목 데이터 상태: 미연결
   - 샘플 수: 0/0
@@ -1335,15 +1335,15 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 거래대금 유동성:
   - 데이터 상태: 일부 연결
   - 거래대금 기준 유동성: LIQUID
-  - 거래대금: $1,031,020,339
-  - 평균 거래대금: $1,040,655,898
+  - 거래대금: $1,046,404,005
+  - 평균 거래대금: $1,041,425,084
   - 주문 영향: 시장가 가능
   - 매매 영향: 거래대금이 충분해 시장가 가능 범위로 본다
-- reasonConfidence 근거: 가격/거래량이 약하거나 주요 데이터가 부족해 낮음.
+- reasonConfidence 근거: 가격/거래량, 뉴스, 거래대금 유동성, 관련 ETF 상대강도은 확인됐지만 일부 보조 데이터가 미연결 또는 fallback이라 중간으로 제한한다.
 - 후보 선정 후 뉴스/동향 재확인:
   - 재확인 상태: 데이터 없음
 - 차트 요약: 최근 20거래일 기준 5일선이 20일선 위에 있음
-- 기준일 2026-12-03 | 종가 $44.65 | 1일 +0.34% | 5일 +2.38% | 20일 +2.38% | 상대 거래량 0.99배 | 52주 고점 대비 -6.59% | 데이터 소스: yfinance
+- 기준일 2026-12-03 | 종가 $44.65 | 1일 +0.34% | 5일 +2.38% | 20일 +2.38% | 상대 거래량 1.00배 | 52주 고점 대비 -6.59% | 데이터 소스: yfinance
 
 </details>
 
@@ -1415,12 +1415,12 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 상세 데이터 수집 대상: 가격/거래량 1차 스캔 상위 20개
 - 오늘 진입 후보: 6
 - 오늘 눌림 대기: 0
-- 오늘 관찰: 90
-- 오늘 매매 금지: 24
+- 오늘 관찰: 89
+- 오늘 매매 금지: 25
 - 개별 종목 진입 후보: Fortinet Inc.(FTNT), Quanta Services(PWR), CrowdStrike Holdings Inc.(CRWD), Zscaler Inc.(ZS), Palo Alto Networks Inc.(PANW)
 - 개별 종목 눌림 대기: 없음
 - 개별 종목 매매 금지: Cipher Mining(CIFR), Alnylam Pharmaceuticals Inc.(ALNY), Datadog Inc.(DDOG), Marvell Technology Inc.(MRVL)
-- 오늘 개별 종목 최우선 1개: Fortinet Inc.(FTNT) - 관련 ETF보다 강함 | 주식 5일 +21.95% vs ETF 평균 +14.66%, 주식 20일 +27.20% vs ETF 평균 +12.31%, 상대 거래량 1.93배 vs ETF 평균 2.10배
+- 오늘 개별 종목 최우선 1개: Fortinet Inc.(FTNT) - 관련 ETF보다 강함 | 주식 5일 +21.95% vs ETF 평균 +14.66%, 주식 20일 +27.20% vs ETF 평균 +12.31%, 상대 거래량 1.94배 vs ETF 평균 2.10배
 - 개별 종목 섹션 해석: 이 섹션은 ETF로 확인된 테마 자금 흐름 안에서 ETF보다 더 강한 돌파 가능성이 있는 개별 종목만 선별하는 영역이다.
 
 ### 2-2. 오늘 개별 종목 신규 후보 TOP 5
@@ -1443,11 +1443,11 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - narrativeScore: 100
 - moneyFlowScore: 100
 - finalRawScore: 108
-- tieBreakerReason: 최종 원점수 108, 리스크 패널티 -10, 5일 수익률 +21.95%, 상대 거래량 1.93배 순으로 정렬
+- tieBreakerReason: 최종 원점수 108, 리스크 패널티 -10, 5일 수익률 +21.95%, 상대 거래량 1.94배 순으로 정렬
 - 과열 리스크: 낮음
-- reasonConfidence: MEDIUM
-- reasonConfidenceExplanation: 직접 촉매 부재 때문에 HIGH가 아니라 MEDIUM으로 제한했다.
-
+- reasonConfidence: HIGH
+- reasonConfidenceExplanation: 직접 촉매: Yahoo Finance RSS / general_market / under_6h / positive - Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.
+- 직접 촉매: Yahoo Finance RSS / general_market / under_6h / positive - Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow
 - todayActionLabel: 자금흐름 예외 조건부
 - 주문 실행: 시장가 가능
 - 기준일: 2026-12-03
@@ -1455,30 +1455,30 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 1일 수익률: +11.32%
 - 5일 수익률: +21.95%
 - 20일 수익률: +27.20%
-- 상대 거래량: 1.93배
+- 상대 거래량: 1.94배
 - 52주 고점 대비 위치: -16.51%
-- 관련 ETF 대비 상대강도: 관련 ETF보다 강함 | 주식 5일 +21.95% vs ETF 평균 +14.66%, 주식 20일 +27.20% vs ETF 평균 +12.31%, 상대 거래량 1.93배 vs ETF 평균 2.10배
-- whyMoneyIsFlowing: 20일 +27.20%, 5일 +21.95%, 상대 거래량 1.93배로 가격과 거래량이 함께 개선. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: LIQUID
+- 관련 ETF 대비 상대강도: 관련 ETF보다 강함 | 주식 5일 +21.95% vs ETF 평균 +14.66%, 주식 20일 +27.20% vs ETF 평균 +12.31%, 상대 거래량 1.94배 vs ETF 평균 2.10배
+- whyMoneyIsFlowing: 20일 +27.20%, 5일 +21.95%, 상대 거래량 1.94배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS general_market/under_6h / 유동성: LIQUID
 - likelyNextBuyer: 개별 주도주를 따라붙는 단기 모멘텀 자금과 관련 ETF 강세를 확인한 트레이더
 - whyThisCouldTradeHigher: 단기 추세가 유지되고 거래량이 1.0배 이상이면 눌림 이후 재상승을 시도할 수 있음
 - 왜 ETF가 아니라 이 종목인가: FTNT가 관련 ETF 평균보다 5일/20일 흐름 또는 거래량에서 강해 개별 종목 우선 후보로 본다.
 - ETF가 더 나은 경우: FTNT가 관련 ETF 평균보다 약하거나 거래량이 둔화되면 개별 종목보다 관련 ETF를 우선한다.
 #### 최근 뉴스/동향 한국어 요약
 
-- 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-- 직접 촉매 판단: Fortinet Inc.에 대해 강한 직접 촉매는 확인되지 않았습니다.
-- 뉴스 1: YouTube to pay $415 million to air the Oscars in a multiyear deal
-  - 내용: Fortinet Inc. 관련 계약/수주 뉴스입니다. 기사 스니펫상 핵심 내용은 YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.입니다.
-  - 투자 의미: 계약/수주 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: 계약/수주의 금액, 기간, 실적 반영 시점
-- 뉴스 2: Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX
-  - 내용: Fortinet Inc. 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.입니다.
-  - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-- 뉴스 3: Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
-  - 내용: Fortinet Inc. 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Tesla and SpaceX are in "heated negotiations" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.입니다.
-  - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
+- 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Why Is Fortinet Stock Surging Today?"입니다.
+- 직접 촉매 판단: Fortinet Inc.에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 "Why Is Fortinet Stock Surging Today?"이며, 가이던스 재료로 봅니다.
+- 뉴스 1: Why Is Fortinet Stock Surging Today?
+  - 내용: Fortinet Inc. 관련 기사는 Why Is Fortinet Stock Surging Today? 이슈를 다루며, 주가 변동률 +1.00%를 핵심 내용으로 봅니다.
+  - 투자 의미: Fortinet Inc.의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+- 뉴스 2: Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow
+  - 내용: Fortinet Inc. 관련 기사는 Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow 이슈를 다루며, 주가 변동률 +220.70%를 핵심 내용으로 봅니다.
+  - 투자 의미: Fortinet Inc.의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+- 뉴스 3: Fortinet Sees AI Security Demand Grow as Supply Lead Times Lengthen
+  - 내용: Fortinet Inc. 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Fortinet (NASDAQ:FTNT) executives said demand for network security remains strong as customers modernize their infrastructure and respond to artificial intelligence-related thre...입니다.
+  - 투자 의미: 단기 혼재 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
+  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
 - 매매 해석: 매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다.
 - 진입 조건: 20일선 위 눌림 후 재상승 확인
 - 무효화 조건: 20일선 이탈 또는 상대 거래량 0.8배 이하 둔화
@@ -1532,59 +1532,59 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
   - 관련 ETF 상대강도: 사용
 - 뉴스 확인:
   - 최근 뉴스 상태: 일부 연결
-  - 뉴스 소스: CNBC Markets RSS, MarketWatch RSS
+  - 뉴스 소스: MarketWatch RSS, CNBC Markets RSS, Yahoo Finance RSS
   - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
-  - 긍정/중립/부정: 12/4/0
-  - 직접성/방향성/신선도: 2/1/4
-  - 강한 촉매 수: 3
+  - 긍정/중립/부정: 13/3/0
+  - 직접성/방향성/신선도: 4/1/4
+  - 강한 촉매 수: 2
   - 중요 공시 수: 0
-  - 직접 촉매: 없음
-  - 보조 뉴스: CNBC Markets RSS sector_theme / general_market / under_6h
-  - 뉴스 수집 시각: 2026-12-04 07:00 KST
-  - 가장 최근 뉴스 발행 시각: 2026-12-04 06:59 KST
+  - 직접 촉매: Yahoo Finance RSS / general_market / under_6h / positive - Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow
+  - 보조 뉴스: MarketWatch RSS sector_theme / general_market / under_6h
+  - 뉴스 수집 시각: 2026-12-04 20:28 KST
+  - 가장 최근 뉴스 발행 시각: 2026-12-04 20:26 KST
   - 뉴스 신선도 상태: FRESH
   - 뉴스 이후 가격 반응: 긍정
   - 가격 반응 점수 제한: 뉴스 이후 가격 반응과 점수 제한 특이사항 없음
-  - 핵심 뉴스 요약: Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up
-  - 원점수/상한 점수: +25 / +12
+  - 핵심 뉴스 요약: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+  - 원점수/상한 점수: +26 / +12
   - 점수 반영: +12
   - 주의: SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - ETF 구성종목 확산도: 관련 ETF에서 확인
 - 거래대금 유동성:
   - 데이터 상태: 일부 연결
   - 거래대금 기준 유동성: LIQUID
-  - 거래대금: $1,725,376,405
-  - 평균 거래대금: $894,995,092
+  - 거래대금: $1,737,207,732
+  - 평균 거래대금: $895,586,757
   - 주문 영향: 시장가 가능
   - 매매 영향: 거래대금이 충분해 시장가 가능 범위로 본다
-- reasonConfidence 근거: 가격/거래량, 뉴스, 거래대금 유동성, 관련 ETF 상대강도은 확인됐지만 일부 보조 데이터가 미연결 또는 fallback이라 중간으로 제한한다.
+- reasonConfidence 근거: 가격/거래량, 뉴스, 거래대금 유동성, 관련 ETF 상대강도 데이터가 확인되어 신뢰도를 높게 본다.
 - 후보 선정 후 뉴스/동향 재확인:
   - 재확인 상태: 일부 연결
-  - 재확인 시각: 2026-12-04 07:00 KST
-  - 최근 발행 시각: 2026-12-04 06:59 KST
+  - 재확인 시각: 2026-12-04 20:28 KST
+  - 최근 발행 시각: 2026-12-04 20:26 KST
   - 신선도: FRESH
-  - 출처: CNBC Markets RSS, MarketWatch RSS
-  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS FAILED; Finnhub API DISABLED
-  - 한국어 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-  - 직접 촉매: 없음
-  - 한국어 뉴스 요약 1: YouTube to pay $415 million to air the Oscars in a multiyear deal
-    - 내용: Fortinet Inc. 관련 계약/수주 뉴스입니다. 기사 스니펫상 핵심 내용은 YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.입니다.
-    - 투자 의미: 계약/수주 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-    - 확인할 점: 계약/수주의 금액, 기간, 실적 반영 시점
-  - 한국어 뉴스 요약 2: Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX
-    - 내용: Fortinet Inc. 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.입니다.
-    - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-    - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-  - 한국어 뉴스 요약 3: Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
-    - 내용: Fortinet Inc. 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Tesla and SpaceX are in "heated negotiations" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.입니다.
-    - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-    - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-  - 원문 헤드라인 1: CNBC Markets RSS / contract / under_6h / positive - YouTube to pay $415 million to air the Oscars in a multiyear deal
-  - 원문 헤드라인 2: CNBC Markets RSS / mna / under_6h / positive - Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX
-  - 원문 헤드라인 3: CNBC Markets RSS / mna / under_6h / positive - Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
-  - 주의: SEC EDGAR RSS: no matching RSS items; Federal Reserve RSS: HTTP 404 from https://www.federalreserve.gov/feeds/press_all.xml; Finnhub API: FINNHUB_API_KEY not configured
+  - 출처: MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS
+  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS FAILED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
+  - 한국어 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Why Is Fortinet Stock Surging Today?"입니다.
+  - 직접 촉매: Yahoo Finance RSS / guidance / under_24h - Why Is Fortinet Stock Surging Today?
+  - 한국어 뉴스 요약 1: Why Is Fortinet Stock Surging Today?
+    - 내용: Fortinet Inc. 관련 기사는 Why Is Fortinet Stock Surging Today? 이슈를 다루며, 주가 변동률 +1.00%를 핵심 내용으로 봅니다.
+    - 투자 의미: Fortinet Inc.의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+    - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+  - 한국어 뉴스 요약 2: Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow
+    - 내용: Fortinet Inc. 관련 기사는 Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow 이슈를 다루며, 주가 변동률 +220.70%를 핵심 내용으로 봅니다.
+    - 투자 의미: Fortinet Inc.의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+    - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+  - 한국어 뉴스 요약 3: Fortinet Sees AI Security Demand Grow as Supply Lead Times Lengthen
+    - 내용: Fortinet Inc. 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Fortinet (NASDAQ:FTNT) executives said demand for network security remains strong as customers modernize their infrastructure and respond to artificial intelligence-related thre...입니다.
+    - 투자 의미: 단기 혼재 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
+    - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
+  - 원문 헤드라인 1: Yahoo Finance RSS / guidance / under_24h / mixed - Why Is Fortinet Stock Surging Today?
+  - 원문 헤드라인 2: Yahoo Finance RSS / general_market / under_6h / positive - Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow
+  - 원문 헤드라인 3: Yahoo Finance RSS / general_market / under_6h / mixed - Fortinet Sees AI Security Demand Grow as Supply Lead Times Lengthen
+  - 주의: CNBC Markets RSS: HTTP 403 from https://www.cnbc.com/id/100003114/device/rss/rss.html; SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - 차트 요약: 최근 20거래일 기준 5일선이 20일선 위에 있음
-- 기준일 2026-12-03 | 종가 $164.58 | 1일 +11.32% | 5일 +21.95% | 20일 +27.20% | 상대 거래량 1.93배 | 52주 고점 대비 -16.51% | 데이터 소스: yfinance
+- 기준일 2026-12-03 | 종가 $164.58 | 1일 +11.32% | 5일 +21.95% | 20일 +27.20% | 상대 거래량 1.94배 | 52주 고점 대비 -16.51% | 데이터 소스: yfinance
 
 </details>
 
@@ -1614,8 +1614,8 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 20일 수익률: +11.47%
 - 상대 거래량: 1.21배
 - 52주 고점 대비 위치: -24.34%
-- 관련 ETF 대비 상대강도: 관련 ETF보다 강함 | 주식 5일 +5.37% vs ETF 평균 +4.03%, 주식 20일 +11.47% vs ETF 평균 -3.01%, 상대 거래량 1.21배 vs ETF 평균 0.63배
-- whyMoneyIsFlowing: 20일 +11.47%, 5일 +5.37%, 상대 거래량 1.21배로 가격과 거래량이 함께 개선. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: ACCEPTABLE
+- 관련 ETF 대비 상대강도: 관련 ETF보다 강함 | 주식 5일 +5.37% vs ETF 평균 +4.03%, 주식 20일 +11.47% vs ETF 평균 -3.01%, 상대 거래량 1.21배 vs ETF 평균 0.64배
+- whyMoneyIsFlowing: 20일 +11.47%, 5일 +5.37%, 상대 거래량 1.21배로 가격과 거래량이 함께 개선. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: ACCEPTABLE
 - likelyNextBuyer: 개별 주도주를 따라붙는 단기 모멘텀 자금과 관련 ETF 강세를 확인한 트레이더
 - whyThisCouldTradeHigher: 단기 추세가 유지되고 거래량이 1.0배 이상이면 눌림 이후 재상승을 시도할 수 있음
 - 왜 ETF가 아니라 이 종목인가: NOC가 관련 ETF 평균보다 5일/20일 흐름 또는 거래량에서 강해 개별 종목 우선 후보로 본다.
@@ -1673,20 +1673,20 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
   - 관련 ETF 상대강도: 사용
 - 뉴스 확인:
   - 최근 뉴스 상태: 일부 연결
-  - 뉴스 소스: CNBC Markets RSS, MarketWatch RSS
+  - 뉴스 소스: MarketWatch RSS, CNBC Markets RSS
   - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
-  - 긍정/중립/부정: 12/4/0
+  - 긍정/중립/부정: 14/2/0
   - 직접성/방향성/신선도: 2/1/4
-  - 강한 촉매 수: 3
+  - 강한 촉매 수: 2
   - 중요 공시 수: 0
   - 직접 촉매: 없음
-  - 보조 뉴스: CNBC Markets RSS sector_theme / general_market / under_6h
-  - 뉴스 수집 시각: 2026-12-04 07:00 KST
-  - 가장 최근 뉴스 발행 시각: 2026-12-04 06:59 KST
+  - 보조 뉴스: MarketWatch RSS sector_theme / general_market / under_6h
+  - 뉴스 수집 시각: 2026-12-04 20:28 KST
+  - 가장 최근 뉴스 발행 시각: 2026-12-04 20:26 KST
   - 뉴스 신선도 상태: FRESH
   - 뉴스 이후 가격 반응: 긍정
   - 가격 반응 점수 제한: 뉴스 이후 가격 반응과 점수 제한 특이사항 없음
-  - 핵심 뉴스 요약: Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up
+  - 핵심 뉴스 요약: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
   - 원점수/상한 점수: +25 / +12
   - 점수 반영: +12
   - 주의: SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
@@ -1694,8 +1694,8 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 거래대금 유동성:
   - 데이터 상태: 일부 연결
   - 거래대금 기준 유동성: ACCEPTABLE
-  - 거래대금: $568,179,397
-  - 평균 거래대금: $468,199,472
+  - 거래대금: $568,236,789
+  - 평균 거래대금: $468,202,401
   - 주문 영향: 지정가 권장
   - 매매 영향: 거래대금은 허용 가능하나 지정가를 우선한다
 - reasonConfidence 근거: 가격/거래량, 뉴스, 거래대금 유동성, 관련 ETF 상대강도은 확인됐지만 일부 보조 데이터가 미연결 또는 fallback이라 중간으로 제한한다.
@@ -1720,9 +1720,9 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - finalRawScore: 85
 - tieBreakerReason: 최종 원점수 85, 리스크 패널티 -6, 5일 수익률 +20.30%, 상대 거래량 1.07배 순으로 정렬
 - 과열 리스크: 낮음
-- reasonConfidence: MEDIUM
-- reasonConfidenceExplanation: 직접 촉매 부재 때문에 HIGH가 아니라 MEDIUM으로 제한했다.
-
+- reasonConfidence: HIGH
+- reasonConfidenceExplanation: 직접 촉매: Yahoo Finance RSS / earnings / under_6h / positive - Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.
+- 직접 촉매: Yahoo Finance RSS / earnings / under_6h / positive - Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus
 - todayActionLabel: 자금흐름 예외 조건부
 - 주문 실행: 시장가 가능
 - 기준일: 2026-12-03
@@ -1732,28 +1732,28 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 20일 수익률: +17.20%
 - 상대 거래량: 1.07배
 - 52주 고점 대비 위치: -13.75%
-- 관련 ETF 대비 상대강도: 관련 ETF보다 강함 | 주식 5일 +20.30% vs ETF 평균 +4.03%, 주식 20일 +17.20% vs ETF 평균 -3.01%, 상대 거래량 1.07배 vs ETF 평균 0.63배
-- whyMoneyIsFlowing: 20일 +17.20%, 5일 +20.30%, 상대 거래량 1.07배로 가격과 거래량이 함께 개선. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: LIQUID
+- 관련 ETF 대비 상대강도: 관련 ETF보다 강함 | 주식 5일 +20.30% vs ETF 평균 +4.03%, 주식 20일 +17.20% vs ETF 평균 -3.01%, 상대 거래량 1.07배 vs ETF 평균 0.64배
+- whyMoneyIsFlowing: 20일 +17.20%, 5일 +20.30%, 상대 거래량 1.07배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS earnings/under_6h / 유동성: LIQUID
 - likelyNextBuyer: 개별 주도주를 따라붙는 단기 모멘텀 자금과 관련 ETF 강세를 확인한 트레이더
 - whyThisCouldTradeHigher: 단기 추세가 유지되고 거래량이 1.0배 이상이면 눌림 이후 재상승을 시도할 수 있음
 - 왜 ETF가 아니라 이 종목인가: PWR가 관련 ETF 평균보다 5일/20일 흐름 또는 거래량에서 강해 개별 종목 우선 후보로 본다.
 - ETF가 더 나은 경우: PWR가 관련 ETF 평균보다 약하거나 거래량이 둔화되면 개별 종목보다 관련 ETF를 우선한다.
 #### 최근 뉴스/동향 한국어 요약
 
-- 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-- 직접 촉매 판단: Quanta Services에 대해 강한 직접 촉매는 확인되지 않았습니다.
-- 뉴스 1: YouTube to pay $415 million to air the Oscars in a multiyear deal
-  - 내용: Quanta Services 관련 계약/수주 뉴스입니다. 기사 스니펫상 핵심 내용은 YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.입니다.
-  - 투자 의미: 계약/수주 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: 계약/수주의 금액, 기간, 실적 반영 시점
-- 뉴스 2: Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX
-  - 내용: Quanta Services 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.입니다.
-  - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-- 뉴스 3: Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
-  - 내용: Quanta Services 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Tesla and SpaceX are in "heated negotiations" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.입니다.
-  - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
+- 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus"입니다.
+- 직접 촉매 판단: Quanta Services에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 "Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus"이며, 실적 재료로 봅니다.
+- 뉴스 1: Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus
+  - 내용: Quanta Services 관련 기사는 Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus 이슈를 다루며, 주가 변동률 +10.00%, 동반 비교 수치 +9.00%를 핵심 내용으로 봅니다.
+  - 투자 의미: Quanta Services의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+- 뉴스 2: Wall Street Bulls Look Optimistic About Quanta Services (PWR): Should You Buy?
+  - 내용: Quanta Services 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 The average brokerage recommendation (ABR) for Quanta Services (PWR) is equivalent to a Buy.입니다.
+  - 투자 의미: 단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
+  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
+- 뉴스 3: What Sent Quanta Services Stock Higher?
+  - 내용: Quanta Services 관련 기사는 What Sent Quanta Services Stock Higher? 이슈를 다루며, 주가 변동률 +9.00%, 동반 비교 수치 +0.80%를 핵심 내용으로 봅니다.
+  - 투자 의미: Quanta Services의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
 - 매매 해석: 매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다.
 - 진입 조건: 20일선 위 눌림 후 재상승 확인
 - 무효화 조건: 20일선 이탈 또는 상대 거래량 0.8배 이하 둔화
@@ -1806,57 +1806,57 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
   - 관련 ETF 상대강도: 사용
 - 뉴스 확인:
   - 최근 뉴스 상태: 일부 연결
-  - 뉴스 소스: CNBC Markets RSS, MarketWatch RSS
+  - 뉴스 소스: MarketWatch RSS, Yahoo Finance RSS, CNBC Markets RSS
   - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
-  - 긍정/중립/부정: 12/4/0
-  - 직접성/방향성/신선도: 2/1/4
+  - 긍정/중립/부정: 14/2/0
+  - 직접성/방향성/신선도: 4/1/4
   - 강한 촉매 수: 3
   - 중요 공시 수: 0
-  - 직접 촉매: 없음
-  - 보조 뉴스: CNBC Markets RSS sector_theme / general_market / under_6h
-  - 뉴스 수집 시각: 2026-12-04 07:00 KST
-  - 가장 최근 뉴스 발행 시각: 2026-12-04 06:59 KST
+  - 직접 촉매: Yahoo Finance RSS / earnings / under_6h / positive - Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus
+  - 보조 뉴스: MarketWatch RSS sector_theme / general_market / under_6h
+  - 뉴스 수집 시각: 2026-12-04 20:28 KST
+  - 가장 최근 뉴스 발행 시각: 2026-12-04 20:26 KST
   - 뉴스 신선도 상태: FRESH
   - 뉴스 이후 가격 반응: 긍정
   - 가격 반응 점수 제한: 뉴스 이후 가격 반응과 점수 제한 특이사항 없음
-  - 핵심 뉴스 요약: Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up
-  - 원점수/상한 점수: +25 / +12
+  - 핵심 뉴스 요약: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+  - 원점수/상한 점수: +29 / +12
   - 점수 반영: +12
   - 주의: SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - ETF 구성종목 확산도: 관련 ETF에서 확인
 - 거래대금 유동성:
   - 데이터 상태: 일부 연결
   - 거래대금 기준 유동성: LIQUID
-  - 거래대금: $1,243,862,728
-  - 평균 거래대금: $1,164,623,714
+  - 거래대금: $1,244,028,036
+  - 평균 거래대금: $1,164,632,557
   - 주문 영향: 시장가 가능
   - 매매 영향: 거래대금이 충분해 시장가 가능 범위로 본다
-- reasonConfidence 근거: 가격/거래량, 뉴스, 거래대금 유동성, 관련 ETF 상대강도은 확인됐지만 일부 보조 데이터가 미연결 또는 fallback이라 중간으로 제한한다.
+- reasonConfidence 근거: 가격/거래량, 뉴스, 거래대금 유동성, 관련 ETF 상대강도 데이터가 확인되어 신뢰도를 높게 본다.
 - 후보 선정 후 뉴스/동향 재확인:
   - 재확인 상태: 일부 연결
-  - 재확인 시각: 2026-12-04 07:00 KST
-  - 최근 발행 시각: 2026-12-04 06:59 KST
+  - 재확인 시각: 2026-12-04 20:28 KST
+  - 최근 발행 시각: 2026-12-04 20:26 KST
   - 신선도: FRESH
-  - 출처: CNBC Markets RSS, MarketWatch RSS
-  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS FAILED; Finnhub API DISABLED
-  - 한국어 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-  - 직접 촉매: 없음
-  - 한국어 뉴스 요약 1: YouTube to pay $415 million to air the Oscars in a multiyear deal
-    - 내용: Quanta Services 관련 계약/수주 뉴스입니다. 기사 스니펫상 핵심 내용은 YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.입니다.
-    - 투자 의미: 계약/수주 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-    - 확인할 점: 계약/수주의 금액, 기간, 실적 반영 시점
-  - 한국어 뉴스 요약 2: Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX
-    - 내용: Quanta Services 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.입니다.
-    - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-    - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-  - 한국어 뉴스 요약 3: Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
-    - 내용: Quanta Services 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Tesla and SpaceX are in "heated negotiations" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.입니다.
-    - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-    - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-  - 원문 헤드라인 1: CNBC Markets RSS / contract / under_6h / positive - YouTube to pay $415 million to air the Oscars in a multiyear deal
-  - 원문 헤드라인 2: CNBC Markets RSS / mna / under_6h / positive - Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX
-  - 원문 헤드라인 3: CNBC Markets RSS / mna / under_6h / positive - Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC
-  - 주의: SEC EDGAR RSS: no matching RSS items; Federal Reserve RSS: HTTP 404 from https://www.federalreserve.gov/feeds/press_all.xml; Finnhub API: FINNHUB_API_KEY not configured
+  - 출처: MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS
+  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS FAILED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
+  - 한국어 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus"입니다.
+  - 직접 촉매: Yahoo Finance RSS / earnings / under_6h - Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus
+  - 한국어 뉴스 요약 1: Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus
+    - 내용: Quanta Services 관련 기사는 Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus 이슈를 다루며, 주가 변동률 +10.00%, 동반 비교 수치 +9.00%를 핵심 내용으로 봅니다.
+    - 투자 의미: Quanta Services의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+    - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+  - 한국어 뉴스 요약 2: Wall Street Bulls Look Optimistic About Quanta Services (PWR): Should You Buy?
+    - 내용: Quanta Services 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 The average brokerage recommendation (ABR) for Quanta Services (PWR) is equivalent to a Buy.입니다.
+    - 투자 의미: 단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
+    - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
+  - 한국어 뉴스 요약 3: What Sent Quanta Services Stock Higher?
+    - 내용: Quanta Services 관련 기사는 What Sent Quanta Services Stock Higher? 이슈를 다루며, 주가 변동률 +9.00%, 동반 비교 수치 +0.80%를 핵심 내용으로 봅니다.
+    - 투자 의미: Quanta Services의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+    - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+  - 원문 헤드라인 1: Yahoo Finance RSS / earnings / under_6h / positive - Quanta Services (PWR) Could Be 10% Overvalued Following Its $64b Backlog Focus
+  - 원문 헤드라인 2: Yahoo Finance RSS / general_market / under_72h / neutral - Wall Street Bulls Look Optimistic About Quanta Services (PWR): Should You Buy?
+  - 원문 헤드라인 3: Yahoo Finance RSS / earnings / under_72h / positive - What Sent Quanta Services Stock Higher?
+  - 주의: CNBC Markets RSS: HTTP 403 from https://www.cnbc.com/id/100003114/device/rss/rss.html; SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - 차트 요약: 최근 20거래일 기준 5일선이 20일선 위에 있음
 - 기준일 2026-12-03 | 종가 $680.28 | 1일 +0.08% | 5일 +20.30% | 20일 +17.20% | 상대 거래량 1.07배 | 52주 고점 대비 -13.75% | 데이터 소스: yfinance
 
@@ -1877,8 +1877,8 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - tieBreakerReason: 최종 원점수 105, 리스크 패널티 -10, 5일 수익률 +29.78%, 상대 거래량 1.77배 순으로 정렬
 - 과열 리스크: 낮음
 - reasonConfidence: HIGH
-- reasonConfidenceExplanation: 직접 촉매: Yahoo Finance RSS / mna / under_6h - CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.
-- 직접 촉매: Yahoo Finance RSS / mna / under_6h - CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle
+- reasonConfidenceExplanation: 직접 촉매: Yahoo Finance RSS / earnings / under_6h / positive - The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.
+- 직접 촉매: Yahoo Finance RSS / earnings / under_6h / positive - The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler
 - todayActionLabel: 자금흐름 예외 조건부
 - 주문 실행: 시장가 가능
 - 기준일: 2026-12-03
@@ -1889,27 +1889,27 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 상대 거래량: 1.77배
 - 52주 고점 대비 위치: -5.36%
 - 관련 ETF 대비 상대강도: 관련 ETF보다 강함 | 주식 5일 +29.78% vs ETF 평균 +14.66%, 주식 20일 +12.71% vs ETF 평균 +12.31%, 상대 거래량 1.77배 vs ETF 평균 2.10배
-- whyMoneyIsFlowing: 20일 +12.71%, 5일 +29.78%, 상대 거래량 1.77배로 가격과 거래량이 함께 개선. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: LIQUID
+- whyMoneyIsFlowing: 20일 +12.71%, 5일 +29.78%, 상대 거래량 1.77배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS earnings/under_6h / 유동성: LIQUID
 - likelyNextBuyer: 개별 주도주를 따라붙는 단기 모멘텀 자금과 관련 ETF 강세를 확인한 트레이더
 - whyThisCouldTradeHigher: 단기 추세가 유지되고 거래량이 1.0배 이상이면 눌림 이후 재상승을 시도할 수 있음
 - 왜 ETF가 아니라 이 종목인가: CRWD가 관련 ETF 평균보다 5일/20일 흐름 또는 거래량에서 강해 개별 종목 우선 후보로 본다.
 - ETF가 더 나은 경우: CRWD가 관련 ETF 평균보다 약하거나 거래량이 둔화되면 개별 종목보다 관련 ETF를 우선한다.
 #### 최근 뉴스/동향 한국어 요약
 
-- 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-- 직접 촉매 판단: CrowdStrike Holdings Inc.에 대해 강한 직접 촉매는 확인되지 않았습니다.
-- 뉴스 1: CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle
+- 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler"입니다.
+- 직접 촉매 판단: CrowdStrike Holdings Inc.에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler"이며, 실적 재료로 봅니다.
+- 뉴스 1: The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler
+  - 내용: CrowdStrike Holdings Inc. 관련 실적 뉴스입니다. 기사 스니펫상 핵심 내용은 CRM, CSCO, CRWD, TSM and MDB offer big data exposure, backed by AI demand, strong guidance, expanding platforms and improving earnings prospects.입니다.
+  - 투자 의미: 실적/가이던스 재료는 다음 분기 기대치 변화로 이어질 수 있어 컨센서스 변화와 주가 반응 지속성을 함께 봅니다.
+  - 확인할 점: 매출/마진/가이던스 수치, 컨센서스 대비 차이
+- 뉴스 2: CrowdStrike Upgrades Falcon Cloud Security as ARR Surpasses $1 Billion. The Next Leg Higher for CRWD Stock Will Likely Be Slower.
+  - 내용: CrowdStrike Holdings Inc. 관련 기사는 CrowdStrike Upgrades Falcon Cloud Security as ARR Surpasses $1 Billion. The Next Leg Higher for CRWD Stock Will Likely Be Slower. 이슈를 다루며, 주가 변동률 +16.00%를 핵심 내용으로 봅니다.
+  - 투자 의미: CrowdStrike Holdings Inc.의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+- 뉴스 3: CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle
   - 내용: CrowdStrike Holdings Inc. 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 CrowdStrike has been making acquisitions to build a broad cloud cybersecurity platform as artificial intelligence intensifies hacking attacks.입니다.
   - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
   - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-- 뉴스 2: Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
-  - 내용: CrowdStrike Holdings Inc. 관련 시장 일반 뉴스입니다. 현재 방향성은 긍정으로 분류됩니다.
-  - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-- 뉴스 3: Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals
-  - 내용: CrowdStrike Holdings Inc. 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 The stock market held support as senators grilled Nvidia CEO Jensen Huang.입니다.
-  - 투자 의미: 단기 혼재 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-  - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
 - 매매 해석: 매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다.
 - 진입 조건: 20일선 위 눌림 후 재상승 확인
 - 무효화 조건: 20일선 이탈 또는 상대 거래량 0.8배 이하 둔화
@@ -1963,57 +1963,57 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
   - 관련 ETF 상대강도: 사용
 - 뉴스 확인:
   - 최근 뉴스 상태: 일부 연결
-  - 뉴스 소스: CNBC Markets RSS, Yahoo Finance RSS, MarketWatch RSS
+  - 뉴스 소스: MarketWatch RSS, Yahoo Finance RSS, CNBC Markets RSS
   - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
-  - 긍정/중립/부정: 11/5/0
-  - 직접성/방향성/신선도: 2/1/4
-  - 강한 촉매 수: 3
+  - 긍정/중립/부정: 14/2/0
+  - 직접성/방향성/신선도: 4/1/4
+  - 강한 촉매 수: 2
   - 중요 공시 수: 0
-  - 직접 촉매: 없음
-  - 보조 뉴스: CNBC Markets RSS sector_theme / general_market / under_6h
-  - 뉴스 수집 시각: 2026-12-04 07:00 KST
-  - 가장 최근 뉴스 발행 시각: 2026-12-04 06:59 KST
+  - 직접 촉매: Yahoo Finance RSS / earnings / under_6h / positive - The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler
+  - 보조 뉴스: MarketWatch RSS sector_theme / general_market / under_6h
+  - 뉴스 수집 시각: 2026-12-04 20:28 KST
+  - 가장 최근 뉴스 발행 시각: 2026-12-04 20:26 KST
   - 뉴스 신선도 상태: FRESH
   - 뉴스 이후 가격 반응: 긍정
   - 가격 반응 점수 제한: 뉴스 이후 가격 반응과 점수 제한 특이사항 없음
-  - 핵심 뉴스 요약: Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up
-  - 원점수/상한 점수: +24 / +12
+  - 핵심 뉴스 요약: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+  - 원점수/상한 점수: +27 / +12
   - 점수 반영: +12
   - 주의: SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - ETF 구성종목 확산도: 관련 ETF에서 확인
 - 거래대금 유동성:
   - 데이터 상태: 일부 연결
   - 거래대금 기준 유동성: LIQUID
-  - 거래대금: $6,242,617,199
-  - 평균 거래대금: $3,533,988,064
+  - 거래대금: $6,248,346,480
+  - 평균 거래대금: $3,534,274,623
   - 주문 영향: 시장가 가능
   - 매매 영향: 거래대금이 충분해 시장가 가능 범위로 본다
 - reasonConfidence 근거: 가격/거래량, 뉴스, 거래대금 유동성, 관련 ETF 상대강도 데이터가 확인되어 신뢰도를 높게 본다.
 - 후보 선정 후 뉴스/동향 재확인:
   - 재확인 상태: 일부 연결
-  - 재확인 시각: 2026-12-04 07:00 KST
-  - 최근 발행 시각: 2026-12-04 06:59 KST
+  - 재확인 시각: 2026-12-04 20:28 KST
+  - 최근 발행 시각: 2026-12-04 20:26 KST
   - 신선도: FRESH
-  - 출처: CNBC Markets RSS, Yahoo Finance RSS, MarketWatch RSS
-  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS FAILED; Finnhub API DISABLED
-  - 한국어 요약: 섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"입니다.
-  - 직접 촉매: 없음
-  - 한국어 뉴스 요약 1: CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle
+  - 출처: MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS
+  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS FAILED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
+  - 한국어 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler"입니다.
+  - 직접 촉매: Yahoo Finance RSS / earnings / under_6h - The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler
+  - 한국어 뉴스 요약 1: The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler
+    - 내용: CrowdStrike Holdings Inc. 관련 실적 뉴스입니다. 기사 스니펫상 핵심 내용은 CRM, CSCO, CRWD, TSM and MDB offer big data exposure, backed by AI demand, strong guidance, expanding platforms and improving earnings prospects.입니다.
+    - 투자 의미: 실적/가이던스 재료는 다음 분기 기대치 변화로 이어질 수 있어 컨센서스 변화와 주가 반응 지속성을 함께 봅니다.
+    - 확인할 점: 매출/마진/가이던스 수치, 컨센서스 대비 차이
+  - 한국어 뉴스 요약 2: CrowdStrike Upgrades Falcon Cloud Security as ARR Surpasses $1 Billion. The Next Leg Higher for CRWD Stock Will Likely Be Slower.
+    - 내용: CrowdStrike Holdings Inc. 관련 기사는 CrowdStrike Upgrades Falcon Cloud Security as ARR Surpasses $1 Billion. The Next Leg Higher for CRWD Stock Will Likely Be Slower. 이슈를 다루며, 주가 변동률 +16.00%를 핵심 내용으로 봅니다.
+    - 투자 의미: CrowdStrike Holdings Inc.의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+    - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+  - 한국어 뉴스 요약 3: CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle
     - 내용: CrowdStrike Holdings Inc. 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 CrowdStrike has been making acquisitions to build a broad cloud cybersecurity platform as artificial intelligence intensifies hacking attacks.입니다.
     - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
     - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-  - 한국어 뉴스 요약 2: Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
-    - 내용: CrowdStrike Holdings Inc. 관련 시장 일반 뉴스입니다. 현재 방향성은 긍정으로 분류됩니다.
-    - 투자 의미: 단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-    - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-  - 한국어 뉴스 요약 3: Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals
-    - 내용: CrowdStrike Holdings Inc. 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 The stock market held support as senators grilled Nvidia CEO Jensen Huang.입니다.
-    - 투자 의미: 단기 혼재 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
-    - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-  - 원문 헤드라인 1: Yahoo Finance RSS / mna / under_6h / positive - CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle
-  - 원문 헤드라인 2: CNBC Markets RSS / general_market / under_6h / positive - Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto
-  - 원문 헤드라인 3: Yahoo Finance RSS / general_market / under_6h / mixed - Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals
-  - 주의: SEC EDGAR RSS: no matching RSS items; Federal Reserve RSS: HTTP 404 from https://www.federalreserve.gov/feeds/press_all.xml; Finnhub API: FINNHUB_API_KEY not configured
+  - 원문 헤드라인 1: Yahoo Finance RSS / earnings / under_6h / positive - The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler
+  - 원문 헤드라인 2: Yahoo Finance RSS / analyst_upgrade / under_24h / positive - CrowdStrike Upgrades Falcon Cloud Security as ARR Surpasses $1 Billion. The Next Leg Higher for CRWD Stock Will Likely Be Slower.
+  - 원문 헤드라인 3: Yahoo Finance RSS / mna / under_24h / positive - CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle
+  - 주의: CNBC Markets RSS: HTTP 403 from https://www.cnbc.com/id/100003114/device/rss/rss.html; SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - 차트 요약: 최근 20거래일 기준 5일선이 20일선 위에 있음
 - 기준일 2026-12-03 | 종가 $271.62 | 1일 +13.53% | 5일 +29.78% | 20일 +12.71% | 상대 거래량 1.77배 | 52주 고점 대비 -5.36% | 데이터 소스: yfinance
 
@@ -2031,11 +2031,11 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - narrativeScore: 100
 - moneyFlowScore: 100
 - finalRawScore: 120
-- tieBreakerReason: 최종 원점수 120, 리스크 패널티 -10, 5일 수익률 +31.14%, 상대 거래량 1.71배 순으로 정렬
+- tieBreakerReason: 최종 원점수 120, 리스크 패널티 -10, 5일 수익률 +31.14%, 상대 거래량 1.72배 순으로 정렬
 - 과열 리스크: 낮음~중간
 - reasonConfidence: HIGH
-- reasonConfidenceExplanation: 직접 촉매: Yahoo Finance RSS / macro / under_6h / mixed - Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency? 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.
-- 직접 촉매: Yahoo Finance RSS / macro / under_6h / mixed - Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?
+- reasonConfidenceExplanation: 직접 촉매: Yahoo Finance RSS / earnings / under_6h - The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.
+- 직접 촉매: Yahoo Finance RSS / earnings / under_6h - The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler
 - todayActionLabel: 자금흐름 예외 조건부
 - 주문 실행: 시장가 가능
 - 기준일: 2026-12-03
@@ -2043,30 +2043,30 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 - 1일 수익률: +14.27%
 - 5일 수익률: +31.14%
 - 20일 수익률: +34.89%
-- 상대 거래량: 1.71배
+- 상대 거래량: 1.72배
 - 52주 고점 대비 위치: -2.21%
-- 관련 ETF 대비 상대강도: 관련 ETF보다 강함 | 주식 5일 +31.14% vs ETF 평균 +14.66%, 주식 20일 +34.89% vs ETF 평균 +12.31%, 상대 거래량 1.71배 vs ETF 평균 2.10배
-- whyMoneyIsFlowing: 20일 +34.89%, 5일 +31.14%, 상대 거래량 1.71배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS macro/under_6h / 유동성: LIQUID
+- 관련 ETF 대비 상대강도: 관련 ETF보다 강함 | 주식 5일 +31.14% vs ETF 평균 +14.66%, 주식 20일 +34.89% vs ETF 평균 +12.31%, 상대 거래량 1.72배 vs ETF 평균 2.10배
+- whyMoneyIsFlowing: 20일 +34.89%, 5일 +31.14%, 상대 거래량 1.72배로 가격과 거래량이 함께 개선. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: LIQUID
 - likelyNextBuyer: 개별 주도주를 따라붙는 단기 모멘텀 자금과 관련 ETF 강세를 확인한 트레이더
 - whyThisCouldTradeHigher: 52주 고점 부근이라 돌파가 확인되면 신고가 추종 매수가 붙을 수 있음
 - 왜 ETF가 아니라 이 종목인가: ZS가 관련 ETF 평균보다 5일/20일 흐름 또는 거래량에서 강해 개별 종목 우선 후보로 본다.
 - ETF가 더 나은 경우: ZS가 관련 ETF 평균보다 약하거나 거래량이 둔화되면 개별 종목보다 관련 ETF를 우선한다.
 #### 최근 뉴스/동향 한국어 요약
 
-- 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?"입니다.
-- 직접 촉매 판단: Zscaler Inc.에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 "Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?"이며, 매크로 재료로 봅니다.
-- 뉴스 1: Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?
+- 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Zscaler's Acquisition-Led Rally: Why Exiting the Stock Makes Sense Now"입니다.
+- 직접 촉매 판단: Zscaler Inc.에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 "Zscaler's Acquisition-Led Rally: Why Exiting the Stock Makes Sense Now"이며, M&A 재료로 봅니다.
+- 뉴스 1: Zscaler's Acquisition-Led Rally: Why Exiting the Stock Makes Sense Now
+  - 내용: Zscaler Inc. 관련 기사는 Zscaler's Acquisition-Led Rally: Why Exiting the Stock Makes Sense Now 이슈를 다루며, 주가 변동률 +1.90%를 핵심 내용으로 봅니다.
+  - 투자 의미: Zscaler Inc.의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+  - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+- 뉴스 2: Zscaler's Z-Flex ARR Tops $550M: Can Large Deals Drive Growth in FY27?
+  - 내용: Zscaler Inc. 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 ZS's Z-Flex ARR tops $550 million as larger enterprise deals and broader cybersecurity adoption fuel growth prospects amid acquisition uncertainty.입니다.
+  - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
+  - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
+- 뉴스 3: Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?
   - 내용: Zscaler Inc. 관련 매크로 뉴스입니다. 기사 스니펫상 핵심 내용은 Zscaler (NasdaqGS: ZS) is moving higher alongside cybersecurity and quantum-computing stocks after fresh US government guidance on post-quantum cryptography.입니다.
   - 투자 의미: 단기 혼재 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
   - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-- 뉴스 2: YouTube to pay $415 million to air the Oscars in a multiyear deal
-  - 내용: Zscaler Inc. 관련 계약/수주 뉴스입니다. 기사 스니펫상 핵심 내용은 YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.입니다.
-  - 투자 의미: 계약/수주 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: 계약/수주의 금액, 기간, 실적 반영 시점
-- 뉴스 3: CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle
-  - 내용: Zscaler Inc. 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 CrowdStrike has been making acquisitions to build a broad cloud cybersecurity platform as artificial intelligence intensifies hacking attacks.입니다.
-  - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-  - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
 - 매매 해석: 매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다.
 - 진입 조건: 전일 고점 돌파와 5일선 유지 확인
 - 무효화 조건: 20일선 이탈 또는 상대 거래량 0.8배 이하 둔화
@@ -2120,59 +2120,59 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
   - 관련 ETF 상대강도: 사용
 - 뉴스 확인:
   - 최근 뉴스 상태: 일부 연결
-  - 뉴스 소스: CNBC Markets RSS, MarketWatch RSS, Yahoo Finance RSS
+  - 뉴스 소스: MarketWatch RSS, CNBC Markets RSS, Yahoo Finance RSS
   - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
-  - 긍정/중립/부정: 11/5/0
-  - 직접성/방향성/신선도: 4/1/4
+  - 긍정/중립/부정: 14/2/0
+  - 직접성/방향성/신선도: 2/1/4
   - 강한 촉매 수: 3
   - 중요 공시 수: 0
-  - 직접 촉매: Yahoo Finance RSS / macro / under_6h / mixed - Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?
-  - 보조 뉴스: CNBC Markets RSS sector_theme / general_market / under_6h
-  - 뉴스 수집 시각: 2026-12-04 07:00 KST
-  - 가장 최근 뉴스 발행 시각: 2026-12-04 06:59 KST
+  - 직접 촉매: 없음
+  - 보조 뉴스: MarketWatch RSS sector_theme / general_market / under_6h
+  - 뉴스 수집 시각: 2026-12-04 20:28 KST
+  - 가장 최근 뉴스 발행 시각: 2026-12-04 20:26 KST
   - 뉴스 신선도 상태: FRESH
   - 뉴스 이후 가격 반응: 긍정
   - 가격 반응 점수 제한: 뉴스 이후 가격 반응과 점수 제한 특이사항 없음
-  - 핵심 뉴스 요약: Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up
-  - 원점수/상한 점수: +26 / +12
+  - 핵심 뉴스 요약: Cybersecurity stock rallied on encryption warnings &#x2014; but these analysts warn the revenue boost won&#x2019;t follow
+  - 원점수/상한 점수: +27 / +12
   - 점수 반영: +12
   - 주의: SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - ETF 구성종목 확산도: 관련 ETF에서 확인
 - 거래대금 유동성:
   - 데이터 상태: 일부 연결
   - 거래대금 기준 유동성: LIQUID
-  - 거래대금: $2,098,290,012
-  - 평균 거래대금: $1,224,447,550
+  - 거래대금: $2,104,657,450
+  - 평균 거래대금: $1,224,766,043
   - 주문 영향: 시장가 가능
   - 매매 영향: 거래대금이 충분해 시장가 가능 범위로 본다
 - reasonConfidence 근거: 가격/거래량, 뉴스, 거래대금 유동성, 관련 ETF 상대강도 데이터가 확인되어 신뢰도를 높게 본다.
 - 후보 선정 후 뉴스/동향 재확인:
   - 재확인 상태: 일부 연결
-  - 재확인 시각: 2026-12-04 07:00 KST
-  - 최근 발행 시각: 2026-12-04 06:59 KST
+  - 재확인 시각: 2026-12-04 20:28 KST
+  - 최근 발행 시각: 2026-12-04 20:26 KST
   - 신선도: FRESH
-  - 출처: CNBC Markets RSS, MarketWatch RSS, Yahoo Finance RSS
-  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS CONNECTED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS FAILED; Finnhub API DISABLED
-  - 한국어 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?"입니다.
-  - 직접 촉매: Yahoo Finance RSS / macro / under_6h - Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?
-  - 한국어 뉴스 요약 1: Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?
+  - 출처: MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS
+  - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS FAILED; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
+  - 한국어 요약: 종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 "Zscaler's Acquisition-Led Rally: Why Exiting the Stock Makes Sense Now"입니다.
+  - 직접 촉매: Yahoo Finance RSS / mna / under_24h - Zscaler's Acquisition-Led Rally: Why Exiting the Stock Makes Sense Now
+  - 한국어 뉴스 요약 1: Zscaler's Acquisition-Led Rally: Why Exiting the Stock Makes Sense Now
+    - 내용: Zscaler Inc. 관련 기사는 Zscaler's Acquisition-Led Rally: Why Exiting the Stock Makes Sense Now 이슈를 다루며, 주가 변동률 +1.90%를 핵심 내용으로 봅니다.
+    - 투자 의미: Zscaler Inc.의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.
+    - 확인할 점: 거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세
+  - 한국어 뉴스 요약 2: Zscaler's Z-Flex ARR Tops $550M: Can Large Deals Drive Growth in FY27?
+    - 내용: Zscaler Inc. 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 ZS's Z-Flex ARR tops $550 million as larger enterprise deals and broader cybersecurity adoption fuel growth prospects amid acquisition uncertainty.입니다.
+    - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
+    - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
+  - 한국어 뉴스 요약 3: Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?
     - 내용: Zscaler Inc. 관련 매크로 뉴스입니다. 기사 스니펫상 핵심 내용은 Zscaler (NasdaqGS: ZS) is moving higher alongside cybersecurity and quantum-computing stocks after fresh US government guidance on post-quantum cryptography.입니다.
     - 투자 의미: 단기 혼재 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.
     - 확인할 점: 원문 수치, 후속 보도, 가격이 진입 조건을 지키는지
-  - 한국어 뉴스 요약 2: YouTube to pay $415 million to air the Oscars in a multiyear deal
-    - 내용: Zscaler Inc. 관련 계약/수주 뉴스입니다. 기사 스니펫상 핵심 내용은 YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.입니다.
-    - 투자 의미: 계약/수주 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-    - 확인할 점: 계약/수주의 금액, 기간, 실적 반영 시점
-  - 한국어 뉴스 요약 3: CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle
-    - 내용: Zscaler Inc. 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 CrowdStrike has been making acquisitions to build a broad cloud cybersecurity platform as artificial intelligence intensifies hacking attacks.입니다.
-    - 투자 의미: M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.
-    - 확인할 점: M&A의 금액, 기간, 실적 반영 시점
-  - 원문 헤드라인 1: Yahoo Finance RSS / macro / under_6h / mixed - Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?
-  - 원문 헤드라인 2: CNBC Markets RSS / contract / under_6h / positive - YouTube to pay $415 million to air the Oscars in a multiyear deal
-  - 원문 헤드라인 3: Yahoo Finance RSS / mna / under_6h / positive - CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle
-  - 주의: SEC EDGAR RSS: no matching RSS items; Federal Reserve RSS: HTTP 404 from https://www.federalreserve.gov/feeds/press_all.xml; Finnhub API: FINNHUB_API_KEY not configured
+  - 원문 헤드라인 1: Yahoo Finance RSS / mna / under_24h / positive - Zscaler's Acquisition-Led Rally: Why Exiting the Stock Makes Sense Now
+  - 원문 헤드라인 2: Yahoo Finance RSS / mna / under_24h / positive - Zscaler's Z-Flex ARR Tops $550M: Can Large Deals Drive Growth in FY27?
+  - 원문 헤드라인 3: Yahoo Finance RSS / macro / under_24h / mixed - Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?
+  - 주의: CNBC Markets RSS: HTTP 403 from https://www.cnbc.com/id/100003114/device/rss/rss.html; SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured
 - 차트 요약: 최근 20거래일 기준 5일선이 20일선 위에 있음
-- 기준일 2026-12-03 | 종가 $302.75 | 1일 +14.27% | 5일 +31.14% | 20일 +34.89% | 상대 거래량 1.71배 | 52주 고점 대비 -2.21% | 데이터 소스: yfinance
+- 기준일 2026-12-03 | 종가 $302.75 | 1일 +14.27% | 5일 +31.14% | 20일 +34.89% | 상대 거래량 1.72배 | 52주 고점 대비 -2.21% | 데이터 소스: yfinance
 
 </details>
 
@@ -2180,75 +2180,7 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 이 섹션은 실제 계좌 보유 종목이 아니라 전일 리포트에서 제시된 개별 종목 후보의 사후 점검이다.
 실제 보유 수량/평단이 입력되지 않았으므로 계좌 수익률이 아니라 추천 기준일 이후 가격 변화를 추적한다.
 
-#### Zscaler Inc.(ZS)
-- 전일 추천일: 2026-11-30
-- 전일 actionLabel: 자금흐름 예외 조건부
-- 전일 moneyFlowScore: 100
-- 전일 종가 또는 추천 기준가: $260.46
-- 오늘 종가: $302.75
-- 추천 이후 수익률: +16.24%
-- 진입 조건 충족 여부: 충족 또는 유지
-- 무효화 조건 발생 여부: 미발생
-- 관련 ETF 대비 상대강도 유지 여부: 유지
-- 오늘 상태: 눌림 대기
-- 오늘 판단 근거: ZS는 전일 추천 이후 +16.24% 변화. 관련 ETF보다 강함 | 주식 5일 +31.14% vs ETF 평균 +14.66%, 주식 20일 +34.89% vs ETF 평균 +12.31%, 상대 거래량 1.71배 vs ETF 평균 2.10배
-- 다음 확인 조건: 20일선 이탈 또는 상대 거래량 0.8배 이하 둔화
-
-#### Palo Alto Networks Inc.(PANW)
-- 전일 추천일: 2026-11-30
-- 전일 actionLabel: 자금흐름 예외 조건부
-- 전일 moneyFlowScore: 100
-- 전일 종가 또는 추천 기준가: $403.96
-- 오늘 종가: $461.91
-- 추천 이후 수익률: +14.35%
-- 진입 조건 충족 여부: 충족 또는 유지
-- 무효화 조건 발생 여부: 미발생
-- 관련 ETF 대비 상대강도 유지 여부: 유지
-- 오늘 상태: 이익 보호
-- 오늘 판단 근거: PANW는 전일 추천 이후 +14.35% 변화. 관련 ETF보다 강함 | 주식 5일 +29.70% vs ETF 평균 +14.66%, 주식 20일 +32.72% vs ETF 평균 +12.31%, 상대 거래량 2.20배 vs ETF 평균 2.10배
-- 다음 확인 조건: 20일선 이탈 또는 상대 거래량 0.8배 이하 둔화
-
-#### AppLovin Corporation(APP)
-- 전일 추천일: 2026-11-30
-- 전일 actionLabel: 자금흐름 예외 조건부
-- 전일 moneyFlowScore: 100
-- 전일 종가 또는 추천 기준가: $408.9
-- 오늘 종가: $400.83
-- 추천 이후 수익률: -1.97%
-- 진입 조건 충족 여부: 미충족
-- 무효화 조건 발생 여부: 발생
-- 관련 ETF 대비 상대강도 유지 여부: 유지
-- 오늘 상태: 무효화
-- 오늘 판단 근거: APP는 전일 추천 이후 -1.97% 변화. 관련 ETF보다 강함 | 주식 5일 +5.77% vs ETF 평균 +7.30%, 주식 20일 +47.50% vs ETF 평균 -2.47%, 상대 거래량 0.73배 vs ETF 평균 0.66배
-- 다음 확인 조건: 거래량 회복 실패
-
-#### Insmed Incorporated(INSM)
-- 전일 추천일: 2026-11-30
-- 전일 actionLabel: 자금흐름 예외 조건부
-- 전일 moneyFlowScore: 88
-- 전일 종가 또는 추천 기준가: $170.55
-- 오늘 종가: $170.5
-- 추천 이후 수익률: -0.03%
-- 진입 조건 충족 여부: 미충족
-- 무효화 조건 발생 여부: 발생
-- 관련 ETF 대비 상대강도 유지 여부: 유지
-- 오늘 상태: 무효화
-- 오늘 판단 근거: INSM는 전일 추천 이후 -0.03% 변화. 관련 ETF보다 강함 | 주식 5일 +0.11% vs ETF 평균 +6.03%, 주식 20일 +55.00% vs ETF 평균 -2.86%, 상대 거래량 1.12배 vs ETF 평균 0.63배
-- 다음 확인 조건: 20일선 이탈 또는 상대 거래량 0.8배 이하 둔화
-
-#### Charter Communications Inc.(CHTR)
-- 전일 추천일: 2026-11-30
-- 전일 actionLabel: 자금흐름 예외 조건부
-- 전일 moneyFlowScore: 91
-- 전일 종가 또는 추천 기준가: $150.23
-- 오늘 종가: $150.97
-- 추천 이후 수익률: +0.49%
-- 진입 조건 충족 여부: 미충족
-- 무효화 조건 발생 여부: 미발생
-- 관련 ETF 대비 상대강도 유지 여부: 유지
-- 오늘 상태: 유지
-- 오늘 판단 근거: CHTR는 전일 추천 이후 +0.49% 변화. 관련 ETF보다 강함 | 주식 5일 +2.51% vs ETF 평균 +4.03%, 주식 20일 +25.55% vs ETF 평균 -3.01%, 상대 거래량 0.44배 vs ETF 평균 0.63배
-- 다음 확인 조건: 거래량 회복 실패
+전일 추천 종목 데이터 없음
 
 ### 2-4. ETF 대비 개별 종목 판단 로직
 
@@ -2308,149 +2240,149 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 
 | 순위 | 티커 | 이름 | moneyFlowScore(1차) | 최종 표시 점수 | 최종 원점수 | 점수 구간 | 오늘 판단 | 신뢰도 | 1일 | 5일 | 20일 | 상대 거래량 | 관련 ETF |
 |---:|---|---|---:|---:|---:|---|---|---|---:|---:|---:|---:|---|
-| 1 | ZS | Zscaler Inc. | 100 | 100 | 120 | 강한 자금 유입 후보 | 자금흐름 예외 조건부 | HIGH | +14.27% | +31.14% | +34.89% | 1.71 | HACK, CIBR, IHAK, IGV |
+| 1 | ZS | Zscaler Inc. | 100 | 100 | 120 | 강한 자금 유입 후보 | 자금흐름 예외 조건부 | HIGH | +14.27% | +31.14% | +34.89% | 1.72 | HACK, CIBR, IHAK, IGV |
 | 2 | PANW | Palo Alto Networks Inc. | 100 | 100 | 114 | 강한 자금 유입 후보 | 자금흐름 예외 조건부 | MEDIUM | +14.17% | +29.70% | +32.72% | 2.20 | HACK, CIBR, IHAK, IGV |
-| 3 | FTNT | Fortinet Inc. | 93 | 100 | 108 | 강한 자금 유입 후보 | 자금흐름 예외 조건부 | MEDIUM | +11.32% | +21.95% | +27.20% | 1.93 | HACK, CIBR, IHAK, IGV |
+| 3 | FTNT | Fortinet Inc. | 93 | 100 | 108 | 강한 자금 유입 후보 | 자금흐름 예외 조건부 | HIGH | +11.32% | +21.95% | +27.20% | 1.94 | HACK, CIBR, IHAK, IGV |
 | 4 | CRWD | CrowdStrike Holdings Inc. | 90 | 100 | 105 | 강한 자금 유입 후보 | 자금흐름 예외 조건부 | HIGH | +13.53% | +29.78% | +12.71% | 1.77 | HACK, CIBR, IHAK, IGV |
-| 5 | PWR | Quanta Services | 72 | 85 | 85 | 관심 후보 | 자금흐름 예외 조건부 | MEDIUM | +0.08% | +20.30% | +17.20% | 1.07 | QQQ, SPY, IWM |
+| 5 | PWR | Quanta Services | 72 | 85 | 85 | 관심 후보 | 자금흐름 예외 조건부 | HIGH | +0.08% | +20.30% | +17.20% | 1.07 | QQQ, SPY, IWM |
 | 6 | CIFR | Cipher Mining | 71 | 79 | 79 | 관심 후보 | 제외 | MEDIUM | +4.97% | +34.12% | +13.69% | 1.18 | IBIT, BLOK |
-| 7 | CSCO | Cisco Systems Inc. | 71 | 86 | 86 | 관심 후보 | 자금흐름 예외 조건부 | MEDIUM | +7.51% | +15.77% | +5.26% | 1.36 | QQQ, SPY, IWM |
-| 8 | ALNY | Alnylam Pharmaceuticals Inc. | 66 | 78 | 78 | 관심 후보 | 제외 | MEDIUM | +7.46% | +7.41% | +9.85% | 1.74 | QQQ |
-| 9 | DDOG | Datadog Inc. | 61 | 74 | 74 | 관찰 후보 | 제외 | HIGH | +1.35% | +20.40% | +0.96% | 1.50 | IGV, AIQ, QQQ |
+| 7 | CSCO | Cisco Systems Inc. | 71 | 86 | 86 | 관심 후보 | 자금흐름 예외 조건부 | HIGH | +7.51% | +15.77% | +5.26% | 1.43 | QQQ, SPY, IWM |
+| 8 | ALNY | Alnylam Pharmaceuticals Inc. | 66 | 78 | 78 | 관심 후보 | 제외 | MEDIUM | +7.46% | +7.41% | +9.85% | 1.75 | QQQ |
+| 9 | DDOG | Datadog Inc. | 61 | 74 | 74 | 관찰 후보 | 제외 | HIGH | +1.35% | +20.40% | +0.96% | 1.53 | IGV, AIQ, QQQ |
 | 10 | NOC | Northrop Grumman | 61 | 77 | 77 | 관찰 후보 | 관찰 | MEDIUM | +3.54% | +5.37% | +11.47% | 1.21 | QQQ, SPY, IWM |
-| 11 | MRVL | Marvell Technology Inc. | 57 | 72 | 72 | 관찰 후보 | 제외 | MEDIUM | +4.89% | +23.31% | +1.03% | 1.08 | SMH, SOXX, SOXQ, AIQ |
-| 12 | RIOT | Riot Platforms | 56 | 50 | 50 | 관찰 후보 | 거래량 확인 전 관찰 | LOW | -1.45% | +22.58% | +32.79% | 0.86 | IBIT, BLOK |
+| 11 | MRVL | Marvell Technology Inc. | 57 | 72 | 72 | 관찰 후보 | 제외 | HIGH | +4.89% | +23.31% | +1.03% | 1.08 | SMH, SOXX, SOXQ, AIQ |
+| 12 | RIOT | Riot Platforms | 56 | 50 | 50 | 관찰 후보 | 거래량 확인 전 관찰 | LOW | -1.45% | +22.58% | +32.79% | 0.89 | IBIT, BLOK |
 | 13 | MPWR | Monolithic Power Systems Inc. | 55 | 62 | 62 | 관찰 후보 | 거래량 확인 전 관찰 | LOW | +6.31% | +22.05% | +15.62% | 0.69 | SMH, SOXX, SOXQ, AIQ |
 | 14 | HON | Honeywell International Inc. | 51 | 67 | 67 | 관찰 후보 | 제외 | MEDIUM | +0.44% | +5.43% | +3.87% | 1.13 | QQQ, SPY, IWM |
-| 15 | LMT | Lockheed Martin | 49 | 65 | 65 | 우선순위 낮음/매매 금지 | 관찰 | MEDIUM | +1.92% | +3.18% | +3.91% | 1.16 | QQQ, SPY, IWM |
-| 16 | INSM | Insmed Incorporated | 48 | 57 | 57 | 우선순위 낮음/매매 금지 | 제외 | HIGH | -0.06% | +0.11% | +55.00% | 1.12 | QQQ |
+| 15 | LMT | Lockheed Martin | 49 | 65 | 65 | 우선순위 낮음/매매 금지 | 관찰 | HIGH | +1.92% | +3.18% | +3.91% | 1.18 | QQQ, SPY, IWM |
+| 16 | INSM | Insmed Incorporated | 48 | 57 | 57 | 우선순위 낮음/매매 금지 | 제외 | HIGH | -0.06% | +0.11% | +55.00% | 1.17 | QQQ |
 | 17 | NXPI | NXP Semiconductors N.V. | 47 | 54 | 54 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +8.85% | +18.05% | +8.23% | 0.94 | SMH, SOXX, SOXQ, AIQ |
-| 18 | ARM | Arm Holdings plc | 41 | 62 | 62 | 우선순위 낮음/매매 금지 | 제외 | HIGH | +3.34% | +11.22% | -6.35% | 1.29 | SMH, SOXX, SOXQ, AIQ |
-| 19 | INTC | Intel Corporation | 40 | 57 | 57 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +4.23% | +15.77% | +8.22% | 0.78 | SMH, SOXX, SOXQ, AIQ |
-| 20 | AVGO | Broadcom Inc. | 38 | 55 | 55 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.09% | +14.37% | +5.71% | 0.48 | SMH, SOXX, SOXQ, AIQ |
+| 18 | ODFL | Old Dominion Freight Line Inc. | 46 | 62 | 62 | 우선순위 낮음/매매 금지 | 제외 | HIGH | +0.74% | +6.17% | +3.37% | 1.01 | QQQ, SPY, IWM |
+| 19 | ARM | Arm Holdings plc | 41 | 62 | 62 | 우선순위 낮음/매매 금지 | 제외 | HIGH | +3.34% | +11.22% | -6.35% | 1.29 | SMH, SOXX, SOXQ, AIQ |
+| 20 | INTC | Intel Corporation | 40 | 57 | 57 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +4.23% | +15.77% | +8.22% | 0.78 | SMH, SOXX, SOXQ, AIQ |
 
 <details>
 <summary>NASDAQ_100 전체 moneyFlowScore(1차) 표 펼치기</summary>
 
 | 순위 | 티커 | 이름 | moneyFlowScore(1차) | 최종 표시 점수 | 최종 원점수 | 점수 구간 | 오늘 판단 | 신뢰도 | 1일 | 5일 | 20일 | 상대 거래량 | 관련 ETF |
 |---:|---|---|---:|---:|---:|---|---|---|---:|---:|---:|---:|---|
-| 1 | ZS | Zscaler Inc. | 100 | 100 | 120 | 강한 자금 유입 후보 | 자금흐름 예외 조건부 | HIGH | +14.27% | +31.14% | +34.89% | 1.71 | HACK, CIBR, IHAK, IGV |
+| 1 | ZS | Zscaler Inc. | 100 | 100 | 120 | 강한 자금 유입 후보 | 자금흐름 예외 조건부 | HIGH | +14.27% | +31.14% | +34.89% | 1.72 | HACK, CIBR, IHAK, IGV |
 | 2 | PANW | Palo Alto Networks Inc. | 100 | 100 | 114 | 강한 자금 유입 후보 | 자금흐름 예외 조건부 | MEDIUM | +14.17% | +29.70% | +32.72% | 2.20 | HACK, CIBR, IHAK, IGV |
-| 3 | FTNT | Fortinet Inc. | 93 | 100 | 108 | 강한 자금 유입 후보 | 자금흐름 예외 조건부 | MEDIUM | +11.32% | +21.95% | +27.20% | 1.93 | HACK, CIBR, IHAK, IGV |
+| 3 | FTNT | Fortinet Inc. | 93 | 100 | 108 | 강한 자금 유입 후보 | 자금흐름 예외 조건부 | HIGH | +11.32% | +21.95% | +27.20% | 1.94 | HACK, CIBR, IHAK, IGV |
 | 4 | CRWD | CrowdStrike Holdings Inc. | 90 | 100 | 105 | 강한 자금 유입 후보 | 자금흐름 예외 조건부 | HIGH | +13.53% | +29.78% | +12.71% | 1.77 | HACK, CIBR, IHAK, IGV |
-| 5 | PWR | Quanta Services | 72 | 85 | 85 | 관심 후보 | 자금흐름 예외 조건부 | MEDIUM | +0.08% | +20.30% | +17.20% | 1.07 | QQQ, SPY, IWM |
+| 5 | PWR | Quanta Services | 72 | 85 | 85 | 관심 후보 | 자금흐름 예외 조건부 | HIGH | +0.08% | +20.30% | +17.20% | 1.07 | QQQ, SPY, IWM |
 | 6 | CIFR | Cipher Mining | 71 | 79 | 79 | 관심 후보 | 제외 | MEDIUM | +4.97% | +34.12% | +13.69% | 1.18 | IBIT, BLOK |
-| 7 | CSCO | Cisco Systems Inc. | 71 | 86 | 86 | 관심 후보 | 자금흐름 예외 조건부 | MEDIUM | +7.51% | +15.77% | +5.26% | 1.36 | QQQ, SPY, IWM |
-| 8 | ALNY | Alnylam Pharmaceuticals Inc. | 66 | 78 | 78 | 관심 후보 | 제외 | MEDIUM | +7.46% | +7.41% | +9.85% | 1.74 | QQQ |
-| 9 | DDOG | Datadog Inc. | 61 | 74 | 74 | 관찰 후보 | 제외 | HIGH | +1.35% | +20.40% | +0.96% | 1.50 | IGV, AIQ, QQQ |
+| 7 | CSCO | Cisco Systems Inc. | 71 | 86 | 86 | 관심 후보 | 자금흐름 예외 조건부 | HIGH | +7.51% | +15.77% | +5.26% | 1.43 | QQQ, SPY, IWM |
+| 8 | ALNY | Alnylam Pharmaceuticals Inc. | 66 | 78 | 78 | 관심 후보 | 제외 | MEDIUM | +7.46% | +7.41% | +9.85% | 1.75 | QQQ |
+| 9 | DDOG | Datadog Inc. | 61 | 74 | 74 | 관찰 후보 | 제외 | HIGH | +1.35% | +20.40% | +0.96% | 1.53 | IGV, AIQ, QQQ |
 | 10 | NOC | Northrop Grumman | 61 | 77 | 77 | 관찰 후보 | 관찰 | MEDIUM | +3.54% | +5.37% | +11.47% | 1.21 | QQQ, SPY, IWM |
-| 11 | MRVL | Marvell Technology Inc. | 57 | 72 | 72 | 관찰 후보 | 제외 | MEDIUM | +4.89% | +23.31% | +1.03% | 1.08 | SMH, SOXX, SOXQ, AIQ |
-| 12 | RIOT | Riot Platforms | 56 | 50 | 50 | 관찰 후보 | 거래량 확인 전 관찰 | LOW | -1.45% | +22.58% | +32.79% | 0.86 | IBIT, BLOK |
+| 11 | MRVL | Marvell Technology Inc. | 57 | 72 | 72 | 관찰 후보 | 제외 | HIGH | +4.89% | +23.31% | +1.03% | 1.08 | SMH, SOXX, SOXQ, AIQ |
+| 12 | RIOT | Riot Platforms | 56 | 50 | 50 | 관찰 후보 | 거래량 확인 전 관찰 | LOW | -1.45% | +22.58% | +32.79% | 0.89 | IBIT, BLOK |
 | 13 | MPWR | Monolithic Power Systems Inc. | 55 | 62 | 62 | 관찰 후보 | 거래량 확인 전 관찰 | LOW | +6.31% | +22.05% | +15.62% | 0.69 | SMH, SOXX, SOXQ, AIQ |
 | 14 | HON | Honeywell International Inc. | 51 | 67 | 67 | 관찰 후보 | 제외 | MEDIUM | +0.44% | +5.43% | +3.87% | 1.13 | QQQ, SPY, IWM |
-| 15 | LMT | Lockheed Martin | 49 | 65 | 65 | 우선순위 낮음/매매 금지 | 관찰 | MEDIUM | +1.92% | +3.18% | +3.91% | 1.16 | QQQ, SPY, IWM |
-| 16 | INSM | Insmed Incorporated | 48 | 57 | 57 | 우선순위 낮음/매매 금지 | 제외 | HIGH | -0.06% | +0.11% | +55.00% | 1.12 | QQQ |
+| 15 | LMT | Lockheed Martin | 49 | 65 | 65 | 우선순위 낮음/매매 금지 | 관찰 | HIGH | +1.92% | +3.18% | +3.91% | 1.18 | QQQ, SPY, IWM |
+| 16 | INSM | Insmed Incorporated | 48 | 57 | 57 | 우선순위 낮음/매매 금지 | 제외 | HIGH | -0.06% | +0.11% | +55.00% | 1.17 | QQQ |
 | 17 | NXPI | NXP Semiconductors N.V. | 47 | 54 | 54 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +8.85% | +18.05% | +8.23% | 0.94 | SMH, SOXX, SOXQ, AIQ |
-| 18 | ARM | Arm Holdings plc | 41 | 62 | 62 | 우선순위 낮음/매매 금지 | 제외 | HIGH | +3.34% | +11.22% | -6.35% | 1.29 | SMH, SOXX, SOXQ, AIQ |
-| 19 | INTC | Intel Corporation | 40 | 57 | 57 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +4.23% | +15.77% | +8.22% | 0.78 | SMH, SOXX, SOXQ, AIQ |
-| 20 | AVGO | Broadcom Inc. | 38 | 55 | 55 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.09% | +14.37% | +5.71% | 0.48 | SMH, SOXX, SOXQ, AIQ |
-| 21 | TSLA | Tesla Inc. | 38 | 36 | 36 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.04% | +11.74% | +10.27% | 0.70 | QQQ |
-| 22 | CHTR | Charter Communications Inc. | 37 | 39 | 39 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.87% | +2.51% | +25.55% | 0.44 | QQQ, SPY, IWM |
-| 23 | KLAC | KLA Corporation | 35 | 35 | 35 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +4.99% | +14.97% | +3.00% | 0.59 | SMH, SOXX, SOXQ, AIQ |
-| 24 | APP | AppLovin Corporation | 35 | 33 | 33 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -5.10% | +5.77% | +47.50% | 0.73 | IGV, AIQ, QQQ |
-| 25 | AMD | Advanced Micro Devices Inc. | 34 | 24 | 24 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +7.14% | +20.79% | +0.34% | 0.62 | SMH, SOXX, SOXQ, AIQ |
-| 26 | CEG | Constellation Energy Corporation | 33 | 31 | 31 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.90% | +11.99% | +7.24% | 0.57 | QQQ, SPY, IWM |
-| 27 | STX | Seagate Technology Holdings plc | 32 | 24 | 24 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.75% | +23.15% | +4.42% | 0.84 | QQQ, SPY, IWM |
-| 28 | CCEP | Coca-Cola Europacific Partners PLC | 31 | 33 | 33 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +2.15% | +2.55% | +4.45% | 0.92 | QQQ |
-| 29 | WDC | Western Digital Corporation | 30 | 22 | 22 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +2.04% | +21.04% | +1.84% | 0.61 | QQQ, SPY, IWM |
-| 30 | GEV | GE Vernova | 30 | 28 | 28 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +2.70% | +17.68% | +1.03% | 0.66 | QQQ, SPY, IWM |
-| 31 | REGN | Regeneron Pharmaceuticals Inc. | 30 | 32 | 32 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.28% | +1.99% | +7.60% | 0.66 | QQQ |
-| 32 | MU | Micron Technology Inc. | 28 | 22 | 22 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +5.78% | +26.59% | -4.29% | 0.89 | DRAM, SMH, SOXX, SOXQ |
-| 33 | VRT | Vertiv | 28 | 20 | 20 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.27% | +18.56% | 0.00% | 0.60 | QQQ, SPY, IWM |
-| 34 | PLTR | Palantir Technologies Inc. | 28 | 32 | 32 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.13% | +11.11% | +5.86% | 0.68 | IGV, AIQ, CIBR, QQQ |
-| 35 | AVAV | AeroVironment | 27 | 20 | 20 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +4.77% | +18.92% | -4.04% | 0.85 | XAR, SHLD, ITA, PPA |
-| 36 | LRCX | Lam Research Corporation | 27 | 27 | 27 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +5.94% | +14.02% | -4.74% | 0.81 | SMH, SOXX, SOXQ, AIQ |
-| 37 | ETN | Eaton | 26 | 24 | 24 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.11% | +12.02% | +0.83% | 0.63 | QQQ, SPY, IWM |
-| 38 | TXN | Texas Instruments Incorporated | 26 | 26 | 26 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +3.43% | +9.05% | -5.41% | 0.61 | SMH, SOXX, SOXQ, AIQ |
-| 39 | PCAR | PACCAR Inc. | 26 | 28 | 28 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +3.60% | +4.78% | +6.55% | 0.92 | QQQ, SPY, IWM |
-| 40 | CSX | CSX Corporation | 26 | 28 | 28 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.19% | +2.97% | +1.21% | 0.90 | QQQ, SPY, IWM |
-| 41 | RTX | RTX | 25 | 27 | 27 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.85% | +4.74% | +3.56% | 0.90 | QQQ, SPY, IWM |
-| 42 | XEL | Xcel Energy Inc. | 25 | 27 | 27 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.48% | +1.60% | +2.37% | 0.79 | QQQ, SPY, IWM |
-| 43 | COST | Costco Wholesale Corporation | 25 | 27 | 27 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.46% | +0.78% | +4.66% | 0.74 | QQQ |
-| 44 | ABNB | Airbnb Inc. | 24 | 22 | 22 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.16% | +5.83% | +3.29% | 0.54 | QQQ |
-| 45 | MCHP | Microchip Technology Incorporated | 23 | 19 | 19 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +8.09% | +15.91% | -11.29% | 0.79 | SMH, SOXX, SOXQ, AIQ |
-| 46 | ODFL | Old Dominion Freight Line Inc. | 22 | 20 | 20 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.74% | +6.17% | +3.37% | 0.96 | QQQ, SPY, IWM |
+| 18 | ODFL | Old Dominion Freight Line Inc. | 46 | 62 | 62 | 우선순위 낮음/매매 금지 | 제외 | HIGH | +0.74% | +6.17% | +3.37% | 1.01 | QQQ, SPY, IWM |
+| 19 | ARM | Arm Holdings plc | 41 | 62 | 62 | 우선순위 낮음/매매 금지 | 제외 | HIGH | +3.34% | +11.22% | -6.35% | 1.29 | SMH, SOXX, SOXQ, AIQ |
+| 20 | INTC | Intel Corporation | 40 | 57 | 57 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +4.23% | +15.77% | +8.22% | 0.78 | SMH, SOXX, SOXQ, AIQ |
+| 21 | AVGO | Broadcom Inc. | 38 | 38 | 38 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.09% | +14.37% | +5.71% | 0.51 | SMH, SOXX, SOXQ, AIQ |
+| 22 | TSLA | Tesla Inc. | 38 | 36 | 36 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.04% | +11.74% | +10.27% | 0.72 | QQQ |
+| 23 | CHTR | Charter Communications Inc. | 37 | 39 | 39 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.87% | +2.51% | +25.55% | 0.44 | QQQ, SPY, IWM |
+| 24 | KLAC | KLA Corporation | 35 | 35 | 35 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +4.99% | +14.97% | +3.00% | 0.59 | SMH, SOXX, SOXQ, AIQ |
+| 25 | APP | AppLovin Corporation | 35 | 33 | 33 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -5.10% | +5.77% | +47.50% | 0.74 | IGV, AIQ, QQQ |
+| 26 | AMD | Advanced Micro Devices Inc. | 34 | 24 | 24 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +7.14% | +20.79% | +0.34% | 0.63 | SMH, SOXX, SOXQ, AIQ |
+| 27 | CEG | Constellation Energy Corporation | 33 | 31 | 31 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.90% | +11.99% | +7.24% | 0.57 | QQQ, SPY, IWM |
+| 28 | STX | Seagate Technology Holdings plc | 32 | 24 | 24 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.75% | +23.15% | +4.42% | 0.84 | QQQ, SPY, IWM |
+| 29 | CCEP | Coca-Cola Europacific Partners PLC | 31 | 33 | 33 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +2.15% | +2.55% | +4.45% | 0.92 | QQQ |
+| 30 | WDC | Western Digital Corporation | 30 | 22 | 22 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +2.04% | +21.04% | +1.84% | 0.61 | QQQ, SPY, IWM |
+| 31 | GEV | GE Vernova | 30 | 28 | 28 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +2.70% | +17.68% | +1.03% | 0.66 | QQQ, SPY, IWM |
+| 32 | REGN | Regeneron Pharmaceuticals Inc. | 30 | 32 | 32 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.28% | +1.99% | +7.60% | 0.68 | QQQ |
+| 33 | MU | Micron Technology Inc. | 28 | 22 | 22 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +5.78% | +26.59% | -4.29% | 0.89 | DRAM, SMH, SOXX, SOXQ |
+| 34 | VRT | Vertiv | 28 | 20 | 20 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.27% | +18.56% | 0.00% | 0.60 | QQQ, SPY, IWM |
+| 35 | PLTR | Palantir Technologies Inc. | 28 | 32 | 32 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.13% | +11.11% | +5.86% | 0.68 | IGV, AIQ, CIBR, QQQ |
+| 36 | AVAV | AeroVironment | 27 | 20 | 20 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +4.77% | +18.92% | -4.04% | 0.85 | XAR, SHLD, ITA, PPA |
+| 37 | LRCX | Lam Research Corporation | 27 | 27 | 27 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +5.94% | +14.02% | -4.74% | 0.81 | SMH, SOXX, SOXQ, AIQ |
+| 38 | ETN | Eaton | 26 | 24 | 24 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.11% | +12.02% | +0.83% | 0.63 | QQQ, SPY, IWM |
+| 39 | TXN | Texas Instruments Incorporated | 26 | 26 | 26 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +3.43% | +9.05% | -5.41% | 0.62 | SMH, SOXX, SOXQ, AIQ |
+| 40 | PCAR | PACCAR Inc. | 26 | 28 | 28 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +3.60% | +4.78% | +6.55% | 0.93 | QQQ, SPY, IWM |
+| 41 | CSX | CSX Corporation | 26 | 28 | 28 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.19% | +2.97% | +1.21% | 0.93 | QQQ, SPY, IWM |
+| 42 | RTX | RTX | 25 | 27 | 27 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.85% | +4.74% | +3.56% | 0.90 | QQQ, SPY, IWM |
+| 43 | XEL | Xcel Energy Inc. | 25 | 27 | 27 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.48% | +1.60% | +2.37% | 0.79 | QQQ, SPY, IWM |
+| 44 | COST | Costco Wholesale Corporation | 25 | 27 | 27 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.46% | +0.78% | +4.66% | 0.75 | QQQ |
+| 45 | ABNB | Airbnb Inc. | 24 | 22 | 22 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.16% | +5.83% | +3.29% | 0.54 | QQQ |
+| 46 | MCHP | Microchip Technology Incorporated | 23 | 19 | 19 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +8.10% | +15.92% | -11.28% | 0.79 | SMH, SOXX, SOXQ, AIQ |
 | 47 | FER | Ferrovial N.V. | 22 | 20 | 20 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.62% | +5.43% | +5.73% | 0.91 | QQQ, SPY, IWM |
 | 48 | FAST | Fastenal Company | 22 | 24 | 24 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.66% | +1.28% | +0.75% | 0.64 | QQQ, SPY, IWM |
-| 49 | LIN | Linde plc | 21 | 23 | 23 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.95% | +0.67% | +0.65% | 0.77 | QQQ, SPY, IWM |
+| 49 | LIN | Linde plc | 21 | 23 | 23 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.95% | +0.67% | +0.65% | 0.86 | QQQ, SPY, IWM |
 | 50 | AMGN | Amgen Inc. | 20 | 22 | 22 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.01% | +1.76% | -0.20% | 0.58 | QQQ |
 | 51 | SBUX | Starbucks Corporation | 20 | 22 | 22 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.55% | +1.54% | -0.27% | 0.68 | QQQ, SPY, IWM |
 | 52 | KHC | The Kraft Heinz Company | 18 | 20 | 20 | 우선순위 낮음/매매 금지 | 제외 | LOW | -0.39% | -4.00% | +0.04% | 1.13 | QQQ |
-| 53 | CCJ | Cameco | 17 | 15 | 15 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.26% | +10.59% | -5.04% | 0.67 | QQQ, SPY, IWM |
+| 53 | CCJ | Cameco | 17 | 15 | 15 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.26% | +10.59% | -5.04% | 0.69 | QQQ, SPY, IWM |
 | 54 | TSM | Taiwan Semiconductor | 17 | 17 | 17 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.47% | +9.85% | -4.98% | 0.51 | SMH, SOXX, SOXQ |
 | 55 | AEP | American Electric Power Company Inc. | 17 | 19 | 19 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.01% | +2.12% | +0.82% | 0.54 | QQQ, SPY, IWM |
 | 56 | MAR | Marriott International Inc. | 17 | 19 | 19 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.73% | +1.99% | -0.19% | 0.63 | QQQ, SPY, IWM |
 | 57 | ROP | Roper Technologies Inc. | 17 | 19 | 19 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.61% | +0.50% | -1.37% | 0.57 | IGV, AIQ, QQQ |
 | 58 | ADP | Automatic Data Processing Inc. | 16 | 18 | 18 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.61% | -0.48% | +3.84% | 0.64 | QQQ, SPY, IWM |
 | 59 | GOOGL | Alphabet Inc. Class A | 15 | 13 | 13 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.03% | +6.81% | +0.96% | 0.72 | QQQ |
-| 60 | IDXX | IDEXX Laboratories Inc. | 15 | 17 | 17 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.23% | +0.36% | +1.93% | 0.92 | QQQ |
+| 60 | IDXX | IDEXX Laboratories Inc. | 15 | 17 | 17 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.23% | +0.37% | +1.93% | 0.92 | QQQ |
 | 61 | KTOS | Kratos Defense & Security Solutions | 14 | 12 | 12 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +2.62% | +11.05% | -10.60% | 0.82 | QQQ, SPY, IWM |
 | 62 | BKR | Baker Hughes Company | 13 | 11 | 11 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.43% | +6.58% | -0.92% | 0.53 | QQQ, SPY, IWM |
 | 63 | GOOG | Alphabet Inc. Class C | 13 | 11 | 11 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.26% | +6.18% | +0.15% | 0.58 | QQQ |
 | 64 | CSGP | CoStar Group Inc. | 13 | 15 | 15 | 우선순위 낮음/매매 금지 | 제외 | LOW | +0.03% | -4.29% | -0.06% | 1.14 | QQQ, SPY, IWM |
-| 65 | EXC | Exelon Corporation | 11 | 13 | 13 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.30% | -0.54% | +0.04% | 0.97 | QQQ, SPY, IWM |
+| 65 | EXC | Exelon Corporation | 11 | 13 | 13 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.30% | -0.54% | +0.04% | 0.99 | QQQ, SPY, IWM |
 | 66 | CTSH | Cognizant Technology Solutions Corporation | 9 | 11 | 11 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.28% | +2.18% | -1.64% | 0.73 | QQQ, SPY, IWM |
-| 67 | TMUS | T-Mobile US Inc. | 8 | 10 | 10 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -2.82% | +1.49% | +6.00% | 0.63 | QQQ, SPY, IWM |
+| 67 | TMUS | T-Mobile US Inc. | 8 | 10 | 10 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -2.82% | +1.49% | +6.00% | 0.65 | QQQ, SPY, IWM |
 | 68 | TTWO | Take-Two Interactive Software Inc. | 8 | 10 | 10 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -4.62% | +0.82% | +9.72% | 0.73 | QQQ |
 | 69 | CTAS | Cintas Corporation | 7 | 3 | 3 | 우선순위 낮음/매매 금지 | 제외 | LOW | -2.35% | -4.07% | -4.65% | 1.78 | QQQ, SPY, IWM |
-| 70 | AMAT | Applied Materials Inc. | 6 | 0 | 0 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +3.88% | +10.57% | -6.85% | 0.63 | SMH, SOXX, SOXQ, AIQ |
-| 71 | GILD | Gilead Sciences Inc. | 6 | 8 | 8 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.38% | -2.80% | -1.54% | 0.82 | QQQ |
+| 70 | AMAT | Applied Materials Inc. | 6 | 0 | 0 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +3.88% | +10.57% | -6.85% | 0.66 | SMH, SOXX, SOXQ, AIQ |
+| 71 | GILD | Gilead Sciences Inc. | 6 | 8 | 8 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.38% | -2.80% | -1.54% | 0.83 | QQQ |
 | 72 | ADI | Analog Devices Inc. | 3 | 0 | -3 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +4.01% | +9.84% | -9.93% | 0.63 | SMH, SOXX, SOXQ, AIQ |
 | 73 | MARA | MARA Holdings | 3 | 0 | -3 | 우선순위 낮음/매매 금지 | 제외 | LOW | -8.92% | +7.38% | -15.28% | 1.21 | IBIT, BLOK |
 | 74 | CDNS | Cadence Design Systems Inc. | 3 | 0 | -1 | 우선순위 낮음/매매 금지 | 제외 | LOW | -0.29% | +3.84% | -7.08% | 1.00 | IGV, AIQ, QQQ |
-| 75 | IREN | IREN | 2 | 0 | -14 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.25% | +26.85% | -24.92% | 0.83 | IBIT, BLOK |
+| 75 | IREN | IREN | 2 | 0 | -14 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.25% | +26.85% | -24.92% | 0.84 | IBIT, BLOK |
 | 76 | AMZN | Amazon.com Inc. | 2 | 0 | -6 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.41% | +5.87% | -2.73% | 0.73 | QQQ |
-| 77 | CVX | Chevron | 2 | 4 | 4 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.55% | +0.65% | -2.13% | 0.60 | QQQ, SPY, IWM |
+| 77 | CVX | Chevron | 2 | 4 | 4 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.55% | +0.65% | -2.13% | 0.61 | QQQ, SPY, IWM |
 | 78 | AXON | Axon Enterprise Inc. | 1 | 0 | -1 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.58% | +5.10% | -15.00% | 0.74 | QQQ, SPY, IWM |
 | 79 | FCX | Freeport-McMoRan | 0 | 0 | -9 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.38% | +10.85% | -14.03% | 0.60 | QQQ, SPY, IWM |
 | 80 | SHOP | Shopify Inc. | 0 | 0 | -18 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.15% | +5.64% | -7.91% | 0.81 | IGV, AIQ, QQQ |
 | 81 | SNPS | Synopsys Inc. | 0 | 0 | -21 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.33% | +5.15% | -7.99% | 0.89 | IGV, AIQ, QQQ |
 | 82 | ASML | ASML Holding N.V. | 0 | 0 | -8 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +4.33% | +5.00% | -8.56% | 0.92 | SMH, SOXX, SOXQ, AIQ |
-| 83 | DASH | DoorDash Inc. | 0 | 0 | 0 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.66% | +4.89% | -12.12% | 0.45 | QQQ |
+| 83 | DASH | DoorDash Inc. | 0 | 0 | 0 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.66% | +4.89% | -12.12% | 0.54 | QQQ |
 | 84 | META | Meta Platforms Inc. | 0 | 2 | 2 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -2.91% | +2.89% | -0.40% | 0.67 | QQQ |
-| 85 | MNST | Monster Beverage Corporation | 0 | 0 | -20 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.21% | +2.72% | -10.24% | 0.85 | QQQ |
-| 86 | XOM | Exxon Mobil | 0 | 0 | -22 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.04% | +2.08% | -4.67% | 0.66 | XLE, OIH |
-| 87 | MELI | MercadoLibre Inc. | 0 | 0 | -11 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.81% | +1.99% | -13.99% | 0.58 | QQQ |
-| 88 | NVDA | NVIDIA Corporation | 0 | 0 | -27 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.76% | +0.85% | -24.76% | 0.69 | SMH, SOXX, SOXQ, AIQ, QQQ |
-| 89 | FANG | Diamondback Energy Inc. | 0 | 0 | -3 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -3.34% | +0.75% | -0.75% | 0.71 | QQQ, SPY, IWM |
-| 90 | NFLX | Netflix Inc. | 0 | 0 | -27 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.70% | +0.62% | -9.96% | 0.87 | QQQ |
-| 91 | PYPL | PayPal Holdings Inc. | 0 | 0 | -13 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.63% | +0.38% | -3.60% | 0.91 | QQQ, SPY, IWM |
-| 92 | INTU | Intuit Inc. | 0 | 0 | -14 | 우선순위 낮음/매매 금지 | 제외 | LOW | -1.45% | +0.29% | -23.59% | 1.02 | IGV, AIQ, QQQ |
-| 93 | QCOM | QUALCOMM Incorporated | 0 | 1 | 1 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.46% | +0.22% | -2.40% | 0.58 | SMH, SOXX, SOXQ, AIQ |
-| 94 | GEHC | GE HealthCare Technologies Inc. | 0 | 0 | -13 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.72% | -0.73% | -3.60% | 0.77 | QQQ |
-| 95 | BKNG | Booking Holdings Inc. | 0 | 0 | -35 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -2.30% | -1.06% | -13.48% | 0.81 | QQQ |
-| 96 | TEAM | Atlassian Corporation | 0 | 0 | -34 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.69% | -1.43% | -25.04% | 0.90 | IGV, AIQ, QQQ |
-| 97 | TRI | Thomson Reuters Corporation | 0 | 0 | -32 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -2.25% | -1.72% | -8.33% | 0.59 | QQQ, SPY, IWM |
+| 85 | TEAM | Atlassian Corporation | 0 | 0 | -26 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.93% | +2.81% | -24.22% | 0.83 | IGV, AIQ, QQQ |
+| 86 | MNST | Monster Beverage Corporation | 0 | 0 | -20 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +0.21% | +2.72% | -10.24% | 0.85 | QQQ |
+| 87 | XOM | Exxon Mobil | 0 | 0 | -22 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.04% | +2.08% | -4.67% | 0.69 | XLE, OIH |
+| 88 | MELI | MercadoLibre Inc. | 0 | 0 | -11 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.81% | +1.99% | -13.99% | 0.58 | QQQ |
+| 89 | NVDA | NVIDIA Corporation | 0 | 0 | -27 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.76% | +0.85% | -24.76% | 0.70 | SMH, SOXX, SOXQ, AIQ, QQQ |
+| 90 | FANG | Diamondback Energy Inc. | 0 | 0 | -3 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -3.34% | +0.75% | -0.75% | 0.71 | QQQ, SPY, IWM |
+| 91 | NFLX | Netflix Inc. | 0 | 0 | -27 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.70% | +0.62% | -9.96% | 0.88 | QQQ |
+| 92 | PYPL | PayPal Holdings Inc. | 0 | 0 | -13 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.63% | +0.38% | -3.60% | 0.91 | QQQ, SPY, IWM |
+| 93 | INTU | Intuit Inc. | 0 | 0 | -14 | 우선순위 낮음/매매 금지 | 제외 | LOW | -1.45% | +0.29% | -23.59% | 1.02 | IGV, AIQ, QQQ |
+| 94 | QCOM | QUALCOMM Incorporated | 0 | 1 | 1 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | +1.46% | +0.22% | -2.40% | 0.58 | SMH, SOXX, SOXQ, AIQ |
+| 95 | GEHC | GE HealthCare Technologies Inc. | 0 | 0 | -13 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.72% | -0.73% | -3.60% | 0.77 | QQQ |
+| 96 | BKNG | Booking Holdings Inc. | 0 | 0 | -35 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -2.30% | -1.06% | -13.48% | 0.81 | QQQ |
+| 97 | TRI | Thomson Reuters Corporation | 0 | 0 | -32 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -2.25% | -1.72% | -8.33% | 0.62 | QQQ, SPY, IWM |
 | 98 | KDP | Keurig Dr Pepper Inc. | 0 | 0 | -13 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.37% | -1.80% | -4.89% | 0.95 | QQQ |
 | 99 | ISRG | Intuitive Surgical Inc. | 0 | 0 | -34 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.35% | -1.91% | -13.09% | 0.69 | QQQ |
-| 100 | MDLZ | Mondelez International Inc. | 0 | 0 | -8 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.75% | -1.99% | -1.37% | 0.96 | QQQ |
+| 100 | MDLZ | Mondelez International Inc. | 0 | 0 | -8 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.75% | -1.99% | -1.37% | 0.97 | QQQ |
 | 101 | PDD | PDD Holdings Inc. | 0 | 2 | 2 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.78% | -2.39% | +3.87% | 0.66 | QQQ |
-| 102 | AAPL | Apple Inc. | 0 | 0 | -8 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.17% | -2.46% | -0.76% | 0.74 | QQQ, MAGS, SPY |
+| 102 | AAPL | Apple Inc. | 0 | 0 | -8 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.17% | -2.46% | -0.76% | 0.75 | QQQ, MAGS, SPY |
 | 103 | PAYX | Paychex Inc. | 0 | 0 | -17 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.62% | -2.69% | -2.87% | 0.59 | QQQ, SPY, IWM |
-| 104 | PEP | PepsiCo Inc. | 0 | 0 | -23 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.32% | -3.07% | -2.04% | 0.79 | QQQ |
+| 104 | PEP | PepsiCo Inc. | 0 | 0 | -23 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.32% | -3.07% | -2.04% | 0.80 | QQQ |
 | 105 | CMCSA | Comcast Corporation | 0 | 0 | -21 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.50% | -3.19% | +0.24% | 0.78 | QQQ, SPY, IWM |
 | 106 | VRSK | Verisk Analytics Inc. | 0 | 0 | -8 | 우선순위 낮음/매매 금지 | 제외 | LOW | -4.09% | -3.91% | -0.55% | 1.10 | QQQ, SPY, IWM |
 | 107 | ADSK | Autodesk Inc. | 0 | 0 | -24 | 우선순위 낮음/매매 금지 | 제외 | LOW | -3.96% | -3.93% | -12.21% | 1.01 | IGV, AIQ, QQQ |
-| 108 | WMT | Walmart Inc. | 0 | 0 | -20 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.47% | -4.47% | -2.42% | 0.58 | QQQ |
+| 108 | WMT | Walmart Inc. | 0 | 0 | -20 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -0.47% | -4.47% | -2.42% | 0.59 | QQQ |
 | 109 | MSFT | Microsoft Corporation | 0 | 0 | -41 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.98% | -4.66% | -15.96% | 0.72 | QQQ, MAGS, IGV, AIQ |
 | 110 | WDAY | Workday Inc. | 0 | 0 | -25 | 우선순위 낮음/매매 금지 | 제외 | LOW | -3.18% | -5.48% | -15.50% | 1.06 | IGV, AIQ, QQQ |
-| 111 | VRTX | Vertex Pharmaceuticals Incorporated | 0 | 0 | -19 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.32% | -5.56% | -2.97% | 0.68 | QQQ |
+| 111 | VRTX | Vertex Pharmaceuticals Incorporated | 0 | 0 | -19 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -1.32% | -5.56% | -2.97% | 0.70 | QQQ |
 | 112 | ORLY | O'Reilly Automotive Inc. | 0 | 0 | -24 | 우선순위 낮음/매매 금지 | 거래량 확인 전 관찰 | LOW | -2.40% | -6.04% | -1.61% | 0.90 | QQQ, SPY, IWM |
-| 113 | COIN | Coinbase | 0 | 0 | -20 | 우선순위 낮음/매매 금지 | 제외 | LOW | -9.92% | -6.11% | -35.72% | 2.62 | QQQ, SPY, IWM |
+| 113 | COIN | Coinbase | 0 | 0 | -20 | 우선순위 낮음/매매 금지 | 제외 | LOW | -9.92% | -6.11% | -35.72% | 2.63 | QQQ, SPY, IWM |
 | 114 | ADBE | Adobe Inc. | 0 | 0 | -26 | 우선순위 낮음/매매 금지 | 제외 | LOW | -2.24% | -6.45% | -12.34% | 1.04 | IGV, AIQ, QQQ |
 | 115 | ROST | Ross Stores Inc. | 0 | 0 | -20 | 우선순위 낮음/매매 금지 | 제외 | LOW | -0.39% | -7.37% | -15.84% | 1.21 | QQQ, SPY, IWM |
-| 116 | MSTR | Strategy Inc. | 0 | 0 | -20 | 우선순위 낮음/매매 금지 | 제외 | LOW | -15.49% | -11.26% | -50.22% | 3.53 | IGV, AIQ, QQQ |
-| 117 | DXCM | DexCom Inc. | 0 | 0 | -20 | 우선순위 낮음/매매 금지 | 제외 | LOW | -15.92% | -15.68% | -19.15% | 3.94 | QQQ |
+| 116 | MSTR | Strategy Inc. | 0 | 0 | -20 | 우선순위 낮음/매매 금지 | 제외 | LOW | -15.49% | -11.26% | -50.22% | 3.55 | IGV, AIQ, QQQ |
+| 117 | DXCM | DexCom Inc. | 0 | 0 | -20 | 우선순위 낮음/매매 금지 | 제외 | LOW | -15.92% | -15.68% | -19.15% | 3.95 | QQQ |
 | 118 | CPRT | Copart Inc. | 0 | 0 | -24 | 우선순위 낮음/매매 금지 | 제외 | LOW | -6.37% | -16.28% | -14.87% | 1.30 | QQQ, SPY, IWM |
 | 119 | WBD | Warner Bros. Discovery Inc. | N/A | - | - | 계산 실패 | 돌파 확인 후 관찰 | LOW | - | - | - | - | QQQ |
 | 120 | EA | Electronic Arts Inc. | N/A | - | - | 계산 실패 | 돌파 확인 후 관찰 | LOW | - | - | - | - | QQQ |
@@ -2465,42 +2397,42 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 
 | 티커 | 카테고리 | moneyFlowScore | 상태 | reasonConfidence | 주요 이유 |
 | --- | --- | ---: | --- | --- | --- |
-| Roundhill Memory ETF(DRAM) | 메모리/HBM ETF | 34 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.89배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: LIQUID |
-| VanEck Semiconductor ETF(SMH) | AI 반도체 ETF | 30 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.61배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: LIQUID |
-| iShares Semiconductor ETF(SOXX) | AI 반도체 ETF | 42 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.73배라 신규 자금 유입 강도는 약함. 뉴스: Yahoo Finance RSS general_market/under_72h / 유동성: LIQUID |
-| Invesco PHLX Semiconductor ETF(SOXQ) | AI 반도체 ETF | 37 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.53배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: ACCEPTABLE |
-| iShares Expanded Tech-Software Sector ETF(IGV) | 클라우드/엔터프라이즈 소프트웨어 ETF | 28 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.89배라 신규 자금 유입 강도는 약함. 뉴스: Yahoo Finance RSS general_market/stale / 유동성: ACCEPTABLE |
-| Global X Artificial Intelligence & Technology ETF(AIQ) | AI 소프트웨어 ETF | 9 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.47배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h |
+| Roundhill Memory ETF(DRAM) | 메모리/HBM ETF | 34 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.90배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: LIQUID |
+| VanEck Semiconductor ETF(SMH) | AI 반도체 ETF | 30 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.63배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: LIQUID |
+| iShares Semiconductor ETF(SOXX) | AI 반도체 ETF | 42 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.74배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: LIQUID |
+| Invesco PHLX Semiconductor ETF(SOXQ) | AI 반도체 ETF | 37 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.53배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: ACCEPTABLE |
+| iShares Expanded Tech-Software Sector ETF(IGV) | 클라우드/엔터프라이즈 소프트웨어 ETF | 28 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.89배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: ACCEPTABLE |
+| Global X Artificial Intelligence & Technology ETF(AIQ) | AI 소프트웨어 ETF | 9 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.47배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
 | Global X Robotics & Artificial Intelligence ETF(BOTZ) | 로봇/자동화 ETF | 40 | 매매 금지 | MEDIUM | 20일 -4.18%, 5일 +7.56%, 상대 거래량 1.62배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS general_market/under_72h |
-| ROBO Global Robotics and Automation Index ETF(ROBO) | 로봇/자동화 ETF | 12 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.47배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
+| ROBO Global Robotics and Automation Index ETF(ROBO) | 로봇/자동화 ETF | 12 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.48배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
 | First Trust NASDAQ Cybersecurity ETF(CIBR) | 사이버보안 ETF | 100 | 진입 후보 | MEDIUM | 20일 +13.74%, 5일 +16.78%, 상대 거래량 2.50배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS earnings/under_72h / 유동성: ACCEPTABLE |
-| Amplify Cybersecurity ETF(HACK) | 사이버보안 ETF | 100 | 진입 후보 | MEDIUM | 20일 +18.18%, 5일 +17.43%, 상대 거래량 2.46배로 가격과 거래량이 함께 개선. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: ACCEPTABLE |
-| iShares Cybersecurity and Tech ETF(IHAK) | 사이버보안 ETF | 93 | 진입 후보 | MEDIUM | 20일 +18.57%, 5일 +16.82%, 상대 거래량 2.54배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS analyst_upgrade/under_6h |
-| iShares U.S. Aerospace & Defense ETF(ITA) | 방산 ETF | 23 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.60배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h |
+| Amplify Cybersecurity ETF(HACK) | 사이버보안 ETF | 100 | 진입 후보 | MEDIUM | 20일 +18.18%, 5일 +17.43%, 상대 거래량 2.47배로 가격과 거래량이 함께 개선. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: ACCEPTABLE |
+| iShares Cybersecurity and Tech ETF(IHAK) | 사이버보안 ETF | 93 | 진입 후보 | MEDIUM | 20일 +18.57%, 5일 +16.82%, 상대 거래량 2.54배로 가격과 거래량이 함께 개선. 뉴스: MarketWatch RSS general_market/under_6h |
+| iShares U.S. Aerospace & Defense ETF(ITA) | 방산 ETF | 23 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.60배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
 | SPDR S&P Aerospace & Defense ETF(XAR) | 방산 ETF | 30 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.70배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
-| Global X Defense Tech ETF(SHLD) | 방산 ETF | 25 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.46배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h |
+| Global X Defense Tech ETF(SHLD) | 방산 ETF | 25 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.46배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
 | Invesco Aerospace & Defense ETF(PPA) | 방산 ETF | 30 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.54배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
-| Global X U.S. Infrastructure Development ETF(PAVE) | 인프라 ETF | 24 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.58배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h |
-| First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF(GRID) | 전력망 인프라 ETF | 69 | 매매 금지 | MEDIUM | 20일 +1.50%, 5일 +9.77%, 상대 거래량 1.94배로 가격과 거래량이 함께 개선. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: ACCEPTABLE |
+| Global X U.S. Infrastructure Development ETF(PAVE) | 인프라 ETF | 24 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.58배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
+| First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF(GRID) | 전력망 인프라 ETF | 69 | 매매 금지 | MEDIUM | 20일 +1.50%, 5일 +9.77%, 상대 거래량 1.94배로 가격과 거래량이 함께 개선. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: ACCEPTABLE |
 | iShares U.S. Infrastructure ETF(IFRA) | 인프라 ETF | 27 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.81배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
-| Utilities Select Sector SPDR Fund(XLU) | 전력/유틸리티 ETF | 36 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.99배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: LIQUID |
+| Utilities Select Sector SPDR Fund(XLU) | 전력/유틸리티 ETF | 60 | 매매 금지 | MEDIUM | 20일 +2.38%, 5일 +2.38%, 상대 거래량 1.00배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS general_market/stale / 유동성: LIQUID |
 | Global X Uranium ETF(URA) | 원전/우라늄 ETF | 32 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.71배라 신규 자금 유입 강도는 약함. 뉴스: Yahoo Finance RSS general_market/under_72h / 유동성: ACCEPTABLE |
 | VanEck Uranium and Nuclear ETF(NLR) | 원전/우라늄 ETF | 17 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.90배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
 | Global X Lithium & Battery Tech ETF(LIT) | 배터리/리튬 ETF | 9 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.56배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
-| Global X Copper Miners ETF(COPX) | 구리/금속 ETF | 1 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.41배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: ACCEPTABLE |
-| SPDR S&P Metals & Mining ETF(XME) | 금속/광산 ETF | 21 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.74배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: ACCEPTABLE |
+| Global X Copper Miners ETF(COPX) | 구리/금속 ETF | 1 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.41배라 신규 자금 유입 강도는 약함. 뉴스: Yahoo Finance RSS general_market/under_72h / 유동성: ACCEPTABLE |
+| SPDR S&P Metals & Mining ETF(XME) | 금속/광산 ETF | 21 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.74배라 신규 자금 유입 강도는 약함. 뉴스: Yahoo Finance RSS general_market/under_72h / 유동성: ACCEPTABLE |
 | Energy Select Sector SPDR Fund(XLE) | 전통 에너지 ETF | 14 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.69배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: LIQUID |
-| VanEck Oil Services ETF(OIH) | 전통 에너지 ETF | 0 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.57배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h |
-| ARK Innovation ETF(ARKK) | 혁신 성장 ETF | 13 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.44배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: ACCEPTABLE |
-| Renaissance IPO ETF(IPO) | IPO/신규상장 ETF | 22 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.39배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h |
+| VanEck Oil Services ETF(OIH) | 전통 에너지 ETF | 0 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.57배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
+| ARK Innovation ETF(ARKK) | 혁신 성장 ETF | 13 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.44배라 신규 자금 유입 강도는 약함. 뉴스: Yahoo Finance RSS general_market/stale / 유동성: ACCEPTABLE |
+| Renaissance IPO ETF(IPO) | IPO/신규상장 ETF | 22 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.39배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h |
 | KraneShares CSI China Internet ETF(KWEB) | 중국 인터넷 ETF | 0 | 매매 금지 | LOW | 20일 -12.13%, 5일 +0.94%, 상대 거래량 1.01배로 가격과 거래량이 함께 개선. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: ACCEPTABLE |
-| Roundhill Magnificent Seven ETF(MAGS) | 메가캡 플랫폼 ETF | 7 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.64배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: ACCEPTABLE |
-| Invesco QQQ Trust(QQQ) | 시장 기준 ETF | 26 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.63배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: LIQUID |
-| SPDR S&P 500 ETF Trust(SPY) | 시장 기준 ETF | 24 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.57배라 신규 자금 유입 강도는 약함. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: LIQUID |
-| iShares Russell 2000 ETF(IWM) | 시장 기준 ETF | 21 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.68배라 신규 자금 유입 강도는 약함. 뉴스: Yahoo Finance RSS macro/under_72h / 유동성: LIQUID |
+| Roundhill Magnificent Seven ETF(MAGS) | 메가캡 플랫폼 ETF | 7 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.67배라 신규 자금 유입 강도는 약함. 뉴스: MarketWatch RSS general_market/under_6h / 유동성: ACCEPTABLE |
+| Invesco QQQ Trust(QQQ) | 시장 기준 ETF | 26 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.65배라 신규 자금 유입 강도는 약함. 뉴스: Yahoo Finance RSS general_market/under_24h / 유동성: LIQUID |
+| SPDR S&P 500 ETF Trust(SPY) | 시장 기준 ETF | 24 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.59배라 신규 자금 유입 강도는 약함. 뉴스: Yahoo Finance RSS general_market/under_24h / 유동성: LIQUID |
+| iShares Russell 2000 ETF(IWM) | 시장 기준 ETF | 21 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.69배라 신규 자금 유입 강도는 약함. 뉴스: Yahoo Finance RSS macro/under_72h / 유동성: LIQUID |
 | iShares 20+ Year Treasury Bond ETF(TLT) | 채권 ETF | 0 | 관찰 | LOW | 최근 수익률은 확인되지만 상대 거래량 0.61배라 신규 자금 유입 강도는 약함. 뉴스: Yahoo Finance RSS macro/under_72h / 유동성: LIQUID |
-| SPDR Gold Shares(GLD) | 금 ETF | 25 | 매매 금지 | LOW | 20일 -7.97%, 5일 +4.69%, 상대 거래량 1.26배로 가격과 거래량이 함께 개선. 뉴스: CNBC Markets RSS general_market/under_6h / 유동성: LIQUID |
-| iShares Bitcoin Trust ETF(IBIT) | 비트코인 ETF | 0 | 매매 금지 | LOW | 20일 -34.55%, 5일 -12.91%, 상대 거래량 4.14배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS general_market/under_72h / 유동성: LIQUID |
+| SPDR Gold Shares(GLD) | 금 ETF | 25 | 매매 금지 | LOW | 20일 -7.97%, 5일 +4.69%, 상대 거래량 1.30배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS general_market/under_6h / 유동성: LIQUID |
+| iShares Bitcoin Trust ETF(IBIT) | 비트코인 ETF | 0 | 매매 금지 | LOW | 20일 -34.55%, 5일 -12.91%, 상대 거래량 4.16배로 가격과 거래량이 함께 개선. 뉴스: Yahoo Finance RSS general_market/under_72h / 유동성: LIQUID |
 | Amplify Transformational Data Sharing ETF(BLOK) | 비트코인 ETF | 0 | 매매 금지 | LOW | 20일 -10.40%, 5일 +5.34%, 상대 거래량 1.27배로 가격과 거래량이 함께 개선. 뉴스: MarketWatch RSS general_market/under_6h |
 
 ## 3. 최종 실행 판단
@@ -2528,7 +2460,7 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
   - 소스: Yahoo Finance RSS, MarketWatch RSS, CNBC Markets RSS, SEC EDGAR RSS, Federal Reserve RSS, Finnhub API
   - 소스별 상태: Yahoo Finance RSS CONNECTED; MarketWatch RSS CONNECTED; CNBC Markets RSS PARTIAL; SEC EDGAR RSS PARTIAL; Federal Reserve RSS CONNECTED; Finnhub API DISABLED
   - 수집 뉴스 수: 912
-  - 실패/제한 사유: SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured; SEC EDGAR RSS: This operation was aborted
+  - 실패/제한 사유: SEC EDGAR RSS: no matching RSS items; Finnhub API: FINNHUB_API_KEY not configured; CNBC Markets RSS: HTTP 403 from https://www.cnbc.com/id/100003114/device/rss/rss.html
 
 - ETF 구성종목 확산도:
   - 상태: 일부 연결
@@ -2544,7 +2476,7 @@ https://yoolcool.github.io/DailyTradingThesisAgent/
 
 - 전일 추천 snapshot:
   - 상태: 연결됨
-  - 점검 대상: 5
+  - 점검 대상: 0
   - 저장 위치: data/latest-report.json, data/previous-report.json, data/dailyReports/
 
 - 거래대금 유동성:
