@@ -1,5 +1,5 @@
 {
-  "generatedAtKST": "2026년 11월 18일 수요일 오후 12:46",
+  "generatedAtKST": "2026년 12월 9일 수요일 오후 3:56",
   "marketId": "us",
   "marketProfile": {
     "id": "us",
@@ -12,140 +12,141 @@
     "dailyReports": "data/dailyReports/*.json last 10"
   },
   "lookbackReports": [
-    "2026-10-30",
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-04",
-    "2026-11-06",
-    "2026-11-09",
-    "2026-11-10",
-    "2026-11-11",
-    "2026-11-16",
-    "2026-11-17"
+    "2026-11-18",
+    "2026-11-20",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08"
   ],
   "existingNarratives": [
     {
       "name": "AI 인프라 재가속",
       "verdict": "REWORK",
-      "avgScore": 0.9,
+      "avgScore": 5.8,
       "avgTrendStrengthIndex": 0,
-      "top3Days": 0,
-      "directNewsDays": 2,
-      "itemDays": 6,
+      "top3Days": 1,
+      "directNewsDays": 1,
+      "itemDays": 9,
       "latestStatus": "소멸",
       "latestScore": 0,
       "statusCounts": {
-        "소멸": 10
+        "소멸": 8,
+        "약화": 2
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 9,
+          "date": "2026-11-18",
+          "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
-          "directNewsCount": 1,
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-20",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 2,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-27",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 7,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
           "topRank": null,
           "itemCount": 3,
           "actionCount": 0
         },
         {
-          "date": "2026-11-02",
-          "score": 0,
+          "date": "2026-12-03",
+          "score": 6,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
-          "itemCount": 0,
+          "itemCount": 3,
           "actionCount": 0
         },
         {
-          "date": "2026-11-03",
-          "score": 0,
+          "date": "2026-12-04",
+          "score": 34,
           "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 2,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 2,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 1,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 1,
-          "topRank": null,
-          "itemCount": 1,
+          "topRank": 2,
+          "itemCount": 6,
           "actionCount": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-12-07",
+          "score": 11,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 3,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
-          "itemCount": 1,
+          "itemCount": 3,
           "actionCount": 0
         }
       ]
@@ -153,52 +154,20 @@
     {
       "name": "반도체 설계/공급망 재가속",
       "verdict": "REWORK",
-      "avgScore": 2.1,
+      "avgScore": 3.3,
       "avgTrendStrengthIndex": 0,
       "top3Days": 0,
       "directNewsDays": 1,
-      "itemDays": 5,
+      "itemDays": 6,
       "latestStatus": "소멸",
       "latestScore": 0,
       "statusCounts": {
-        "소멸": 10
+        "소멸": 9,
+        "약화": 1
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 8,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 3,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
-          "score": 4,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
+          "date": "2026-11-18",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -209,7 +178,18 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-11-20",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -220,7 +200,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-09",
+          "date": "2026-11-27",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -231,47 +211,69 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-30",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 5,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 26,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 1,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
           "score": 2,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 3,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 7,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 2,
           "topRank": null,
           "itemCount": 1,
           "actionCount": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
-          "itemCount": 2,
+          "itemCount": 1,
           "actionCount": 0
         }
       ]
@@ -279,19 +281,20 @@
     {
       "name": "반도체 장비 사이클 재평가",
       "verdict": "RETIRE_WATCH",
-      "avgScore": 0,
+      "avgScore": 2.6,
       "avgTrendStrengthIndex": 0,
       "top3Days": 0,
       "directNewsDays": 0,
-      "itemDays": 0,
+      "itemDays": 2,
       "latestStatus": "소멸",
       "latestScore": 0,
       "statusCounts": {
-        "소멸": 10
+        "소멸": 9,
+        "약화": 1
       },
       "daily": [
         {
-          "date": "2026-10-30",
+          "date": "2026-11-18",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -302,7 +305,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-02",
+          "date": "2026-11-20",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -313,7 +316,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-26",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -324,7 +327,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-11-27",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -335,7 +338,29 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-11-30",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 3,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 6,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -346,8 +371,8 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-09",
-          "score": 0,
+          "date": "2026-12-04",
+          "score": 20,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
@@ -357,10 +382,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-12-07",
           "score": 0,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -368,29 +393,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-11",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -404,214 +407,151 @@
     },
     {
       "name": "AI 소프트웨어/사이버보안 확산",
-      "verdict": "RETIRE_WATCH",
-      "avgScore": 0.8,
+      "verdict": "REWORK",
+      "avgScore": 7.4,
       "avgTrendStrengthIndex": 0,
       "top3Days": 0,
-      "directNewsDays": 0,
-      "itemDays": 0,
-      "latestStatus": "소멸",
+      "directNewsDays": 2,
+      "itemDays": 3,
+      "latestStatus": "약화",
       "latestScore": 0,
       "statusCounts": {
-        "약화": 2,
-        "소멸": 8
+        "소멸": 7,
+        "약화": 3
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 8,
+          "date": "2026-11-18",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-20",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-27",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 1,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 23,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 6,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 31,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 2,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 14,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
-          "itemCount": 0,
+          "itemCount": 1,
           "actionCount": 0
         },
         {
-          "date": "2026-11-02",
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
+          "itemCount": 1,
           "actionCount": 0
         }
       ]
     },
     {
       "name": "사이버보안 지출 재가속",
-      "verdict": "REWORK",
-      "avgScore": 1.8,
+      "verdict": "KEEP",
+      "avgScore": 38,
       "avgTrendStrengthIndex": 0,
-      "top3Days": 0,
-      "directNewsDays": 0,
-      "itemDays": 3,
-      "latestStatus": "소멸",
-      "latestScore": 0,
+      "top3Days": 6,
+      "directNewsDays": 4,
+      "itemDays": 9,
+      "latestStatus": "관찰",
+      "latestScore": 61,
       "statusCounts": {
-        "약화": 3,
-        "소멸": 7
+        "소멸": 5,
+        "부상": 1,
+        "약화": 1,
+        "지배": 2,
+        "관찰": 1
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 18,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 1,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 1,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
+          "date": "2026-11-18",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -622,60 +562,32 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-11",
-          "score": 0,
+          "date": "2026-11-20",
+          "score": 16,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 1,
+          "topRank": 2,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
+          "score": 1,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
-          "itemCount": 0,
+          "itemCount": 2,
           "actionCount": 0
         },
         {
-          "date": "2026-11-16",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
-          "score": 0,
+          "date": "2026-11-27",
+          "score": 2,
           "trendStrengthIndex": 0,
           "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        }
-      ]
-    },
-    {
-      "name": "소프트웨어 실적/AI 수익화",
-      "verdict": "REWORK",
-      "avgScore": 12.3,
-      "avgTrendStrengthIndex": 0,
-      "top3Days": 0,
-      "directNewsDays": 1,
-      "itemDays": 9,
-      "latestStatus": "약화",
-      "latestScore": 8,
-      "statusCounts": {
-        "약화": 8,
-        "소멸": 2
-      },
-      "daily": [
-        {
-          "date": "2026-10-30",
-          "score": 14,
-          "trendStrengthIndex": 0,
-          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 1,
           "topRank": null,
@@ -683,10 +595,93 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-02",
-          "score": 4,
+          "date": "2026-11-30",
+          "score": 12,
           "trendStrengthIndex": 0,
           "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 2,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 72,
+          "trendStrengthIndex": 0,
+          "status": "부상",
+          "reasonConfidence": "MEDIUM",
+          "directNewsCount": 0,
+          "topRank": 1,
+          "itemCount": 8,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 32,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": 1,
+          "itemCount": 6,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 100,
+          "trendStrengthIndex": 0,
+          "status": "지배",
+          "reasonConfidence": "MEDIUM",
+          "directNewsCount": 2,
+          "topRank": 1,
+          "itemCount": 13,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 84,
+          "trendStrengthIndex": 0,
+          "status": "지배",
+          "reasonConfidence": "MEDIUM",
+          "directNewsCount": 0,
+          "topRank": 1,
+          "itemCount": 12,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
+          "score": 61,
+          "trendStrengthIndex": 0,
+          "status": "관찰",
+          "reasonConfidence": "MEDIUM",
+          "directNewsCount": 1,
+          "topRank": 1,
+          "itemCount": 8,
+          "actionCount": 6
+        }
+      ]
+    },
+    {
+      "name": "소프트웨어 실적/AI 수익화",
+      "verdict": "REWORK",
+      "avgScore": 9.5,
+      "avgTrendStrengthIndex": 0,
+      "top3Days": 1,
+      "directNewsDays": 1,
+      "itemDays": 5,
+      "latestStatus": "소멸",
+      "latestScore": 0,
+      "statusCounts": {
+        "약화": 9,
+        "소멸": 1
+      },
+      "daily": [
+        {
+          "date": "2026-11-18",
+          "score": 6,
+          "trendStrengthIndex": 0,
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -694,63 +689,19 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-20",
           "score": 0,
           "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 3,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
-          "score": 17,
-          "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
-          "itemCount": 4,
+          "itemCount": 0,
           "actionCount": 0
         },
         {
-          "date": "2026-11-06",
-          "score": 37,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 3,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 6,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 4,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
-          "score": 14,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 4,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 9,
+          "date": "2026-11-26",
+          "score": 0,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -760,67 +711,101 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-11-27",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
           "score": 14,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
-          "itemCount": 2,
+          "itemCount": 1,
           "actionCount": 0
         },
         {
-          "date": "2026-11-17",
-          "score": 8,
+          "date": "2026-12-01",
+          "score": 46,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 1,
+          "topRank": 3,
+          "itemCount": 4,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 13,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
-          "itemCount": 3,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 16,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
           "actionCount": 0
         }
       ]
     },
     {
       "name": "위험선호 성장주 재진입",
-      "verdict": "RETIRE_WATCH",
-      "avgScore": 1.6,
+      "verdict": "REWORK",
+      "avgScore": 5.4,
       "avgTrendStrengthIndex": 0,
       "top3Days": 0,
-      "directNewsDays": 0,
+      "directNewsDays": 2,
       "itemDays": 0,
       "latestStatus": "소멸",
       "latestScore": 0,
       "statusCounts": {
-        "소멸": 10
+        "소멸": 9,
+        "약화": 1
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 7,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
-          "score": 3,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
+          "date": "2026-11-18",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -831,7 +816,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-11-20",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -842,7 +827,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-11-26",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -853,7 +838,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-09",
+          "date": "2026-11-27",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -864,18 +849,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
-          "score": 6,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
+          "date": "2026-11-30",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -886,8 +860,19 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-16",
-          "score": 0,
+          "date": "2026-12-01",
+          "score": 23,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 1,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 8,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
@@ -897,7 +882,29 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-12-04",
+          "score": 21,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 1,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 2,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -912,44 +919,98 @@
     {
       "name": "방산/안보 프리미엄",
       "verdict": "REWORK",
-      "avgScore": 12.2,
+      "avgScore": 7.8,
       "avgTrendStrengthIndex": 0,
       "top3Days": 1,
-      "directNewsDays": 3,
-      "itemDays": 4,
-      "latestStatus": "소멸",
-      "latestScore": 0,
+      "directNewsDays": 2,
+      "itemDays": 3,
+      "latestStatus": "약화",
+      "latestScore": 4,
       "statusCounts": {
-        "관찰": 1,
-        "약화": 6,
-        "소멸": 3
+        "소멸": 7,
+        "약화": 3
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 58,
+          "date": "2026-11-18",
+          "score": 0,
           "trendStrengthIndex": 0,
-          "status": "관찰",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 3,
-          "topRank": 1,
-          "itemCount": 8,
-          "actionCount": 6
-        },
-        {
-          "date": "2026-11-02",
-          "score": 17,
-          "trendStrengthIndex": 0,
-          "status": "약화",
+          "status": "소멸",
           "reasonConfidence": "LOW",
           "directNewsCount": 1,
           "topRank": null,
-          "itemCount": 3,
+          "itemCount": 1,
           "actionCount": 0
         },
         {
-          "date": "2026-11-03",
-          "score": 17,
+          "date": "2026-11-20",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-27",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 16,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 9,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 30,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -959,76 +1020,21 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
-          "score": 16,
+          "date": "2026-12-07",
+          "score": 19,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
-          "topRank": null,
+          "topRank": 3,
           "itemCount": 0,
           "actionCount": 0
         },
         {
-          "date": "2026-11-06",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 2,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
-          "score": 7,
+          "date": "2026-12-08",
+          "score": 4,
           "trendStrengthIndex": 0,
           "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 5,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 2,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -1039,76 +1045,88 @@
     },
     {
       "name": "전력망/원전/인프라 병목",
-      "verdict": "REWORK",
-      "avgScore": 3.9,
+      "verdict": "RETIRE_WATCH",
+      "avgScore": 6.1,
       "avgTrendStrengthIndex": 0,
       "top3Days": 0,
-      "directNewsDays": 2,
+      "directNewsDays": 1,
       "itemDays": 2,
-      "latestStatus": "소멸",
+      "latestStatus": "약화",
       "latestScore": 0,
       "statusCounts": {
-        "소멸": 10
+        "소멸": 7,
+        "약화": 3
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 16,
+          "date": "2026-11-18",
+          "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
-          "directNewsCount": 1,
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-20",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
           "topRank": null,
           "itemCount": 0,
           "actionCount": 0
         },
         {
-          "date": "2026-11-02",
+          "date": "2026-11-26",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-27",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
           "score": 7,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
-          "itemCount": 1,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
-          "score": 8,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
           "itemCount": 0,
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 0,
+          "date": "2026-12-03",
+          "score": 13,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
@@ -1118,10 +1136,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
-          "score": 8,
+          "date": "2026-12-04",
+          "score": 32,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 1,
           "topRank": null,
@@ -1129,10 +1147,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-11",
-          "score": 0,
+          "date": "2026-12-07",
+          "score": 9,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -1140,21 +1158,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -1166,7 +1173,7 @@
     {
       "name": "비트코인/디지털 자산 위험선호",
       "verdict": "RETIRE_WATCH",
-      "avgScore": 0,
+      "avgScore": 2.4,
       "avgTrendStrengthIndex": 0,
       "top3Days": 0,
       "directNewsDays": 0,
@@ -1178,7 +1185,7 @@
       },
       "daily": [
         {
-          "date": "2026-10-30",
+          "date": "2026-11-18",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1189,7 +1196,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-02",
+          "date": "2026-11-20",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1200,7 +1207,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-26",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1211,7 +1218,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-11-27",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1222,7 +1229,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-11-30",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1233,7 +1240,40 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-09",
+          "date": "2026-12-01",
+          "score": 3,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 5,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 16,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1244,40 +1284,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1292,98 +1299,20 @@
     {
       "name": "매크로 방어/헤지",
       "verdict": "RETIRE_WATCH",
-      "avgScore": 15,
+      "avgScore": 4.3,
       "avgTrendStrengthIndex": 0,
-      "top3Days": 1,
-      "directNewsDays": 1,
+      "top3Days": 0,
+      "directNewsDays": 0,
       "itemDays": 0,
-      "latestStatus": "소멸",
-      "latestScore": 0,
+      "latestStatus": "약화",
+      "latestScore": 1,
       "statusCounts": {
-        "약화": 6,
-        "부상": 1,
-        "소멸": 3
+        "소멸": 8,
+        "약화": 2
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 28,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
-          "score": 72,
-          "trendStrengthIndex": 0,
-          "status": "부상",
-          "reasonConfidence": "MEDIUM",
-          "directNewsCount": 2,
-          "topRank": 2,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
-          "score": 22,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
-          "score": 8,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 11,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
-          "score": 5,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
+          "date": "2026-11-18",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1394,7 +1323,73 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-11-20",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
+          "score": 8,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-27",
+          "score": 8,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 6,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 7,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
           "score": 4,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1405,10 +1400,21 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-17",
-          "score": 0,
+          "date": "2026-12-07",
+          "score": 9,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
+          "score": 1,
+          "trendStrengthIndex": 0,
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -1420,41 +1426,20 @@
     {
       "name": "Data Storage 자금 유입",
       "verdict": "RETIRE_WATCH",
-      "avgScore": 2.5,
+      "avgScore": 7.3,
       "avgTrendStrengthIndex": 0,
       "top3Days": 0,
       "directNewsDays": 0,
       "itemDays": 0,
-      "latestStatus": "소멸",
+      "latestStatus": "약화",
       "latestScore": 0,
       "statusCounts": {
-        "소멸": 10
+        "소멸": 6,
+        "약화": 4
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 10,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
-          "score": 4,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
+          "date": "2026-11-18",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1465,7 +1450,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-11-20",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1476,7 +1461,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-11-26",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1487,7 +1472,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-09",
+          "date": "2026-11-27",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1498,18 +1483,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
-          "score": 9,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
+          "date": "2026-11-30",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1520,8 +1494,8 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-16",
-          "score": 2,
+          "date": "2026-12-01",
+          "score": 23,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
@@ -1531,10 +1505,43 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-12-03",
+          "score": 15,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 21,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 14,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -1546,31 +1553,21 @@
     {
       "name": "전력 유틸리티 수요 재평가",
       "verdict": "RETIRE_WATCH",
-      "avgScore": 5.6,
+      "avgScore": 4,
       "avgTrendStrengthIndex": 0,
       "top3Days": 0,
-      "directNewsDays": 1,
+      "directNewsDays": 0,
       "itemDays": 0,
       "latestStatus": "소멸",
       "latestScore": 0,
       "statusCounts": {
-        "소멸": 10
+        "소멸": 8,
+        "약화": 2
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 27,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 1,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
-          "score": 9,
+          "date": "2026-11-18",
+          "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
@@ -1580,8 +1577,8 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-03",
-          "score": 1,
+          "date": "2026-11-20",
+          "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
@@ -1591,7 +1588,51 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-11-26",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-27",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 8,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
           "score": 7,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1602,10 +1643,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-06",
-          "score": 0,
+          "date": "2026-12-04",
+          "score": 18,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -1613,10 +1654,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-09",
-          "score": 0,
+          "date": "2026-12-07",
+          "score": 7,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -1624,40 +1665,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
-          "score": 12,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -1671,21 +1679,21 @@
     },
     {
       "name": "필수소비재 음료 방어 성장",
-      "verdict": "KEEP",
-      "avgScore": 24.9,
+      "verdict": "RETIRE_WATCH",
+      "avgScore": 2.7,
       "avgTrendStrengthIndex": 0,
-      "top3Days": 4,
+      "top3Days": 0,
       "directNewsDays": 0,
-      "itemDays": 2,
+      "itemDays": 0,
       "latestStatus": "약화",
-      "latestScore": 17,
+      "latestScore": 5,
       "statusCounts": {
         "약화": 10
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 14,
+          "date": "2026-11-18",
+          "score": 0,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -1695,30 +1703,8 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-02",
-          "score": 36,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": 3,
-          "itemCount": 8,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
-          "score": 41,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": 2,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
-          "score": 20,
+          "date": "2026-11-20",
+          "score": 0,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -1728,19 +1714,8 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-06",
-          "score": 47,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": 3,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 17,
+          "date": "2026-11-26",
+          "score": 1,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -1750,8 +1725,8 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
-          "score": 21,
+          "date": "2026-11-27",
+          "score": 1,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -1761,19 +1736,8 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-11",
-          "score": 22,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": 3,
-          "itemCount": 1,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 14,
+          "date": "2026-11-30",
+          "score": 3,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -1783,8 +1747,52 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-17",
-          "score": 17,
+          "date": "2026-12-01",
+          "score": 9,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 8,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
+          "score": 5,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -1797,123 +1805,123 @@
     },
     {
       "name": "Aerospace & Defense 자금 유입",
-      "verdict": "REWORK",
-      "avgScore": 12.3,
+      "verdict": "RETIRE_WATCH",
+      "avgScore": 5.2,
       "avgTrendStrengthIndex": 0,
-      "top3Days": 1,
-      "directNewsDays": 3,
-      "itemDays": 1,
-      "latestStatus": "소멸",
+      "top3Days": 0,
+      "directNewsDays": 1,
+      "itemDays": 0,
+      "latestStatus": "약화",
       "latestScore": 0,
       "statusCounts": {
-        "약화": 9,
-        "소멸": 1
+        "소멸": 7,
+        "약화": 3
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 48,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 2,
-          "topRank": 2,
-          "itemCount": 6,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
-          "score": 20,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 1,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
-          "score": 14,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 1,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
-          "score": 14,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 1,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
-          "score": 20,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 4,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 2,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-20",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-27",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 15,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 4,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 23,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 1,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 10,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -1925,98 +1933,31 @@
     {
       "name": "바이오/헬스케어 촉매",
       "verdict": "KEEP",
-      "avgScore": 24,
+      "avgScore": 31,
       "avgTrendStrengthIndex": 0,
-      "top3Days": 4,
+      "top3Days": 7,
       "directNewsDays": 1,
-      "itemDays": 5,
+      "itemDays": 8,
       "latestStatus": "약화",
-      "latestScore": 19,
+      "latestScore": 30,
       "statusCounts": {
-        "소멸": 3,
-        "약화": 7
+        "약화": 10
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 32,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 1,
-          "topRank": 3,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
-          "score": 28,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 2,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
-          "score": 11,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
-          "score": 35,
+          "date": "2026-11-18",
+          "score": 17,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": 2,
-          "itemCount": 3,
+          "itemCount": 2,
           "actionCount": 0
         },
         {
-          "date": "2026-11-06",
-          "score": 24,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 3,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
+          "date": "2026-11-20",
           "score": 18,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
-          "score": 22,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 27,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -2026,25 +1967,91 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-16",
-          "score": 24,
+          "date": "2026-11-26",
+          "score": 49,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
-          "topRank": 2,
+          "topRank": 1,
           "itemCount": 3,
           "actionCount": 0
         },
         {
-          "date": "2026-11-17",
-          "score": 19,
+          "date": "2026-11-27",
+          "score": 49,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": 1,
+          "itemCount": 3,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 34,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": 1,
+          "itemCount": 4,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 39,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 2,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 15,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
           "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 20,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 1,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 39,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": 2,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
+          "score": 30,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": 3,
+          "itemCount": 2,
           "actionCount": 0
         }
       ]
@@ -2052,22 +2059,89 @@
     {
       "name": "Internet Content 자금 유입",
       "verdict": "RETIRE_WATCH",
-      "avgScore": 0.3,
+      "avgScore": 6.5,
       "avgTrendStrengthIndex": 0,
       "top3Days": 0,
       "directNewsDays": 0,
       "itemDays": 0,
-      "latestStatus": "소멸",
-      "latestScore": 0,
+      "latestStatus": "약화",
+      "latestScore": 8,
       "statusCounts": {
-        "소멸": 10
+        "소멸": 5,
+        "약화": 5
       },
       "daily": [
         {
-          "date": "2026-10-30",
+          "date": "2026-11-18",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-20",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-27",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 46,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
           "score": 3,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -2075,10 +2149,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-02",
-          "score": 0,
+          "date": "2026-12-04",
+          "score": 8,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -2086,10 +2160,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-12-07",
           "score": 0,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -2097,76 +2171,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
-          "score": 0,
+          "date": "2026-12-08",
+          "score": 8,
           "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -2177,21 +2185,22 @@
     },
     {
       "name": "Specialty Business Services 자금 유입",
-      "verdict": "RETIRE_WATCH",
-      "avgScore": 21,
+      "verdict": "REWORK",
+      "avgScore": 10.4,
       "avgTrendStrengthIndex": 0,
       "top3Days": 2,
-      "directNewsDays": 1,
-      "itemDays": 1,
-      "latestStatus": "약화",
-      "latestScore": 6,
+      "directNewsDays": 2,
+      "itemDays": 0,
+      "latestStatus": "소멸",
+      "latestScore": 0,
       "statusCounts": {
-        "약화": 10
+        "약화": 6,
+        "소멸": 4
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 20,
+          "date": "2026-11-18",
+          "score": 5,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -2201,10 +2210,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-02",
-          "score": 24,
+          "date": "2026-11-20",
+          "score": 0,
           "trendStrengthIndex": 0,
-          "status": "약화",
+          "status": "소멸",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -2212,41 +2221,30 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-03",
-          "score": 33,
+          "date": "2026-11-26",
+          "score": 28,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
-          "directNewsCount": 0,
+          "directNewsCount": 2,
           "topRank": 3,
           "itemCount": 0,
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
-          "score": 19,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 39,
+          "date": "2026-11-27",
+          "score": 28,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 1,
-          "topRank": null,
+          "topRank": 3,
           "itemCount": 0,
           "actionCount": 0
         },
         {
-          "date": "2026-11-09",
-          "score": 13,
+          "date": "2026-11-30",
+          "score": 16,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -2256,19 +2254,8 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
-          "score": 37,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": 2,
-          "itemCount": 7,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 12,
+          "date": "2026-12-01",
+          "score": 18,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -2278,21 +2265,43 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-16",
-          "score": 7,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
+          "date": "2026-12-03",
           "score": 6,
           "trendStrengthIndex": 0,
           "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 3,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -2304,65 +2313,20 @@
     {
       "name": "Integrated Oil & Gas 자금 유입",
       "verdict": "RETIRE_WATCH",
-      "avgScore": 16.7,
+      "avgScore": 2.5,
       "avgTrendStrengthIndex": 0,
-      "top3Days": 1,
-      "directNewsDays": 1,
-      "itemDays": 1,
-      "latestStatus": "소멸",
+      "top3Days": 0,
+      "directNewsDays": 0,
+      "itemDays": 0,
+      "latestStatus": "약화",
       "latestScore": 0,
       "statusCounts": {
-        "약화": 4,
-        "지배": 1,
-        "소멸": 5
+        "소멸": 7,
+        "약화": 3
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 32,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
-          "score": 89,
-          "trendStrengthIndex": 0,
-          "status": "지배",
-          "reasonConfidence": "MEDIUM",
-          "directNewsCount": 2,
-          "topRank": 1,
-          "itemCount": 4,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
-          "score": 20,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
-          "score": 11,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
+          "date": "2026-11-18",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -2373,7 +2337,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-09",
+          "date": "2026-11-20",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -2384,18 +2348,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
-          "score": 11,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
+          "date": "2026-11-26",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -2406,8 +2359,52 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-16",
-          "score": 4,
+          "date": "2026-11-27",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 8,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 9,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 5,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -2417,10 +2414,21 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-12-07",
+          "score": 3,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -2432,20 +2440,64 @@
     {
       "name": "소비 회복/방어주 선별",
       "verdict": "RETIRE_WATCH",
-      "avgScore": 8.3,
+      "avgScore": 8.2,
       "avgTrendStrengthIndex": 0,
       "top3Days": 0,
-      "directNewsDays": 1,
-      "itemDays": 0,
-      "latestStatus": "소멸",
+      "directNewsDays": 0,
+      "itemDays": 2,
+      "latestStatus": "약화",
       "latestScore": 0,
       "statusCounts": {
-        "약화": 7,
-        "소멸": 3
+        "소멸": 1,
+        "약화": 9
       },
       "daily": [
         {
-          "date": "2026-10-30",
+          "date": "2026-11-18",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-20",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
+          "score": 19,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 3,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-27",
+          "score": 19,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 3,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
           "score": 3,
           "trendStrengthIndex": 0,
           "status": "약화",
@@ -2456,7 +2508,18 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-02",
+          "date": "2026-12-01",
+          "score": 31,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
           "score": 4,
           "trendStrengthIndex": 0,
           "status": "약화",
@@ -2467,8 +2530,8 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-03",
-          "score": 5,
+          "date": "2026-12-04",
+          "score": 6,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -2478,62 +2541,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 27,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 11,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
-          "score": 30,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 1,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 3,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
+          "date": "2026-12-07",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "약화",
@@ -2544,10 +2552,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -2559,31 +2567,20 @@
     {
       "name": "Travel Services 자금 유입",
       "verdict": "RETIRE_WATCH",
-      "avgScore": 14.1,
+      "avgScore": 4,
       "avgTrendStrengthIndex": 0,
-      "top3Days": 2,
-      "directNewsDays": 1,
-      "itemDays": 2,
-      "latestStatus": "약화",
-      "latestScore": 5,
+      "top3Days": 0,
+      "directNewsDays": 0,
+      "itemDays": 0,
+      "latestStatus": "소멸",
+      "latestScore": 0,
       "statusCounts": {
-        "약화": 9,
-        "소멸": 1
+        "소멸": 4,
+        "약화": 6
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
+          "date": "2026-11-18",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -2594,8 +2591,19 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-03",
-          "score": 6,
+          "date": "2026-11-20",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
+          "score": 0,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -2605,7 +2613,40 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-11-27",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 19,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 11,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
           "score": 4,
           "trendStrengthIndex": 0,
           "status": "약화",
@@ -2616,8 +2657,19 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-06",
-          "score": 26,
+          "date": "2026-12-04",
+          "score": 6,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 0,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -2627,54 +2679,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-09",
-          "score": 38,
+          "date": "2026-12-08",
+          "score": 0,
           "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": 1,
-          "itemCount": 3,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
-          "score": 43,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 1,
-          "topRank": 1,
-          "itemCount": 3,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 12,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 7,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
-          "score": 5,
-          "trendStrengthIndex": 0,
-          "status": "약화",
+          "status": "소멸",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -2686,19 +2694,20 @@
     {
       "name": "Bitcoin Mining 자금 유입",
       "verdict": "RETIRE_WATCH",
-      "avgScore": 1.5,
+      "avgScore": 7.9,
       "avgTrendStrengthIndex": 0,
-      "top3Days": 0,
+      "top3Days": 2,
       "directNewsDays": 0,
-      "itemDays": 0,
+      "itemDays": 2,
       "latestStatus": "소멸",
       "latestScore": 0,
       "statusCounts": {
-        "소멸": 10
+        "소멸": 7,
+        "약화": 3
       },
       "daily": [
         {
-          "date": "2026-10-30",
+          "date": "2026-11-18",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -2709,7 +2718,18 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-02",
+          "date": "2026-11-20",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -2720,7 +2740,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-27",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -2731,7 +2751,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-11-30",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -2742,8 +2762,8 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-06",
-          "score": 0,
+          "date": "2026-12-01",
+          "score": 13,
           "trendStrengthIndex": 0,
           "status": "소멸",
           "reasonConfidence": "LOW",
@@ -2753,10 +2773,32 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-09",
-          "score": 3,
+          "date": "2026-12-03",
+          "score": 17,
           "trendStrengthIndex": 0,
-          "status": "소멸",
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": 3,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 33,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": 3,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 16,
+          "trendStrengthIndex": 0,
+          "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -2764,40 +2806,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
-          "score": 9,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 3,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "소멸",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -2812,7 +2821,7 @@
     {
       "name": "Medical Devices 자금 유입",
       "verdict": "RETIRE_WATCH",
-      "avgScore": 4.4,
+      "avgScore": 1.6,
       "avgTrendStrengthIndex": 0,
       "top3Days": 0,
       "directNewsDays": 0,
@@ -2820,67 +2829,12 @@
       "latestStatus": "소멸",
       "latestScore": 0,
       "statusCounts": {
-        "약화": 8,
-        "소멸": 2
+        "소멸": 5,
+        "약화": 5
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 4,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
-          "score": 11,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
-          "score": 5,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
-          "score": 2,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 13,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
+          "date": "2026-11-18",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -2891,10 +2845,10 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
-          "score": 9,
+          "date": "2026-11-20",
+          "score": 0,
           "trendStrengthIndex": 0,
-          "status": "약화",
+          "status": "소멸",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": null,
@@ -2902,7 +2856,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-11",
+          "date": "2026-11-26",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "약화",
@@ -2913,7 +2867,7 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-11-27",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "약화",
@@ -2924,7 +2878,62 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-30",
+          "score": 1,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 12,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 3,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
           "score": 0,
           "trendStrengthIndex": 0,
           "status": "소멸",
@@ -2939,159 +2948,42 @@
     {
       "name": "Discount Stores 자금 유입",
       "verdict": "KEEP",
-      "avgScore": 30.1,
+      "avgScore": 12.7,
       "avgTrendStrengthIndex": 0,
-      "top3Days": 6,
+      "top3Days": 3,
       "directNewsDays": 0,
-      "itemDays": 4,
+      "itemDays": 1,
       "latestStatus": "약화",
-      "latestScore": 35,
+      "latestScore": 1,
       "statusCounts": {
-        "약화": 8,
-        "관찰": 2
+        "약화": 10
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 8,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
-          "score": 36,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
-          "score": 50,
-          "trendStrengthIndex": 0,
-          "status": "관찰",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": 1,
-          "itemCount": 11,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
+          "date": "2026-11-18",
           "score": 23,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
-          "topRank": 3,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 55,
-          "trendStrengthIndex": 0,
-          "status": "관찰",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
           "topRank": 1,
-          "itemCount": 3,
+          "itemCount": 2,
           "actionCount": 0
         },
         {
-          "date": "2026-11-09",
-          "score": 31,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": 2,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
-          "score": 23,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 20,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 20,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": 3,
-          "itemCount": 1,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
-          "score": 35,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": 2,
-          "itemCount": 3,
-          "actionCount": 0
-        }
-      ]
-    },
-    {
-      "name": "Staffing & Employment 자금 유입",
-      "verdict": "KEEP",
-      "avgScore": 27.8,
-      "avgTrendStrengthIndex": 0,
-      "top3Days": 6,
-      "directNewsDays": 2,
-      "itemDays": 3,
-      "latestStatus": "약화",
-      "latestScore": 37,
-      "statusCounts": {
-        "약화": 9,
-        "관찰": 1
-      },
-      "daily": [
-        {
-          "date": "2026-10-30",
+          "date": "2026-11-20",
           "score": 14,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
-          "topRank": null,
+          "topRank": 3,
           "itemCount": 0,
           "actionCount": 0
         },
         {
-          "date": "2026-11-02",
-          "score": 20,
+          "date": "2026-11-26",
+          "score": 17,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -3101,8 +2993,8 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-03",
-          "score": 25,
+          "date": "2026-11-27",
+          "score": 17,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -3112,30 +3004,8 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-04",
-          "score": 37,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 2,
-          "topRank": 1,
-          "itemCount": 7,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 50,
-          "trendStrengthIndex": 0,
-          "status": "관찰",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": 2,
-          "itemCount": 4,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 28,
+          "date": "2026-11-30",
+          "score": 21,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
@@ -3145,29 +3015,29 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-10",
-          "score": 34,
+          "date": "2026-12-01",
+          "score": 23,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
-          "topRank": 3,
+          "topRank": null,
           "itemCount": 0,
           "actionCount": 0
         },
         {
-          "date": "2026-11-11",
-          "score": 24,
+          "date": "2026-12-03",
+          "score": 0,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
-          "topRank": 2,
-          "itemCount": 5,
+          "topRank": null,
+          "itemCount": 0,
           "actionCount": 0
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-12-04",
           "score": 9,
           "trendStrengthIndex": 0,
           "status": "약화",
@@ -3178,13 +3048,151 @@
           "actionCount": 0
         },
         {
-          "date": "2026-11-17",
-          "score": 37,
+          "date": "2026-12-07",
+          "score": 2,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
-          "directNewsCount": 2,
-          "topRank": 1,
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
+          "score": 1,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        }
+      ]
+    },
+    {
+      "name": "Staffing & Employment 자금 유입",
+      "verdict": "RETIRE_WATCH",
+      "avgScore": 13.4,
+      "avgTrendStrengthIndex": 0,
+      "top3Days": 0,
+      "directNewsDays": 0,
+      "itemDays": 0,
+      "latestStatus": "약화",
+      "latestScore": 7,
+      "statusCounts": {
+        "약화": 9,
+        "소멸": 1
+      },
+      "daily": [
+        {
+          "date": "2026-11-18",
+          "score": 3,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-20",
+          "score": 0,
+          "trendStrengthIndex": 0,
+          "status": "소멸",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
+          "score": 19,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-27",
+          "score": 19,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 20,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 33,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 16,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 10,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 7,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
+          "score": 7,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
           "itemCount": 0,
           "actionCount": 0
         }
@@ -3192,127 +3200,126 @@
     },
     {
       "name": "Telecom Services 자금 유입",
-      "verdict": "REWORK",
-      "avgScore": 5.1,
+      "verdict": "KEEP",
+      "avgScore": 24.3,
       "avgTrendStrengthIndex": 0,
-      "top3Days": 2,
-      "directNewsDays": 0,
-      "itemDays": 2,
+      "top3Days": 7,
+      "directNewsDays": 2,
+      "itemDays": 8,
       "latestStatus": "약화",
-      "latestScore": 25,
+      "latestScore": 33,
       "statusCounts": {
-        "없음": 8,
-        "약화": 2
+        "약화": 10
       },
       "daily": [
         {
-          "date": "2026-10-30",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "없음",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-02",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "없음",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-03",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "없음",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-04",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "없음",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-06",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "없음",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-09",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "없음",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-10",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "없음",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-11",
-          "score": 0,
-          "trendStrengthIndex": 0,
-          "status": "없음",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": null,
-          "itemCount": 0,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-16",
-          "score": 26,
-          "trendStrengthIndex": 0,
-          "status": "약화",
-          "reasonConfidence": "LOW",
-          "directNewsCount": 0,
-          "topRank": 1,
-          "itemCount": 4,
-          "actionCount": 0
-        },
-        {
-          "date": "2026-11-17",
-          "score": 25,
+          "date": "2026-11-18",
+          "score": 14,
           "trendStrengthIndex": 0,
           "status": "약화",
           "reasonConfidence": "LOW",
           "directNewsCount": 0,
           "topRank": 3,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-20",
+          "score": 7,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 1,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-26",
+          "score": 32,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 1,
+          "topRank": 2,
+          "itemCount": 5,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-27",
+          "score": 32,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 1,
+          "topRank": 2,
+          "itemCount": 5,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 33,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": 2,
           "itemCount": 3,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 47,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": 2,
+          "itemCount": 2,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-03",
+          "score": 24,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": 2,
+          "itemCount": 3,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 15,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-07",
+          "score": 6,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": null,
+          "itemCount": 0,
+          "actionCount": 0
+        },
+        {
+          "date": "2026-12-08",
+          "score": 33,
+          "trendStrengthIndex": 0,
+          "status": "약화",
+          "reasonConfidence": "LOW",
+          "directNewsCount": 0,
+          "topRank": 2,
+          "itemCount": 4,
           "actionCount": 0
         }
       ]
@@ -3320,26 +3327,111 @@
   ],
   "newCandidates": [
     {
-      "key": "Biotechnology",
-      "proposedName": "바이오/헬스케어 촉매",
-      "discoveryScore": 166.8,
-      "recurrenceDays": 8,
-      "avgCandidateScore": 89.5,
-      "avgRawScore": 92.3,
-      "avgRelativeVolume": 1.58,
+      "key": "Cybersecurity",
+      "proposedName": "사이버보안 지출 재가속",
+      "discoveryScore": 230.3,
+      "recurrenceDays": 5,
+      "avgCandidateScore": 90,
+      "avgRawScore": 94.4,
+      "avgRelativeVolume": 1.33,
       "confidenceCounts": {
-        "HIGH": 1,
-        "MEDIUM": 20,
-        "LOW": 1
+        "MEDIUM": 15,
+        "HIGH": 13,
+        "LOW": 6
       },
       "linkedNarratives": [
-        "Aerospace & Defense 자금 유입",
-        "필수소비재 음료 방어 성장",
-        "바이오/헬스케어 촉매",
-        "Discount Stores 자금 유입"
+        "사이버보안 지출 재가속"
+      ],
+      "overlapWithExistingTemplateCount": 2,
+      "members": [
+        {
+          "ticker": "FTNT",
+          "name": "Fortinet Inc.",
+          "assetType": "STOCK",
+          "sector": "Technology",
+          "industry": "Cybersecurity",
+          "alreadyCovered": false
+        },
+        {
+          "ticker": "PANW",
+          "name": "Palo Alto Networks Inc.",
+          "assetType": "STOCK",
+          "sector": "Technology",
+          "industry": "Cybersecurity",
+          "alreadyCovered": false
+        },
+        {
+          "ticker": "CRWD",
+          "name": "CrowdStrike Holdings Inc.",
+          "assetType": "STOCK",
+          "sector": "Technology",
+          "industry": "Cybersecurity",
+          "alreadyCovered": true
+        },
+        {
+          "ticker": "ZS",
+          "name": "Zscaler Inc.",
+          "assetType": "STOCK",
+          "sector": "Technology",
+          "industry": "Cybersecurity",
+          "alreadyCovered": true
+        }
+      ],
+      "proposedDefinition": {
+        "name": "사이버보안 지출 재가속",
+        "etfs": [
+          "HACK",
+          "CIBR",
+          "IHAK",
+          "IGV"
+        ],
+        "stocks": [
+          "ZS",
+          "PANW",
+          "FTNT",
+          "CRWD"
+        ],
+        "nextBuyer": "사이버보안 지출 재가속을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
+        "preferredEtfs": [
+          "HACK",
+          "CIBR",
+          "IHAK"
+        ],
+        "preferredStocks": [
+          "ZS",
+          "PANW",
+          "FTNT",
+          "CRWD"
+        ],
+        "breakCondition": "HACK 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
+        "todayAction": "기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입"
+      }
+    },
+    {
+      "key": "Biotechnology",
+      "proposedName": "바이오/헬스케어 촉매",
+      "discoveryScore": 145.3,
+      "recurrenceDays": 8,
+      "avgCandidateScore": 76.2,
+      "avgRawScore": 76.2,
+      "avgRelativeVolume": 1.98,
+      "confidenceCounts": {
+        "LOW": 6,
+        "MEDIUM": 14
+      },
+      "linkedNarratives": [
+        "바이오/헬스케어 촉매"
       ],
       "overlapWithExistingTemplateCount": 5,
       "members": [
+        {
+          "ticker": "ALNY",
+          "name": "Alnylam Pharmaceuticals Inc.",
+          "assetType": "STOCK",
+          "sector": "Healthcare",
+          "industry": "Biotechnology",
+          "alreadyCovered": false
+        },
         {
           "ticker": "AMGN",
           "name": "Amgen Inc.",
@@ -3387,21 +3479,22 @@
           "QQQ"
         ],
         "stocks": [
-          "AMGN",
-          "VRTX",
-          "GILD",
           "REGN",
-          "INSM"
+          "INSM",
+          "ALNY",
+          "GILD",
+          "AMGN",
+          "VRTX"
         ],
         "nextBuyer": "바이오/헬스케어 촉매을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
         "preferredEtfs": [
           "QQQ"
         ],
         "preferredStocks": [
-          "AMGN",
-          "VRTX",
-          "GILD",
-          "REGN"
+          "REGN",
+          "INSM",
+          "ALNY",
+          "GILD"
         ],
         "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
         "todayAction": "기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입"
@@ -3410,17 +3503,17 @@
     {
       "key": "Telecom Services",
       "proposedName": "Telecom Services 자금 유입",
-      "discoveryScore": 105,
-      "recurrenceDays": 5,
-      "avgCandidateScore": 90,
-      "avgRawScore": 90,
-      "avgRelativeVolume": 1.25,
+      "discoveryScore": 111.1,
+      "recurrenceDays": 6,
+      "avgCandidateScore": 81.2,
+      "avgRawScore": 81.2,
+      "avgRelativeVolume": 1.32,
       "confidenceCounts": {
-        "MEDIUM": 14
+        "HIGH": 4,
+        "LOW": 4,
+        "MEDIUM": 4
       },
       "linkedNarratives": [
-        "Staffing & Employment 자금 유입",
-        "Specialty Business Services 자금 유입",
         "Telecom Services 자금 유입"
       ],
       "overlapWithExistingTemplateCount": 2,
@@ -3468,40 +3561,90 @@
       }
     },
     {
+      "key": "Software",
+      "proposedName": "소프트웨어 실적/AI 수익화",
+      "discoveryScore": 75.9,
+      "recurrenceDays": 2,
+      "avgCandidateScore": 90.5,
+      "avgRawScore": 93.5,
+      "avgRelativeVolume": 1.28,
+      "confidenceCounts": {
+        "HIGH": 3
+      },
+      "linkedNarratives": [
+        "소프트웨어 실적/AI 수익화"
+      ],
+      "overlapWithExistingTemplateCount": 1,
+      "members": [
+        {
+          "ticker": "SHOP",
+          "name": "Shopify Inc.",
+          "assetType": "STOCK",
+          "sector": "Technology",
+          "industry": "Software",
+          "alreadyCovered": false
+        },
+        {
+          "ticker": "APP",
+          "name": "AppLovin Corporation",
+          "assetType": "STOCK",
+          "sector": "Technology",
+          "industry": "Software",
+          "alreadyCovered": true
+        }
+      ],
+      "proposedDefinition": {
+        "name": "소프트웨어 실적/AI 수익화",
+        "etfs": [
+          "IGV",
+          "AIQ",
+          "QQQ"
+        ],
+        "stocks": [
+          "APP",
+          "SHOP"
+        ],
+        "nextBuyer": "소프트웨어 실적/AI 수익화을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
+        "preferredEtfs": [
+          "IGV",
+          "AIQ",
+          "QQQ"
+        ],
+        "preferredStocks": [
+          "APP",
+          "SHOP"
+        ],
+        "breakCondition": "IGV 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
+        "todayAction": "기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입"
+      }
+    },
+    {
       "key": "Aerospace & Defense",
       "proposedName": "Aerospace & Defense 자금 유입",
-      "discoveryScore": 104.4,
-      "recurrenceDays": 1,
-      "avgCandidateScore": 84.6,
-      "avgRawScore": 86.5,
-      "avgRelativeVolume": 1.66,
+      "discoveryScore": 44.1,
+      "recurrenceDays": 2,
+      "avgCandidateScore": 66,
+      "avgRawScore": 66,
+      "avgRelativeVolume": 1.21,
       "confidenceCounts": {
-        "HIGH": 8
+        "MEDIUM": 1
       },
       "linkedNarratives": [
         "방산/안보 프리미엄"
       ],
-      "overlapWithExistingTemplateCount": 3,
+      "overlapWithExistingTemplateCount": 1,
       "members": [
         {
-          "ticker": "KTOS",
-          "name": "Kratos Defense & Security Solutions",
+          "ticker": "AXON",
+          "name": "Axon Enterprise Inc.",
           "assetType": "STOCK",
           "sector": "Industrials",
           "industry": "Aerospace & Defense",
-          "alreadyCovered": true
+          "alreadyCovered": false
         },
         {
-          "ticker": "LMT",
-          "name": "Lockheed Martin",
-          "assetType": "STOCK",
-          "sector": "Industrials",
-          "industry": "Aerospace & Defense",
-          "alreadyCovered": true
-        },
-        {
-          "ticker": "RTX",
-          "name": "RTX",
+          "ticker": "NOC",
+          "name": "Northrop Grumman",
           "assetType": "STOCK",
           "sector": "Industrials",
           "industry": "Aerospace & Defense",
@@ -3516,9 +3659,8 @@
           "IWM"
         ],
         "stocks": [
-          "LMT",
-          "RTX",
-          "KTOS"
+          "NOC",
+          "AXON"
         ],
         "nextBuyer": "Aerospace & Defense 자금 유입을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
         "preferredEtfs": [
@@ -3527,130 +3669,8 @@
           "IWM"
         ],
         "preferredStocks": [
-          "LMT",
-          "RTX",
-          "KTOS"
-        ],
-        "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
-        "todayAction": "기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입"
-      }
-    },
-    {
-      "key": "Discount Stores",
-      "proposedName": "Discount Stores 자금 유입",
-      "discoveryScore": 78.9,
-      "recurrenceDays": 4,
-      "avgCandidateScore": 82.7,
-      "avgRawScore": 82.7,
-      "avgRelativeVolume": 1.48,
-      "confidenceCounts": {
-        "MEDIUM": 8,
-        "LOW": 1
-      },
-      "linkedNarratives": [
-        "Discount Stores 자금 유입"
-      ],
-      "overlapWithExistingTemplateCount": 2,
-      "members": [
-        {
-          "ticker": "COST",
-          "name": "Costco Wholesale Corporation",
-          "assetType": "STOCK",
-          "sector": "Consumer Defensive",
-          "industry": "Discount Stores",
-          "alreadyCovered": true
-        },
-        {
-          "ticker": "WMT",
-          "name": "Walmart Inc.",
-          "assetType": "STOCK",
-          "sector": "Consumer Defensive",
-          "industry": "Discount Stores",
-          "alreadyCovered": true
-        }
-      ],
-      "proposedDefinition": {
-        "name": "Discount Stores 자금 유입",
-        "etfs": [
-          "QQQ"
-        ],
-        "stocks": [
-          "WMT",
-          "COST"
-        ],
-        "nextBuyer": "Discount Stores 자금 유입을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
-        "preferredEtfs": [
-          "QQQ"
-        ],
-        "preferredStocks": [
-          "WMT",
-          "COST"
-        ],
-        "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
-        "todayAction": "기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입"
-      }
-    },
-    {
-      "key": "Beverages",
-      "proposedName": "필수소비재 음료 방어 성장",
-      "discoveryScore": 76.5,
-      "recurrenceDays": 4,
-      "avgCandidateScore": 79,
-      "avgRawScore": 79,
-      "avgRelativeVolume": 1.99,
-      "confidenceCounts": {
-        "MEDIUM": 5,
-        "LOW": 1
-      },
-      "linkedNarratives": [
-        "필수소비재 음료 방어 성장",
-        "Discount Stores 자금 유입"
-      ],
-      "overlapWithExistingTemplateCount": 3,
-      "members": [
-        {
-          "ticker": "CCEP",
-          "name": "Coca-Cola Europacific Partners PLC",
-          "assetType": "STOCK",
-          "sector": "Consumer Defensive",
-          "industry": "Beverages",
-          "alreadyCovered": true
-        },
-        {
-          "ticker": "KDP",
-          "name": "Keurig Dr Pepper Inc.",
-          "assetType": "STOCK",
-          "sector": "Consumer Defensive",
-          "industry": "Beverages",
-          "alreadyCovered": true
-        },
-        {
-          "ticker": "PEP",
-          "name": "PepsiCo Inc.",
-          "assetType": "STOCK",
-          "sector": "Consumer Defensive",
-          "industry": "Beverages",
-          "alreadyCovered": true
-        }
-      ],
-      "proposedDefinition": {
-        "name": "필수소비재 음료 방어 성장",
-        "etfs": [
-          "QQQ"
-        ],
-        "stocks": [
-          "KDP",
-          "PEP",
-          "CCEP"
-        ],
-        "nextBuyer": "필수소비재 음료 방어 성장을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
-        "preferredEtfs": [
-          "QQQ"
-        ],
-        "preferredStocks": [
-          "KDP",
-          "PEP",
-          "CCEP"
+          "NOC",
+          "AXON"
         ],
         "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
         "todayAction": "기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입"
