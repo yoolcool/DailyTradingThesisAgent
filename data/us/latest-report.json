@@ -13,13 +13,13 @@
     ],
     "sessionLabel": "US regular session"
   },
-  "reportDate": "2026-12-17",
-  "generatedAt": "2026년 12월 17일 목요일 PM 12:03",
+  "reportDate": "2026-12-18",
+  "generatedAt": "2026년 12월 18일 금요일 AM 10:58",
   "marketRegimeAssessment": {
-    "label": "중립-하락",
-    "score": 32,
-    "actionBias": "매크로 부담 우선, 현금 비중과 손절 기준 강화",
-    "conclusion": "주요 지수 또는 매크로 중 하나가 약세장 쪽으로 기울었다. 반등 확인 전까지 진입 크기를 줄인다.",
+    "label": "중립",
+    "score": 47,
+    "actionBias": "강한 테마만 선별, 신규 추격 제한",
+    "conclusion": "기술 점수 43, 매크로 점수 54로 방향성이 엇갈린다. 후보별 게이트를 더 엄격히 본다.",
     "reliability": {
       "grade": "HIGH",
       "score": 100,
@@ -38,16 +38,16 @@
       ]
     },
     "change": {
-      "status": "UNCHANGED",
-      "label": "유지",
+      "status": "IMPROVED",
+      "label": "개선",
       "previousLabel": "중립-하락",
-      "previousScore": 33,
-      "scoreDelta": -1,
-      "summary": "중립-하락 유지, 점수 변화는 제한적이다(-1점)."
+      "previousScore": 32,
+      "scoreDelta": 15,
+      "summary": "중립-하락에서 중립으로 개선됐다(+15점)."
     },
     "technical": {
-      "score": 23,
-      "label": "하락 추세",
+      "score": 43,
+      "label": "방향성 중립",
       "benchmarks": [
         {
           "ticker": "^GSPC",
@@ -58,19 +58,19 @@
           "weight": 0.5,
           "dataStatus": "ok",
           "dataFreshness": "FRESH",
-          "score": 45,
-          "lastClose": 6974.0801,
-          "dataDate": "2026-12-16",
-          "dailyChangePct": 1.17,
-          "return5dPct": -3.91,
-          "return20dPct": -4.99,
-          "return60dPct": -10,
-          "drawdownFrom52wHighPct": -11.1,
-          "ma50": 7460.41,
+          "score": 64,
+          "lastClose": 7196.6001,
+          "dataDate": "2026-12-17",
+          "dailyChangePct": 3.19,
+          "return5dPct": 2.13,
+          "return20dPct": -1.73,
+          "return60dPct": -7,
+          "drawdownFrom52wHighPct": -8.26,
+          "ma50": 7448.3,
           "ma200": null,
           "aboveMa50": false,
           "aboveMa200": true,
-          "reason": "50일선 아래, 200일선 위, 20일 -4.99%, 60일 -10.00%, 52주 고점 대비 -11.10% -> 기술 점수 45"
+          "reason": "50일선 아래, 200일선 위, 20일 -1.73%, 60일 -7.00%, 52주 고점 대비 -8.26% -> 기술 점수 64"
         },
         {
           "ticker": "^NDX",
@@ -81,37 +81,37 @@
           "weight": 0.5,
           "dataStatus": "ok",
           "dataFreshness": "FRESH",
-          "score": 0,
-          "lastClose": 26252.6816,
-          "dataDate": "2026-12-16",
-          "dailyChangePct": 2.04,
-          "return5dPct": -2.23,
-          "return20dPct": -2.77,
-          "return60dPct": -15,
-          "drawdownFrom52wHighPct": -16.29,
-          "ma50": 28002.51,
+          "score": 21,
+          "lastClose": 27406.2949,
+          "dataDate": "2026-12-17",
+          "dailyChangePct": 4.39,
+          "return5dPct": 5.49,
+          "return20dPct": 1.07,
+          "return60dPct": -10,
+          "drawdownFrom52wHighPct": -12.61,
+          "ma50": 27927.43,
           "ma200": null,
           "aboveMa50": false,
           "aboveMa200": false,
-          "reason": "50일선 아래, 200일선 아래, 20일 -2.77%, 60일 -15.00%, 52주 고점 대비 -16.29% -> 기술 점수 0"
+          "reason": "50일선 아래, 200일선 아래, 20일 +1.07%, 60일 -10.00%, 52주 고점 대비 -12.61% -> 기술 점수 21"
         }
       ]
     },
     "macro": {
-      "score": 51,
-      "label": "매크로 중립",
-      "summary": "환율/글로벌 부담으로 매크로 환경은 방어적이다.",
+      "score": 54,
+      "label": "매크로 중립-우호",
+      "summary": "신용/유동성은 우호적이나 환율/글로벌 부담이 남아 있다.",
       "components": {
         "rates": {
           "key": "rates",
           "title": "금리",
-          "score": 53,
+          "score": 51,
           "label": "중립",
           "stance": "금리 중립",
           "confidence": "HIGH",
           "reasons": [
-            "US 10Y yield 20일 -4.08%, 5일 -0.85%",
-            "US 3M yield 20일 +3.31%, 단기금리 방향 확인",
+            "US 10Y yield 20일 -1.88%, 5일 +0.85%",
+            "US 3M yield 20일 +3.26%, 단기금리 방향 확인",
             "US long-duration bonds 20일 +2.63%, 장기채 가격 기준 할인율 부담 확인"
           ],
           "watchItems": [
@@ -151,14 +151,14 @@
         "creditLiquidity": {
           "key": "creditLiquidity",
           "title": "신용/유동성",
-          "score": 47,
-          "label": "중립",
-          "stance": "신용/유동성 중립",
+          "score": 65,
+          "label": "우호",
+          "stance": "신용/유동성 우호",
           "confidence": "HIGH",
           "reasons": [
             "High yield credit 20일 -0.72%, 하이일드 위험선호 확인",
             "HYG-LQD 20일 상대강도 -1.61%, 신용위험 선호/회피 확인",
-            "VIX 20일 -3.22%, 변동성 부담 확인"
+            "VIX 20일 -28.34%, 변동성 부담 확인"
           ],
           "watchItems": [
             "추가 확인 이벤트 없음"
@@ -194,11 +194,11 @@
           "riskOnWhen": "down",
           "dataStatus": "ok",
           "dataFreshness": "FRESH",
-          "score": 57,
-          "dataDate": "2026-12-16",
-          "return5dPct": -0.85,
-          "return20dPct": -4.08,
-          "reason": "하락 시 주식 우호; 5일 -0.85%, 20일 -4.08% -> 매크로 점수 57"
+          "score": 52,
+          "dataDate": "2026-12-17",
+          "return5dPct": 0.85,
+          "return20dPct": -1.88,
+          "reason": "하락 시 주식 우호; 5일 +0.85%, 20일 -1.88% -> 매크로 점수 52"
         },
         {
           "ticker": "^IRX",
@@ -208,10 +208,10 @@
           "dataStatus": "ok",
           "dataFreshness": "FRESH",
           "score": 44,
-          "dataDate": "2026-12-16",
-          "return5dPct": 0.75,
-          "return20dPct": 3.31,
-          "reason": "하락 시 주식 우호; 5일 +0.75%, 20일 +3.31% -> 매크로 점수 44"
+          "dataDate": "2026-12-17",
+          "return5dPct": 0.94,
+          "return20dPct": 3.26,
+          "reason": "하락 시 주식 우호; 5일 +0.94%, 20일 +3.26% -> 매크로 점수 44"
         },
         {
           "ticker": "TLT",
@@ -311,11 +311,11 @@
           "riskOnWhen": "down",
           "dataStatus": "ok",
           "dataFreshness": "FRESH",
-          "score": 43,
-          "dataDate": "2026-12-16",
-          "return5dPct": 14.66,
-          "return20dPct": -3.22,
-          "reason": "하락 시 주식 우호; 5일 +14.66%, 20일 -3.22% -> 매크로 점수 43"
+          "score": 100,
+          "dataDate": "2026-12-17",
+          "return5dPct": -22.3,
+          "return20dPct": -28.34,
+          "reason": "하락 시 주식 우호; 5일 -22.30%, 20일 -28.34% -> 매크로 점수 100"
         }
       ]
     },
@@ -352,7 +352,7 @@
         "moneyFlowScoreFinal": 89,
         "finalRawScore": 89,
         "todayActionLabel": "자금흐름 예외 조건부",
-        "reasonConfidence": "HIGH",
+        "reasonConfidence": "MEDIUM",
         "oneDayReturn": -0.15,
         "fiveDayReturn": 9.2,
         "twentyDayReturn": 18.58,
@@ -402,7 +402,7 @@
         "oneDayReturn": 7.87,
         "fiveDayReturn": 8.48,
         "twentyDayReturn": 12.54,
-        "relativeVolume": 1.07,
+        "relativeVolume": 1.09,
         "relatedEtfs": [
           "DRAM",
           "SMH",
@@ -626,6 +626,27 @@
         "failureReason": ""
       },
       {
+        "ticker": "INSM",
+        "name": "Insmed Incorporated",
+        "assetType": "STOCK",
+        "moneyFlowScore": 36,
+        "moneyFlowScoreInitial": 36,
+        "moneyFlowScoreFinal": 43,
+        "finalRawScore": 43,
+        "todayActionLabel": "거래량 확인 전 관찰",
+        "reasonConfidence": "LOW",
+        "oneDayReturn": -0.18,
+        "fiveDayReturn": -0.21,
+        "twentyDayReturn": 39.42,
+        "relativeVolume": 0.56,
+        "relatedEtfs": [
+          "QQQ"
+        ],
+        "scoreBandLabel": "우선순위 낮음/매매 금지",
+        "scanStatus": "OK",
+        "failureReason": ""
+      },
+      {
         "ticker": "GEV",
         "name": "GE Vernova",
         "assetType": "STOCK",
@@ -643,27 +664,6 @@
           "QQQ",
           "SPY",
           "IWM"
-        ],
-        "scoreBandLabel": "우선순위 낮음/매매 금지",
-        "scanStatus": "OK",
-        "failureReason": ""
-      },
-      {
-        "ticker": "INSM",
-        "name": "Insmed Incorporated",
-        "assetType": "STOCK",
-        "moneyFlowScore": 30,
-        "moneyFlowScoreInitial": 30,
-        "moneyFlowScoreFinal": 37,
-        "finalRawScore": 37,
-        "todayActionLabel": "거래량 확인 전 관찰",
-        "reasonConfidence": "LOW",
-        "oneDayReturn": -0.18,
-        "fiveDayReturn": -0.21,
-        "twentyDayReturn": 39.42,
-        "relativeVolume": 0.56,
-        "relatedEtfs": [
-          "QQQ"
         ],
         "scoreBandLabel": "우선순위 낮음/매매 금지",
         "scanStatus": "OK",
@@ -705,7 +705,7 @@
         "oneDayReturn": 3.07,
         "fiveDayReturn": 4.11,
         "twentyDayReturn": 9.54,
-        "relativeVolume": 0.86,
+        "relativeVolume": 0.87,
         "relatedEtfs": [
           "QQQ"
         ],
@@ -842,7 +842,7 @@
         "oneDayReturn": 1.76,
         "fiveDayReturn": -0.57,
         "twentyDayReturn": -0.13,
-        "relativeVolume": 1.29,
+        "relativeVolume": 1.3,
         "relatedEtfs": [
           "QQQ"
         ],
@@ -1111,7 +1111,7 @@
         "oneDayReturn": 9.3,
         "fiveDayReturn": 3.79,
         "twentyDayReturn": -9.73,
-        "relativeVolume": 0.87,
+        "relativeVolume": 0.88,
         "relatedEtfs": [
           "SMH",
           "SOXX",
@@ -1317,7 +1317,7 @@
         "oneDayReturn": 1.16,
         "fiveDayReturn": -3.89,
         "twentyDayReturn": 0.7,
-        "relativeVolume": 0.96,
+        "relativeVolume": 0.97,
         "relatedEtfs": [
           "QQQ"
         ],
@@ -1382,7 +1382,7 @@
         "oneDayReturn": -0.72,
         "fiveDayReturn": 4.17,
         "twentyDayReturn": -4.35,
-        "relativeVolume": 0.75,
+        "relativeVolume": 0.76,
         "relatedEtfs": [
           "QQQ"
         ],
@@ -1404,27 +1404,6 @@
         "fiveDayReturn": 0.01,
         "twentyDayReturn": -5.08,
         "relativeVolume": 0.82,
-        "relatedEtfs": [
-          "QQQ"
-        ],
-        "scoreBandLabel": "우선순위 낮음/매매 금지",
-        "scanStatus": "OK",
-        "failureReason": ""
-      },
-      {
-        "ticker": "AMZN",
-        "name": "Amazon.com Inc.",
-        "assetType": "STOCK",
-        "moneyFlowScore": 0,
-        "moneyFlowScoreInitial": 0,
-        "moneyFlowScoreFinal": 0,
-        "finalRawScore": -20,
-        "todayActionLabel": "거래량 확인 전 관찰",
-        "reasonConfidence": "LOW",
-        "oneDayReturn": 0.35,
-        "fiveDayReturn": -0.78,
-        "twentyDayReturn": -5.02,
-        "relativeVolume": 0.89,
         "relatedEtfs": [
           "QQQ"
         ],
@@ -1493,7 +1472,7 @@
         "oneDayReturn": 5.04,
         "fiveDayReturn": -2.35,
         "twentyDayReturn": -7.31,
-        "relativeVolume": 0.81,
+        "relativeVolume": 0.82,
         "relatedEtfs": [
           "SMH",
           "SOXX",
@@ -1551,6 +1530,27 @@
         "failureReason": ""
       },
       {
+        "ticker": "AMZN",
+        "name": "Amazon.com Inc.",
+        "assetType": "STOCK",
+        "moneyFlowScore": 0,
+        "moneyFlowScoreInitial": 0,
+        "moneyFlowScoreFinal": 0,
+        "finalRawScore": -11,
+        "todayActionLabel": "제외",
+        "reasonConfidence": "LOW",
+        "oneDayReturn": -0.23,
+        "fiveDayReturn": -2.82,
+        "twentyDayReturn": -2.95,
+        "relativeVolume": 1.15,
+        "relatedEtfs": [
+          "QQQ"
+        ],
+        "scoreBandLabel": "우선순위 낮음/매매 금지",
+        "scanStatus": "OK",
+        "failureReason": ""
+      },
+      {
         "ticker": "IDXX",
         "name": "IDEXX Laboratories Inc.",
         "assetType": "STOCK",
@@ -1584,7 +1584,7 @@
         "oneDayReturn": -1.05,
         "fiveDayReturn": -2.91,
         "twentyDayReturn": 11.81,
-        "relativeVolume": 0.5,
+        "relativeVolume": 0.51,
         "relatedEtfs": [
           "QQQ"
         ],
@@ -1649,7 +1649,7 @@
         "oneDayReturn": 1.59,
         "fiveDayReturn": -3.28,
         "twentyDayReturn": -14.55,
-        "relativeVolume": 0.95,
+        "relativeVolume": 0.96,
         "relatedEtfs": [
           "IGV",
           "AIQ",
@@ -1876,7 +1876,7 @@
         "oneDayReturn": 1.46,
         "fiveDayReturn": -4.56,
         "twentyDayReturn": 7.08,
-        "relativeVolume": 0.64,
+        "relativeVolume": 0.65,
         "relatedEtfs": [
           "HACK",
           "CIBR",
@@ -2484,7 +2484,7 @@
         "oneDayReturn": 3.41,
         "fiveDayReturn": -7.18,
         "twentyDayReturn": -20.7,
-        "relativeVolume": 0.94,
+        "relativeVolume": 0.95,
         "relatedEtfs": [
           "SMH",
           "SOXX",
@@ -2897,7 +2897,7 @@
         "oneDayReturn": 4.94,
         "fiveDayReturn": -12.72,
         "twentyDayReturn": 2.65,
-        "relativeVolume": 0.77,
+        "relativeVolume": 0.78,
         "relatedEtfs": [
           "IBIT",
           "BLOK"
@@ -2919,7 +2919,7 @@
         "oneDayReturn": 3.8,
         "fiveDayReturn": -14,
         "twentyDayReturn": -22.24,
-        "relativeVolume": 0.95,
+        "relativeVolume": 0.96,
         "relatedEtfs": [
           "IBIT",
           "BLOK"
@@ -2985,7 +2985,7 @@
         "oneDayReturn": 0.93,
         "fiveDayReturn": -21.2,
         "twentyDayReturn": -32.24,
-        "relativeVolume": 0.88,
+        "relativeVolume": 0.89,
         "relatedEtfs": [
           "IBIT",
           "BLOK"
@@ -3007,7 +3007,7 @@
         "oneDayReturn": -5.51,
         "fiveDayReturn": -23.5,
         "twentyDayReturn": -44.42,
-        "relativeVolume": 1.23,
+        "relativeVolume": 1.24,
         "relatedEtfs": [
           "IGV",
           "AIQ",
@@ -3126,7 +3126,7 @@
         "WDC",
         "STX"
       ],
-      "whyMoneyIsFlowing": "Data Storage 자금 유입 관련 SPDR S&P 500 ETF Trust(SPY), iShares Russell 2000 ETF(IWM), Invesco QQQ Trust(QQQ)와 Western Digital Corporation(WDC), Seagate Technology Holdings plc(STX)의 5일(+0.91%)·20일(+4.73%) 흐름을 함께 본다. 평균 상대 거래량은 1.05배이고, ETF 확산도는 추가 확인이 필요하다. 직접 뉴스/이벤트가 일부 확인된다.",
+      "whyMoneyIsFlowing": "Data Storage 자금 유입 관련 SPDR S&P 500 ETF Trust(SPY), iShares Russell 2000 ETF(IWM), Invesco QQQ Trust(QQQ)와 Western Digital Corporation(WDC), Seagate Technology Holdings plc(STX)의 5일(+0.91%)·20일(+4.73%) 흐름을 함께 본다. 평균 상대 거래량은 1.06배이고, ETF 확산도는 추가 확인이 필요하다. 직접 뉴스/이벤트가 일부 확인된다.",
       "likelyNextBuyer": "Data Storage 자금 유입을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
       "bestTradingVehicle": "ETF 우선: QQQ, SPY, IWM / 개별 종목 우선: STX, WDC",
       "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
@@ -3141,8 +3141,8 @@
     {
       "name": "소프트웨어 실적/AI 수익화",
       "status": "약화",
-      "narrativeScore": 45,
-      "rawScore": 45,
+      "narrativeScore": 43,
+      "rawScore": 43,
       "reasonConfidence": "LOW",
       "supportEtfs": [
         "IGV",
@@ -3162,13 +3162,13 @@
         "SHOP",
         "APP"
       ],
-      "whyMoneyIsFlowing": "소프트웨어 실적/AI 수익화 관련 iShares Expanded Tech-Software Sector ETF(IGV), Global X Artificial Intelligence & Technology ETF(AIQ), Invesco QQQ Trust(QQQ)와 Shopify Inc.(SHOP), AppLovin Corporation(APP)의 5일(+0.97%)·20일(+6.05%) 흐름을 함께 본다. 평균 상대 거래량은 1.14배이고, ETF 확산도는 추가 확인이 필요하다. 직접 뉴스/이벤트가 일부 확인된다.",
+      "whyMoneyIsFlowing": "소프트웨어 실적/AI 수익화 관련 iShares Expanded Tech-Software Sector ETF(IGV), Global X Artificial Intelligence & Technology ETF(AIQ), Invesco QQQ Trust(QQQ)와 Shopify Inc.(SHOP), AppLovin Corporation(APP)의 5일(+0.97%)·20일(+6.05%) 흐름을 함께 본다. 평균 상대 거래량은 1.15배이고, ETF 확산도는 추가 확인이 필요하다. 직접 뉴스/이벤트가 일부 확인된다.",
       "likelyNextBuyer": "소프트웨어 실적/AI 수익화을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
       "bestTradingVehicle": "ETF 우선: IGV, AIQ, QQQ / 개별 종목 우선: APP, SHOP",
       "breakCondition": "IGV 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
       "todayAction": "기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입",
       "summaryReason": "iShares Expanded Tech-Software Sector ETF(IGV), Global X Artificial Intelligence & Technology ETF(AIQ), Shopify Inc.(SHOP), AppLovin Corporation(APP) 중심으로 5일 +0.97%, 20일 +6.05% 흐름이 형성됨. 직접 촉매 일부 확인.",
-      "directNewsCount": 2,
+      "directNewsCount": 1,
       "etfBreadthScore": -4,
       "relativeVolumeAvg": 1,
       "etfRelativeVolumeAvg": 1,
@@ -3215,8 +3215,8 @@
     {
       "name": "바이오/헬스케어 촉매",
       "status": "약화",
-      "narrativeScore": 22,
-      "rawScore": 22,
+      "narrativeScore": 23,
+      "rawScore": 23,
       "reasonConfidence": "LOW",
       "supportEtfs": [
         "QQQ"
@@ -3274,7 +3274,7 @@
         "VRT",
         "ETN"
       ],
-      "whyMoneyIsFlowing": "AI 인프라 재가속 관련 Roundhill Memory ETF(DRAM), iShares Semiconductor ETF(SOXX), VanEck Semiconductor ETF(SMH)와 Micron Technology Inc.(MU), NVIDIA Corporation(NVDA), Vertiv(VRT), Eaton(ETN)의 5일(-1.13%)·20일(-2.83%) 흐름을 함께 본다. 평균 상대 거래량은 1.16배이고, ETF 확산도는 추가 확인이 필요하다. 직접 뉴스/이벤트가 일부 확인된다.",
+      "whyMoneyIsFlowing": "AI 인프라 재가속 관련 Roundhill Memory ETF(DRAM), iShares Semiconductor ETF(SOXX), VanEck Semiconductor ETF(SMH)와 Micron Technology Inc.(MU), NVIDIA Corporation(NVDA), Vertiv(VRT), Eaton(ETN)의 5일(-1.13%)·20일(-2.83%) 흐름을 함께 본다. 평균 상대 거래량은 1.17배이고, ETF 확산도는 추가 확인이 필요하다. 직접 뉴스/이벤트가 일부 확인된다.",
       "likelyNextBuyer": "AI 인프라 CAPEX와 데이터센터 병목을 사는 반도체/전력망 ETF 자금과 신고가 모멘텀 추종 자금",
       "bestTradingVehicle": "ETF 우선: SMH, SOXX, DRAM / 개별 종목 우선: NVDA, MU, VRT",
       "breakCondition": "SMH/SOXX/DRAM 20일선 이탈, 관련 반도체와 전력 인프라 종목 절반 이상 5일선 이탈",
@@ -3312,7 +3312,7 @@
         "TRI",
         "CTAS"
       ],
-      "whyMoneyIsFlowing": "Specialty Business Services 자금 유입 관련 SPDR S&P 500 ETF Trust(SPY), iShares Russell 2000 ETF(IWM), Invesco QQQ Trust(QQQ)와 Copart Inc.(CPRT), Thomson Reuters Corporation(TRI), Cintas Corporation(CTAS)의 5일(-3.02%)·20일(-2.38%) 흐름을 함께 본다. 평균 상대 거래량은 1.11배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
+      "whyMoneyIsFlowing": "Specialty Business Services 자금 유입 관련 SPDR S&P 500 ETF Trust(SPY), iShares Russell 2000 ETF(IWM), Invesco QQQ Trust(QQQ)와 Copart Inc.(CPRT), Thomson Reuters Corporation(TRI), Cintas Corporation(CTAS)의 5일(-3.02%)·20일(-2.38%) 흐름을 함께 본다. 평균 상대 거래량은 1.12배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
       "likelyNextBuyer": "Specialty Business Services 자금 유입을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
       "bestTradingVehicle": "ETF 우선: QQQ, SPY, IWM / 개별 종목 우선: TRI, CTAS, CPRT",
       "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
@@ -3388,7 +3388,7 @@
         "CHTR",
         "CMCSA"
       ],
-      "whyMoneyIsFlowing": "Telecom Services 자금 유입 관련 SPDR S&P 500 ETF Trust(SPY), iShares Russell 2000 ETF(IWM), Invesco QQQ Trust(QQQ)와 Charter Communications Inc.(CHTR), Comcast Corporation(CMCSA)의 5일(-4.49%)·20일(+2.79%) 흐름을 함께 본다. 평균 상대 거래량은 0.99배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
+      "whyMoneyIsFlowing": "Telecom Services 자금 유입 관련 SPDR S&P 500 ETF Trust(SPY), iShares Russell 2000 ETF(IWM), Invesco QQQ Trust(QQQ)와 Charter Communications Inc.(CHTR), Comcast Corporation(CMCSA)의 5일(-4.49%)·20일(+2.79%) 흐름을 함께 본다. 평균 상대 거래량은 1.00배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
       "likelyNextBuyer": "Telecom Services 자금 유입을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
       "bestTradingVehicle": "ETF 우선: QQQ, SPY, IWM / 개별 종목 우선: CHTR, CMCSA",
       "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
@@ -3616,7 +3616,7 @@
         "ADP",
         "PAYX"
       ],
-      "whyMoneyIsFlowing": "Staffing & Employment 자금 유입 관련 SPDR S&P 500 ETF Trust(SPY), iShares Russell 2000 ETF(IWM), Invesco QQQ Trust(QQQ)와 Automatic Data Processing Inc.(ADP), Paychex Inc.(PAYX)의 5일(-4.75%)·20일(-3.76%) 흐름을 함께 본다. 평균 상대 거래량은 1.22배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
+      "whyMoneyIsFlowing": "Staffing & Employment 자금 유입 관련 SPDR S&P 500 ETF Trust(SPY), iShares Russell 2000 ETF(IWM), Invesco QQQ Trust(QQQ)와 Automatic Data Processing Inc.(ADP), Paychex Inc.(PAYX)의 5일(-4.75%)·20일(-3.76%) 흐름을 함께 본다. 평균 상대 거래량은 1.23배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
       "likelyNextBuyer": "Staffing & Employment 자금 유입을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
       "bestTradingVehicle": "ETF 우선: QQQ, SPY, IWM / 개별 종목 우선: ADP, PAYX",
       "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
@@ -3701,6 +3701,74 @@
       "stockRelativeVolumeAvg": 1
     },
     {
+      "name": "소비 회복/방어주 선별",
+      "status": "약화",
+      "narrativeScore": 0,
+      "rawScore": -1,
+      "reasonConfidence": "LOW",
+      "supportEtfs": [
+        "QQQ"
+      ],
+      "supportStocks": [
+        "PDD",
+        "AMZN"
+      ],
+      "representativeEtfs": [
+        "QQQ"
+      ],
+      "representativeStocks": [
+        "PDD",
+        "AMZN"
+      ],
+      "whyMoneyIsFlowing": "소비 회복/방어주 선별 관련 Invesco QQQ Trust(QQQ)와 PDD Holdings Inc.(PDD), Amazon.com Inc.(AMZN)의 5일(-2.66%)·20일(+2.04%) 흐름을 함께 본다. 평균 상대 거래량은 0.85배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
+      "likelyNextBuyer": "소비 회복/방어주 선별을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
+      "bestTradingVehicle": "ETF 우선: QQQ / 개별 종목 우선: PDD, AMZN",
+      "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
+      "todayAction": "기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입",
+      "summaryReason": "Invesco QQQ Trust(QQQ), PDD Holdings Inc.(PDD), Amazon.com Inc.(AMZN) 중심으로 5일 -2.66%, 20일 +2.04% 흐름이 형성됨. 뉴스 직접성 제한.",
+      "directNewsCount": 0,
+      "etfBreadthScore": -4,
+      "relativeVolumeAvg": 1,
+      "etfRelativeVolumeAvg": 1,
+      "stockRelativeVolumeAvg": 1
+    },
+    {
+      "name": "매크로 방어/헤지",
+      "status": "소멸",
+      "narrativeScore": 0,
+      "rawScore": -2,
+      "reasonConfidence": "LOW",
+      "supportEtfs": [
+        "TLT",
+        "GLD",
+        "XLE"
+      ],
+      "supportStocks": [
+        "XOM",
+        "CVX"
+      ],
+      "representativeEtfs": [
+        "TLT",
+        "GLD",
+        "XLE"
+      ],
+      "representativeStocks": [
+        "XOM",
+        "CVX"
+      ],
+      "whyMoneyIsFlowing": "매크로 방어/헤지 관련 iShares 20+ Year Treasury Bond ETF(TLT), SPDR Gold Shares(GLD), Energy Select Sector SPDR Fund(XLE)와 Exxon Mobil(XOM), Chevron(CVX)의 5일(-7.23%)·20일(-7.19%) 흐름을 함께 본다. 평균 상대 거래량은 1.13배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
+      "likelyNextBuyer": "금리/에너지/방어 헤지를 찾는 매크로 자금",
+      "bestTradingVehicle": "ETF 우선: GLD, TLT, XLE / 개별 종목 우선: XOM, CVX",
+      "breakCondition": "방어 ETF 상대강도 둔화와 위험선호 성장주 재강세",
+      "todayAction": "위험회피가 확인될 때만 헤지성 접근",
+      "summaryReason": "iShares 20+ Year Treasury Bond ETF(TLT), SPDR Gold Shares(GLD), Exxon Mobil(XOM), Chevron(CVX) 중심으로 5일 -7.23%, 20일 -7.19% 흐름이 형성됨. 뉴스 직접성 제한.",
+      "directNewsCount": 0,
+      "etfBreadthScore": -2,
+      "relativeVolumeAvg": 1,
+      "etfRelativeVolumeAvg": 1,
+      "stockRelativeVolumeAvg": 1
+    },
+    {
       "name": "Integrated Oil & Gas 자금 유입",
       "status": "소멸",
       "narrativeScore": 0,
@@ -3732,74 +3800,6 @@
       "summaryReason": "SPDR S&P 500 ETF Trust(SPY), iShares Russell 2000 ETF(IWM), Chevron(CVX), Exxon Mobil(XOM) 중심으로 5일 -7.20%, 20일 -7.49% 흐름이 형성됨. 뉴스 직접성 제한.",
       "directNewsCount": 0,
       "etfBreadthScore": -3,
-      "relativeVolumeAvg": 1,
-      "etfRelativeVolumeAvg": 1,
-      "stockRelativeVolumeAvg": 1
-    },
-    {
-      "name": "소비 회복/방어주 선별",
-      "status": "약화",
-      "narrativeScore": 0,
-      "rawScore": -2,
-      "reasonConfidence": "LOW",
-      "supportEtfs": [
-        "QQQ"
-      ],
-      "supportStocks": [
-        "PDD",
-        "AMZN"
-      ],
-      "representativeEtfs": [
-        "QQQ"
-      ],
-      "representativeStocks": [
-        "PDD",
-        "AMZN"
-      ],
-      "whyMoneyIsFlowing": "소비 회복/방어주 선별 관련 Invesco QQQ Trust(QQQ)와 PDD Holdings Inc.(PDD), Amazon.com Inc.(AMZN)의 5일(-1.98%)·20일(+1.35%) 흐름을 함께 본다. 평균 상대 거래량은 0.76배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
-      "likelyNextBuyer": "소비 회복/방어주 선별을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
-      "bestTradingVehicle": "ETF 우선: QQQ / 개별 종목 우선: PDD, AMZN",
-      "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
-      "todayAction": "기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입",
-      "summaryReason": "Invesco QQQ Trust(QQQ), PDD Holdings Inc.(PDD), Amazon.com Inc.(AMZN) 중심으로 5일 -1.98%, 20일 +1.35% 흐름이 형성됨. 뉴스 직접성 제한.",
-      "directNewsCount": 0,
-      "etfBreadthScore": -4,
-      "relativeVolumeAvg": 1,
-      "etfRelativeVolumeAvg": 1,
-      "stockRelativeVolumeAvg": 1
-    },
-    {
-      "name": "매크로 방어/헤지",
-      "status": "소멸",
-      "narrativeScore": 0,
-      "rawScore": -3,
-      "reasonConfidence": "LOW",
-      "supportEtfs": [
-        "TLT",
-        "GLD",
-        "XLE"
-      ],
-      "supportStocks": [
-        "XOM",
-        "CVX"
-      ],
-      "representativeEtfs": [
-        "TLT",
-        "GLD",
-        "XLE"
-      ],
-      "representativeStocks": [
-        "XOM",
-        "CVX"
-      ],
-      "whyMoneyIsFlowing": "매크로 방어/헤지 관련 iShares 20+ Year Treasury Bond ETF(TLT), SPDR Gold Shares(GLD), Energy Select Sector SPDR Fund(XLE)와 Exxon Mobil(XOM), Chevron(CVX)의 5일(-7.23%)·20일(-7.19%) 흐름을 함께 본다. 평균 상대 거래량은 1.13배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
-      "likelyNextBuyer": "금리/에너지/방어 헤지를 찾는 매크로 자금",
-      "bestTradingVehicle": "ETF 우선: GLD, TLT, XLE / 개별 종목 우선: XOM, CVX",
-      "breakCondition": "방어 ETF 상대강도 둔화와 위험선호 성장주 재강세",
-      "todayAction": "위험회피가 확인될 때만 헤지성 접근",
-      "summaryReason": "iShares 20+ Year Treasury Bond ETF(TLT), SPDR Gold Shares(GLD), Exxon Mobil(XOM), Chevron(CVX) 중심으로 5일 -7.23%, 20일 -7.19% 흐름이 형성됨. 뉴스 직접성 제한.",
-      "directNewsCount": 0,
-      "etfBreadthScore": -2,
       "relativeVolumeAvg": 1,
       "etfRelativeVolumeAvg": 1,
       "stockRelativeVolumeAvg": 1
@@ -3890,7 +3890,7 @@
         "ABNB",
         "BKNG"
       ],
-      "whyMoneyIsFlowing": "Travel Services 자금 유입 관련 Invesco QQQ Trust(QQQ)와 Airbnb Inc.(ABNB), Booking Holdings Inc.(BKNG)의 5일(-4.05%)·20일(-2.49%) 흐름을 함께 본다. 평균 상대 거래량은 0.97배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
+      "whyMoneyIsFlowing": "Travel Services 자금 유입 관련 Invesco QQQ Trust(QQQ)와 Airbnb Inc.(ABNB), Booking Holdings Inc.(BKNG)의 5일(-4.05%)·20일(-2.49%) 흐름을 함께 본다. 평균 상대 거래량은 0.98배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
       "likelyNextBuyer": "Travel Services 자금 유입을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
       "bestTradingVehicle": "ETF 우선: QQQ / 개별 종목 우선: BKNG, ABNB",
       "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
@@ -3922,7 +3922,7 @@
         "WMT",
         "COST"
       ],
-      "whyMoneyIsFlowing": "Discount Stores 자금 유입 관련 Invesco QQQ Trust(QQQ)와 Walmart Inc.(WMT), Costco Wholesale Corporation(COST)의 5일(-4.63%)·20일(-5.93%) 흐름을 함께 본다. 평균 상대 거래량은 0.93배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
+      "whyMoneyIsFlowing": "Discount Stores 자금 유입 관련 Invesco QQQ Trust(QQQ)와 Walmart Inc.(WMT), Costco Wholesale Corporation(COST)의 5일(-4.63%)·20일(-5.93%) 흐름을 함께 본다. 평균 상대 거래량은 0.94배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
       "likelyNextBuyer": "Discount Stores 자금 유입을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
       "bestTradingVehicle": "ETF 우선: QQQ / 개별 종목 우선: WMT, COST",
       "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
@@ -3958,7 +3958,7 @@
         "MARA",
         "CIFR"
       ],
-      "whyMoneyIsFlowing": "Bitcoin Mining 자금 유입 관련 iShares Bitcoin Trust ETF(IBIT), Amplify Transformational Data Sharing ETF(BLOK)와 Riot Platforms(RIOT), MARA Holdings(MARA), Cipher Mining(CIFR)의 5일(-13.15%)·20일(-14.74%) 흐름을 함께 본다. 평균 상대 거래량은 0.81배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
+      "whyMoneyIsFlowing": "Bitcoin Mining 자금 유입 관련 iShares Bitcoin Trust ETF(IBIT), Amplify Transformational Data Sharing ETF(BLOK)와 Riot Platforms(RIOT), MARA Holdings(MARA), Cipher Mining(CIFR)의 5일(-13.15%)·20일(-14.74%) 흐름을 함께 본다. 평균 상대 거래량은 0.82배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
       "likelyNextBuyer": "Bitcoin Mining 자금 유입을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
       "bestTradingVehicle": "ETF 우선: IBIT, BLOK / 개별 종목 우선: RIOT, MARA, CIFR",
       "breakCondition": "IBIT 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
@@ -3994,7 +3994,7 @@
         "COIN",
         "IREN"
       ],
-      "whyMoneyIsFlowing": "비트코인/디지털 자산 위험선호 관련 iShares Bitcoin Trust ETF(IBIT), Amplify Transformational Data Sharing ETF(BLOK)와 Strategy Inc.(MSTR), Coinbase(COIN), IREN의 5일(-15.33%)·20일(-20.63%) 흐름을 함께 본다. 평균 상대 거래량은 0.90배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
+      "whyMoneyIsFlowing": "비트코인/디지털 자산 위험선호 관련 iShares Bitcoin Trust ETF(IBIT), Amplify Transformational Data Sharing ETF(BLOK)와 Strategy Inc.(MSTR), Coinbase(COIN), IREN의 5일(-15.33%)·20일(-20.63%) 흐름을 함께 본다. 평균 상대 거래량은 0.91배이고, ETF 확산도는 추가 확인이 필요하다. 뉴스 직접성은 아직 제한적이다.",
       "likelyNextBuyer": "비트코인 현물 ETF와 디지털 자산 베타를 사는 위험선호 자금",
       "bestTradingVehicle": "ETF 우선: IBIT, BLOK / 개별 종목 우선: MSTR, COIN, IREN",
       "breakCondition": "IBIT/BLOK 20일선 이탈 또는 채굴주 상대강도 급락",
@@ -4072,7 +4072,7 @@
         "WDC",
         "STX"
       ],
-      "whyMoneyIsFlowing": "Data Storage 자금 유입 관련 SPDR S&P 500 ETF Trust(SPY), iShares Russell 2000 ETF(IWM), Invesco QQQ Trust(QQQ)와 Western Digital Corporation(WDC), Seagate Technology Holdings plc(STX)의 5일(+0.91%)·20일(+4.73%) 흐름을 함께 본다. 평균 상대 거래량은 1.05배이고, ETF 확산도는 추가 확인이 필요하다. 직접 뉴스/이벤트가 일부 확인된다.",
+      "whyMoneyIsFlowing": "Data Storage 자금 유입 관련 SPDR S&P 500 ETF Trust(SPY), iShares Russell 2000 ETF(IWM), Invesco QQQ Trust(QQQ)와 Western Digital Corporation(WDC), Seagate Technology Holdings plc(STX)의 5일(+0.91%)·20일(+4.73%) 흐름을 함께 본다. 평균 상대 거래량은 1.06배이고, ETF 확산도는 추가 확인이 필요하다. 직접 뉴스/이벤트가 일부 확인된다.",
       "likelyNextBuyer": "Data Storage 자금 유입을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
       "bestTradingVehicle": "ETF 우선: QQQ, SPY, IWM / 개별 종목 우선: STX, WDC",
       "breakCondition": "QQQ 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
@@ -4087,8 +4087,8 @@
     {
       "name": "소프트웨어 실적/AI 수익화",
       "status": "약화",
-      "narrativeScore": 45,
-      "rawScore": 45,
+      "narrativeScore": 43,
+      "rawScore": 43,
       "reasonConfidence": "LOW",
       "supportEtfs": [
         "IGV",
@@ -4108,13 +4108,13 @@
         "SHOP",
         "APP"
       ],
-      "whyMoneyIsFlowing": "소프트웨어 실적/AI 수익화 관련 iShares Expanded Tech-Software Sector ETF(IGV), Global X Artificial Intelligence & Technology ETF(AIQ), Invesco QQQ Trust(QQQ)와 Shopify Inc.(SHOP), AppLovin Corporation(APP)의 5일(+0.97%)·20일(+6.05%) 흐름을 함께 본다. 평균 상대 거래량은 1.14배이고, ETF 확산도는 추가 확인이 필요하다. 직접 뉴스/이벤트가 일부 확인된다.",
+      "whyMoneyIsFlowing": "소프트웨어 실적/AI 수익화 관련 iShares Expanded Tech-Software Sector ETF(IGV), Global X Artificial Intelligence & Technology ETF(AIQ), Invesco QQQ Trust(QQQ)와 Shopify Inc.(SHOP), AppLovin Corporation(APP)의 5일(+0.97%)·20일(+6.05%) 흐름을 함께 본다. 평균 상대 거래량은 1.15배이고, ETF 확산도는 추가 확인이 필요하다. 직접 뉴스/이벤트가 일부 확인된다.",
       "likelyNextBuyer": "소프트웨어 실적/AI 수익화을 확인한 섹터 ETF 자금과 상대강도 추종 스윙 자금",
       "bestTradingVehicle": "ETF 우선: IGV, AIQ, QQQ / 개별 종목 우선: APP, SHOP",
       "breakCondition": "IGV 20일선 이탈 또는 관련 종목 절반 이상 5일선 이탈",
       "todayAction": "기존 네러티브와 중복을 확인한 뒤 ETF/대표 종목 동조성이 살아날 때만 관찰 편입",
       "summaryReason": "iShares Expanded Tech-Software Sector ETF(IGV), Global X Artificial Intelligence & Technology ETF(AIQ), Shopify Inc.(SHOP), AppLovin Corporation(APP) 중심으로 5일 +0.97%, 20일 +6.05% 흐름이 형성됨. 직접 촉매 일부 확인.",
-      "directNewsCount": 2,
+      "directNewsCount": 1,
       "etfBreadthScore": -4,
       "relativeVolumeAvg": 1,
       "etfRelativeVolumeAvg": 1,
@@ -4145,14 +4145,14 @@
         "watchItems": [],
         "summary": "직접 감점된 주요 리스크는 없지만 관찰 리스크는 계속 확인해야 한다."
       },
-      "reasonConfidence": "HIGH",
-      "reasonConfidenceExplanation": "직접 촉매: Yahoo Finance RSS / offering / under_24h / mixed - Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth? 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.",
-      "directCatalyst": "직접 촉매: Yahoo Finance RSS / offering / under_24h / mixed - Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?",
+      "reasonConfidence": "MEDIUM",
+      "reasonConfidenceExplanation": "직접 촉매 부재 때문에 HIGH가 아니라 MEDIUM으로 제한했다.",
+      "directCatalyst": "",
       "candidateNewsSummary": {
         "ticker": "SHOP",
-        "checkedAt": "2026-12-17T03:03:10.104Z",
+        "checkedAt": "2026-12-18T01:58:56.552Z",
         "status": "PARTIAL",
-        "source": "MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS",
+        "source": "MarketWatch RSS, Federal Reserve RSS, Yahoo Finance RSS",
         "sourceStatuses": [
           {
             "source": "Yahoo Finance RSS",
@@ -4191,7 +4191,7 @@
             ]
           }
         ],
-        "lastPublishedAt": "2026-12-16T23:27:00.000Z",
+        "lastPublishedAt": "2026-12-18T01:08:00.000Z",
         "freshnessStatus": "FRESH",
         "trendTone": "긍정 우위",
         "directnessLabel": "종목 직접 뉴스 확인",
@@ -4202,7 +4202,7 @@
           "publishedAt": "2026-12-16T16:08:00.000Z",
           "eventType": "offering",
           "direction": "mixed",
-          "freshnessBucket": "under_24h",
+          "freshnessBucket": "under_72h",
           "url": "https://finance.yahoo.com/markets/stocks/articles/shopifys-shop-pay-gains-momentum-160800890.html?.tsrc=rss"
         },
         "items": [
@@ -4220,7 +4220,7 @@
             "eventType": "offering",
             "directness": "direct_ticker",
             "direction": "mixed",
-            "freshnessBucket": "under_24h",
+            "freshnessBucket": "under_72h",
             "url": "https://finance.yahoo.com/markets/stocks/articles/shopifys-shop-pay-gains-momentum-160800890.html?.tsrc=rss"
           },
           {
@@ -4241,21 +4241,21 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-stronger-expected-financial-153317914.html?.tsrc=rss"
           },
           {
-            "title": "Shopify (SHOP) Rolls Out 25 International Storefronts For Shopify Plus",
-            "summary": "Shopify (NasdaqGS:SHOP) has introduced new international commerce tools for Shopify Plus clients focused on multi-market and B2B selling. The rollout includes expansion stores for separate country or regional storefronts and support for up to 25 custom headless storefronts. Shopify Plus users gain access to unlimited B2B catalogs, along with centralized controls for pricing, currencies, tax compliance, and localized content. These Shopify Plus international upgrades reshape how larger brands...",
+            "title": "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
+            "summary": "Shopify (SHOP) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
             "koreanSummary": {
-              "title": "Shopify (SHOP) Rolls Out 25 International Storefronts For Shopify Plus",
-              "content": "Shopify Inc. 관련 애널리스트 상향 뉴스입니다. 기사 스니펫상 핵심 내용은 Shopify (NasdaqGS:SHOP) has introduced new international commerce tools for Shopify Plus clients focused on multi-market and B2B selling.입니다.",
-              "implication": "애널리스트 상향은 단기 수급에 우호적일 수 있으나, 목표가 변화가 이미 주가에 반영됐는지 확인해야 합니다.",
-              "check": "상향 기관, 목표가 변화폭, 같은 섹터 동반 반응"
+              "title": "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
+              "content": "Shopify Inc. 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Shopify (SHOP) has received quite a bit of attention from Zacks.com users lately.입니다.",
+              "implication": "단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             "source": "Yahoo Finance RSS",
-            "publishedAt": "2026-12-15T00:15:30.000Z",
-            "eventType": "analyst_upgrade",
+            "publishedAt": "2026-12-15T13:00:07.000Z",
+            "eventType": "general_market",
             "directness": "direct_ticker",
-            "direction": "positive",
+            "direction": "neutral",
             "freshnessBucket": "under_72h",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-rolls-25-international-001530206.html?.tsrc=rss"
+            "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-shopify-inc-130007297.html?.tsrc=rss"
           }
         ],
         "koreanSummary": {
@@ -4276,10 +4276,10 @@
               "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             {
-              "title": "Shopify (SHOP) Rolls Out 25 International Storefronts For Shopify Plus",
-              "content": "Shopify Inc. 관련 애널리스트 상향 뉴스입니다. 기사 스니펫상 핵심 내용은 Shopify (NasdaqGS:SHOP) has introduced new international commerce tools for Shopify Plus clients focused on multi-market and B2B selling.입니다.",
-              "implication": "애널리스트 상향은 단기 수급에 우호적일 수 있으나, 목표가 변화가 이미 주가에 반영됐는지 확인해야 합니다.",
-              "check": "상향 기관, 목표가 변화폭, 같은 섹터 동반 반응"
+              "title": "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
+              "content": "Shopify Inc. 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Shopify (SHOP) has received quite a bit of attention from Zacks.com users lately.입니다.",
+              "implication": "단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             }
           ],
           "tradingImplication": "매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다."
@@ -4292,9 +4292,9 @@
         "oneLine": "종목 직접 뉴스 확인, 흐름은 긍정 우위. 핵심 확인 뉴스: Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?"
       },
       "tieBreakerReason": "최종 원점수 89, 리스크 패널티 0, 5일 수익률 +9.20%, 상대 거래량 1.91배 순으로 정렬",
-      "entryQualityScore": 32,
+      "entryQualityScore": 31,
       "entryQualityLabel": "낮음",
-      "trendStrengthIndex": 25,
+      "trendStrengthIndex": 23,
       "trendStateLabel": "잠복",
       "trendDecisionLine": "테마 확산도가 낮아 개별 종목 이벤트성 흐름일 수 있다.",
       "exhaustionRisk": 32,
@@ -4307,18 +4307,18 @@
         "label": "자금흐름 예외 조건부",
         "status": "진입 후보",
         "reasons": [
-          "Entry Quality 32 < 50이나 moneyFlow 89, confidence HIGH, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
+          "Entry Quality 31 < 50이나 moneyFlow 89, confidence MEDIUM, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
         ],
         "rescueType": "STRONG_MONEY_FLOW"
       },
       "marketContext": {
         "marketRegime": "위험회피",
         "candidateEnvironment": "제한적",
-        "reason": "전체 시장은 위험회피 / 후보는 당일 음봉 또는 약세 / Entry Quality 32 < 50이나 moneyFlow 89, confidence HIGH, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
+        "reason": "전체 시장은 위험회피 / 후보는 당일 음봉 또는 약세 / Entry Quality 31 < 50이나 moneyFlow 89, confidence MEDIUM, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
       },
       "linkedNarrative": "소프트웨어 실적/AI 수익화",
       "narrativeStatus": "약화",
-      "narrativeScore": 45,
+      "narrativeScore": 43,
       "relatedEtfs": [
         "IGV",
         "AIQ",
@@ -4358,11 +4358,11 @@
         "summary": "1개 감점 리스크로 총 -4점 반영."
       },
       "reasonConfidence": "HIGH",
-      "reasonConfidenceExplanation": "직접 촉매: Yahoo Finance RSS / general_market / under_24h - Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate” 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.",
-      "directCatalyst": "직접 촉매: Yahoo Finance RSS / general_market / under_24h - Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
+      "reasonConfidenceExplanation": "직접 촉매: Yahoo Finance RSS / general_market / under_6h - Micron Technology vs. Western Digital: Which Stock Is a Better Buy? 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.",
+      "directCatalyst": "직접 촉매: Yahoo Finance RSS / general_market / under_6h - Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
       "candidateNewsSummary": {
         "ticker": "WDC",
-        "checkedAt": "2026-12-17T03:03:10.120Z",
+        "checkedAt": "2026-12-18T01:58:56.904Z",
         "status": "PARTIAL",
         "source": "MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS",
         "sourceStatuses": [
@@ -4403,95 +4403,87 @@
             ]
           }
         ],
-        "lastPublishedAt": "2026-12-16T23:27:00.000Z",
+        "lastPublishedAt": "2026-12-18T01:08:00.000Z",
         "freshnessStatus": "FRESH",
         "trendTone": "긍정 우위",
-        "directnessLabel": "종목 직접 뉴스 확인",
-        "headline": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-        "directCatalyst": {
-          "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-          "source": "Yahoo Finance RSS",
-          "publishedAt": "2026-12-15T15:25:00.000Z",
-          "eventType": "earnings",
-          "direction": "positive",
-          "freshnessBucket": "under_72h",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-shares-plummet-55-152500729.html?.tsrc=rss"
-        },
+        "directnessLabel": "섹터/테마 뉴스 중심",
+        "headline": "Nike&#x2019;s earnings test Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest",
+        "directCatalyst": null,
         "items": [
           {
-            "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-            "summary": "WDC's 55.4% fall contrasts with rising earnings estimates and AI storage demand. Can growth outweigh valuation and technology risks?",
+            "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
+            "summary": "Key TakeawaysMicron CEO Sanjay Mehrotra said on Dec. 1 that the company’s newest customer agreements run to 2031 and beyond, after many of its first 26 ran five years.",
             "koreanSummary": {
-              "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-              "content": "Western Digital Corporation 관련 기사는 Western Digital Shares Plummet 55% in 6 Months: Time to Buy? 이슈를 다루며, 주가 변동률 +55.40%, 동반 비교 수치 +55.00%를 핵심 내용으로 봅니다.",
-              "implication": "Western Digital Corporation의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.",
-              "check": "거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세"
+              "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
+              "content": "Western Digital Corporation 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Key TakeawaysMicron CEO Sanjay Mehrotra said on Dec.입니다.",
+              "implication": "M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.",
+              "check": "M&A의 금액, 기간, 실적 반영 시점"
             },
             "source": "Yahoo Finance RSS",
-            "publishedAt": "2026-12-15T15:25:00.000Z",
-            "eventType": "earnings",
-            "directness": "direct_ticker",
+            "publishedAt": "2026-12-17T16:42:37.000Z",
+            "eventType": "mna",
+            "directness": "sector_theme",
             "direction": "positive",
-            "freshnessBucket": "under_72h",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-shares-plummet-55-152500729.html?.tsrc=rss"
+            "freshnessBucket": "under_24h",
+            "url": "https://www.tikr.com/blog/new-supply-deals-run-to-2031-and-beyond-says-microns-ceo-western-digital-is-hearing-2031-too?ref=yahoofinance&tlnk=yf-261217-7r9hgcjr&.tsrc=rss"
           },
           {
-            "title": "Western Digital Corporation (WDC) Is a Trending Stock: Facts to Know Before Betting on It",
-            "summary": "Recently, Zacks.com users have been paying close attention to Western Digital (WDC). This makes it worthwhile to examine what the stock has in store.",
+            "title": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+            "summary": "Micron and Western Digital both ride the AI data center buildout, but their revenue engines look very different.",
             "koreanSummary": {
-              "title": "Western Digital Corporation (WDC) Is a Trending Stock: Facts to Know Before Betting on It",
-              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Recently, Zacks.com users have been paying close attention to Western Digital (WDC).입니다.",
-              "implication": "단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "title": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Micron and Western Digital both ride the AI data center buildout, but their revenue engines look very different.입니다.",
+              "implication": "단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
               "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             "source": "Yahoo Finance RSS",
-            "publishedAt": "2026-12-16T13:00:04.000Z",
+            "publishedAt": "2026-12-18T01:01:36.000Z",
             "eventType": "general_market",
-            "directness": "direct_ticker",
-            "direction": "neutral",
-            "freshnessBucket": "under_24h",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-corporation-wdc-trending-130004565.html?.tsrc=rss"
+            "directness": "sector_theme",
+            "direction": "positive",
+            "freshnessBucket": "under_6h",
+            "url": "https://www.fool.com/coverage/better-buy/2026/12/17/micron-technology-vs-western-digital-which-stock-is-a-better-buy/?.tsrc=rss"
           },
           {
-            "title": "Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
-            "summary": "Key TakeawaysWestern Digital shares jumped 7% after Chinese state media said President Trump and Xi Jinping agreed to cooperate in the chip sector. Seagate, Sandisk and AMD rose too, so most of the jump looks like the whole chip group rallying on a vague headline.",
+            "title": "Should You Wait To Buy Western Digital Stock?",
+            "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
             "koreanSummary": {
-              "title": "Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
-              "content": "Western Digital Corporation 관련 기사는 Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate” 이슈를 다루며, 주가 변동률 +7.00%를 핵심 내용으로 봅니다.",
-              "implication": "Western Digital Corporation의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.",
-              "check": "거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세"
+              "title": "Should You Wait To Buy Western Digital Stock?",
+              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.입니다.",
+              "implication": "단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             "source": "Yahoo Finance RSS",
-            "publishedAt": "2026-12-16T17:00:02.000Z",
+            "publishedAt": "2026-12-17T12:00:34.000Z",
             "eventType": "general_market",
             "directness": "sector_theme",
             "direction": "positive",
             "freshnessBucket": "under_24h",
-            "url": "https://www.tikr.com/blog/western-digital-soars-7-on-trump-xi-chip-talks-beijing-says-us-will-cooperate?ref=yahoofinance&tlnk=yf-261216-mj2jr4fx&.tsrc=rss"
+            "url": "https://www.trefis.com/stock/wdc/articles/635819/should-you-wait-to-buy-western-digital-stock/2026-12-17?.tsrc=rss"
           }
         ],
         "koreanSummary": {
           "title": "최근 뉴스/동향 한국어 요약",
-          "overview": "종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 \"Western Digital Shares Plummet 55% in 6 Months: Time to Buy?\"입니다.",
-          "directLine": "Western Digital Corporation에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 \"Western Digital Shares Plummet 55% in 6 Months: Time to Buy?\"이며, 실적 재료로 봅니다.",
+          "overview": "섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 \"Nike&#x2019;s earnings test Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest\"입니다.",
+          "directLine": "Western Digital Corporation에 대해 강한 직접 촉매는 확인되지 않았습니다.",
           "bullets": [
             {
-              "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-              "content": "Western Digital Corporation 관련 기사는 Western Digital Shares Plummet 55% in 6 Months: Time to Buy? 이슈를 다루며, 주가 변동률 +55.40%, 동반 비교 수치 +55.00%를 핵심 내용으로 봅니다.",
-              "implication": "Western Digital Corporation의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.",
-              "check": "거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세"
+              "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
+              "content": "Western Digital Corporation 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Key TakeawaysMicron CEO Sanjay Mehrotra said on Dec.입니다.",
+              "implication": "M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.",
+              "check": "M&A의 금액, 기간, 실적 반영 시점"
             },
             {
-              "title": "Western Digital Corporation (WDC) Is a Trending Stock: Facts to Know Before Betting on It",
-              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Recently, Zacks.com users have been paying close attention to Western Digital (WDC).입니다.",
-              "implication": "단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "title": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Micron and Western Digital both ride the AI data center buildout, but their revenue engines look very different.입니다.",
+              "implication": "단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
               "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             {
-              "title": "Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
-              "content": "Western Digital Corporation 관련 기사는 Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate” 이슈를 다루며, 주가 변동률 +7.00%를 핵심 내용으로 봅니다.",
-              "implication": "Western Digital Corporation의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.",
-              "check": "거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세"
+              "title": "Should You Wait To Buy Western Digital Stock?",
+              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.입니다.",
+              "implication": "단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             }
           ],
           "tradingImplication": "매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다."
@@ -4501,7 +4493,7 @@
           "SEC EDGAR RSS: no matching RSS items",
           "Finnhub API: FINNHUB_API_KEY not configured"
         ],
-        "oneLine": "종목 직접 뉴스 확인, 흐름은 긍정 우위. 핵심 확인 뉴스: Western Digital Shares Plummet 55% in 6 Months: Time to Buy?"
+        "oneLine": "섹터/테마 뉴스 중심, 흐름은 긍정 우위. 핵심 확인 뉴스: Nike&#x2019;s earnings test Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest"
       },
       "tieBreakerReason": "최종 원점수 94, 리스크 패널티 -4, 5일 수익률 +10.37%, 상대 거래량 1.19배 순으로 정렬",
       "entryQualityScore": 0,
@@ -4563,14 +4555,14 @@
         "watchItems": [],
         "summary": "직접 감점된 주요 리스크는 없지만 관찰 리스크는 계속 확인해야 한다."
       },
-      "reasonConfidence": "HIGH",
-      "reasonConfidenceExplanation": "직접 촉매: Yahoo Finance RSS / offering / under_24h / mixed - Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth? 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.",
-      "directCatalyst": "직접 촉매: Yahoo Finance RSS / offering / under_24h / mixed - Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?",
+      "reasonConfidence": "MEDIUM",
+      "reasonConfidenceExplanation": "직접 촉매 부재 때문에 HIGH가 아니라 MEDIUM으로 제한했다.",
+      "directCatalyst": "",
       "candidateNewsSummary": {
         "ticker": "SHOP",
-        "checkedAt": "2026-12-17T03:03:10.104Z",
+        "checkedAt": "2026-12-18T01:58:56.552Z",
         "status": "PARTIAL",
-        "source": "MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS",
+        "source": "MarketWatch RSS, Federal Reserve RSS, Yahoo Finance RSS",
         "sourceStatuses": [
           {
             "source": "Yahoo Finance RSS",
@@ -4609,7 +4601,7 @@
             ]
           }
         ],
-        "lastPublishedAt": "2026-12-16T23:27:00.000Z",
+        "lastPublishedAt": "2026-12-18T01:08:00.000Z",
         "freshnessStatus": "FRESH",
         "trendTone": "긍정 우위",
         "directnessLabel": "종목 직접 뉴스 확인",
@@ -4620,7 +4612,7 @@
           "publishedAt": "2026-12-16T16:08:00.000Z",
           "eventType": "offering",
           "direction": "mixed",
-          "freshnessBucket": "under_24h",
+          "freshnessBucket": "under_72h",
           "url": "https://finance.yahoo.com/markets/stocks/articles/shopifys-shop-pay-gains-momentum-160800890.html?.tsrc=rss"
         },
         "items": [
@@ -4638,7 +4630,7 @@
             "eventType": "offering",
             "directness": "direct_ticker",
             "direction": "mixed",
-            "freshnessBucket": "under_24h",
+            "freshnessBucket": "under_72h",
             "url": "https://finance.yahoo.com/markets/stocks/articles/shopifys-shop-pay-gains-momentum-160800890.html?.tsrc=rss"
           },
           {
@@ -4659,21 +4651,21 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-stronger-expected-financial-153317914.html?.tsrc=rss"
           },
           {
-            "title": "Shopify (SHOP) Rolls Out 25 International Storefronts For Shopify Plus",
-            "summary": "Shopify (NasdaqGS:SHOP) has introduced new international commerce tools for Shopify Plus clients focused on multi-market and B2B selling. The rollout includes expansion stores for separate country or regional storefronts and support for up to 25 custom headless storefronts. Shopify Plus users gain access to unlimited B2B catalogs, along with centralized controls for pricing, currencies, tax compliance, and localized content. These Shopify Plus international upgrades reshape how larger brands...",
+            "title": "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
+            "summary": "Shopify (SHOP) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
             "koreanSummary": {
-              "title": "Shopify (SHOP) Rolls Out 25 International Storefronts For Shopify Plus",
-              "content": "Shopify Inc. 관련 애널리스트 상향 뉴스입니다. 기사 스니펫상 핵심 내용은 Shopify (NasdaqGS:SHOP) has introduced new international commerce tools for Shopify Plus clients focused on multi-market and B2B selling.입니다.",
-              "implication": "애널리스트 상향은 단기 수급에 우호적일 수 있으나, 목표가 변화가 이미 주가에 반영됐는지 확인해야 합니다.",
-              "check": "상향 기관, 목표가 변화폭, 같은 섹터 동반 반응"
+              "title": "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
+              "content": "Shopify Inc. 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Shopify (SHOP) has received quite a bit of attention from Zacks.com users lately.입니다.",
+              "implication": "단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             "source": "Yahoo Finance RSS",
-            "publishedAt": "2026-12-15T00:15:30.000Z",
-            "eventType": "analyst_upgrade",
+            "publishedAt": "2026-12-15T13:00:07.000Z",
+            "eventType": "general_market",
             "directness": "direct_ticker",
-            "direction": "positive",
+            "direction": "neutral",
             "freshnessBucket": "under_72h",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-rolls-25-international-001530206.html?.tsrc=rss"
+            "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-shopify-inc-130007297.html?.tsrc=rss"
           }
         ],
         "koreanSummary": {
@@ -4694,10 +4686,10 @@
               "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             {
-              "title": "Shopify (SHOP) Rolls Out 25 International Storefronts For Shopify Plus",
-              "content": "Shopify Inc. 관련 애널리스트 상향 뉴스입니다. 기사 스니펫상 핵심 내용은 Shopify (NasdaqGS:SHOP) has introduced new international commerce tools for Shopify Plus clients focused on multi-market and B2B selling.입니다.",
-              "implication": "애널리스트 상향은 단기 수급에 우호적일 수 있으나, 목표가 변화가 이미 주가에 반영됐는지 확인해야 합니다.",
-              "check": "상향 기관, 목표가 변화폭, 같은 섹터 동반 반응"
+              "title": "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
+              "content": "Shopify Inc. 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Shopify (SHOP) has received quite a bit of attention from Zacks.com users lately.입니다.",
+              "implication": "단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             }
           ],
           "tradingImplication": "매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다."
@@ -4710,9 +4702,9 @@
         "oneLine": "종목 직접 뉴스 확인, 흐름은 긍정 우위. 핵심 확인 뉴스: Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?"
       },
       "tieBreakerReason": "최종 원점수 89, 리스크 패널티 0, 5일 수익률 +9.20%, 상대 거래량 1.91배 순으로 정렬",
-      "entryQualityScore": 32,
+      "entryQualityScore": 31,
       "entryQualityLabel": "낮음",
-      "trendStrengthIndex": 25,
+      "trendStrengthIndex": 23,
       "trendStateLabel": "잠복",
       "trendDecisionLine": "테마 확산도가 낮아 개별 종목 이벤트성 흐름일 수 있다.",
       "exhaustionRisk": 32,
@@ -4725,18 +4717,18 @@
         "label": "자금흐름 예외 조건부",
         "status": "진입 후보",
         "reasons": [
-          "Entry Quality 32 < 50이나 moneyFlow 89, confidence HIGH, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
+          "Entry Quality 31 < 50이나 moneyFlow 89, confidence MEDIUM, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
         ],
         "rescueType": "STRONG_MONEY_FLOW"
       },
       "marketContext": {
         "marketRegime": "위험회피",
         "candidateEnvironment": "제한적",
-        "reason": "전체 시장은 위험회피 / 후보는 당일 음봉 또는 약세 / Entry Quality 32 < 50이나 moneyFlow 89, confidence HIGH, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
+        "reason": "전체 시장은 위험회피 / 후보는 당일 음봉 또는 약세 / Entry Quality 31 < 50이나 moneyFlow 89, confidence MEDIUM, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
       },
       "linkedNarrative": "소프트웨어 실적/AI 수익화",
       "narrativeStatus": "약화",
-      "narrativeScore": 45,
+      "narrativeScore": 43,
       "relatedEtfs": [
         "IGV",
         "AIQ",
@@ -4776,11 +4768,11 @@
         "summary": "1개 감점 리스크로 총 -4점 반영."
       },
       "reasonConfidence": "HIGH",
-      "reasonConfidenceExplanation": "직접 촉매: Yahoo Finance RSS / general_market / under_24h - Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate” 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.",
-      "directCatalyst": "직접 촉매: Yahoo Finance RSS / general_market / under_24h - Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
+      "reasonConfidenceExplanation": "직접 촉매: Yahoo Finance RSS / general_market / under_6h - Micron Technology vs. Western Digital: Which Stock Is a Better Buy? 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.",
+      "directCatalyst": "직접 촉매: Yahoo Finance RSS / general_market / under_6h - Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
       "candidateNewsSummary": {
         "ticker": "WDC",
-        "checkedAt": "2026-12-17T03:03:10.120Z",
+        "checkedAt": "2026-12-18T01:58:56.904Z",
         "status": "PARTIAL",
         "source": "MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS",
         "sourceStatuses": [
@@ -4821,95 +4813,87 @@
             ]
           }
         ],
-        "lastPublishedAt": "2026-12-16T23:27:00.000Z",
+        "lastPublishedAt": "2026-12-18T01:08:00.000Z",
         "freshnessStatus": "FRESH",
         "trendTone": "긍정 우위",
-        "directnessLabel": "종목 직접 뉴스 확인",
-        "headline": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-        "directCatalyst": {
-          "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-          "source": "Yahoo Finance RSS",
-          "publishedAt": "2026-12-15T15:25:00.000Z",
-          "eventType": "earnings",
-          "direction": "positive",
-          "freshnessBucket": "under_72h",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-shares-plummet-55-152500729.html?.tsrc=rss"
-        },
+        "directnessLabel": "섹터/테마 뉴스 중심",
+        "headline": "Nike&#x2019;s earnings test Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest",
+        "directCatalyst": null,
         "items": [
           {
-            "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-            "summary": "WDC's 55.4% fall contrasts with rising earnings estimates and AI storage demand. Can growth outweigh valuation and technology risks?",
+            "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
+            "summary": "Key TakeawaysMicron CEO Sanjay Mehrotra said on Dec. 1 that the company’s newest customer agreements run to 2031 and beyond, after many of its first 26 ran five years.",
             "koreanSummary": {
-              "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-              "content": "Western Digital Corporation 관련 기사는 Western Digital Shares Plummet 55% in 6 Months: Time to Buy? 이슈를 다루며, 주가 변동률 +55.40%, 동반 비교 수치 +55.00%를 핵심 내용으로 봅니다.",
-              "implication": "Western Digital Corporation의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.",
-              "check": "거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세"
+              "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
+              "content": "Western Digital Corporation 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Key TakeawaysMicron CEO Sanjay Mehrotra said on Dec.입니다.",
+              "implication": "M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.",
+              "check": "M&A의 금액, 기간, 실적 반영 시점"
             },
             "source": "Yahoo Finance RSS",
-            "publishedAt": "2026-12-15T15:25:00.000Z",
-            "eventType": "earnings",
-            "directness": "direct_ticker",
+            "publishedAt": "2026-12-17T16:42:37.000Z",
+            "eventType": "mna",
+            "directness": "sector_theme",
             "direction": "positive",
-            "freshnessBucket": "under_72h",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-shares-plummet-55-152500729.html?.tsrc=rss"
+            "freshnessBucket": "under_24h",
+            "url": "https://www.tikr.com/blog/new-supply-deals-run-to-2031-and-beyond-says-microns-ceo-western-digital-is-hearing-2031-too?ref=yahoofinance&tlnk=yf-261217-7r9hgcjr&.tsrc=rss"
           },
           {
-            "title": "Western Digital Corporation (WDC) Is a Trending Stock: Facts to Know Before Betting on It",
-            "summary": "Recently, Zacks.com users have been paying close attention to Western Digital (WDC). This makes it worthwhile to examine what the stock has in store.",
+            "title": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+            "summary": "Micron and Western Digital both ride the AI data center buildout, but their revenue engines look very different.",
             "koreanSummary": {
-              "title": "Western Digital Corporation (WDC) Is a Trending Stock: Facts to Know Before Betting on It",
-              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Recently, Zacks.com users have been paying close attention to Western Digital (WDC).입니다.",
-              "implication": "단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "title": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Micron and Western Digital both ride the AI data center buildout, but their revenue engines look very different.입니다.",
+              "implication": "단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
               "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             "source": "Yahoo Finance RSS",
-            "publishedAt": "2026-12-16T13:00:04.000Z",
+            "publishedAt": "2026-12-18T01:01:36.000Z",
             "eventType": "general_market",
-            "directness": "direct_ticker",
-            "direction": "neutral",
-            "freshnessBucket": "under_24h",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-corporation-wdc-trending-130004565.html?.tsrc=rss"
+            "directness": "sector_theme",
+            "direction": "positive",
+            "freshnessBucket": "under_6h",
+            "url": "https://www.fool.com/coverage/better-buy/2026/12/17/micron-technology-vs-western-digital-which-stock-is-a-better-buy/?.tsrc=rss"
           },
           {
-            "title": "Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
-            "summary": "Key TakeawaysWestern Digital shares jumped 7% after Chinese state media said President Trump and Xi Jinping agreed to cooperate in the chip sector. Seagate, Sandisk and AMD rose too, so most of the jump looks like the whole chip group rallying on a vague headline.",
+            "title": "Should You Wait To Buy Western Digital Stock?",
+            "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
             "koreanSummary": {
-              "title": "Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
-              "content": "Western Digital Corporation 관련 기사는 Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate” 이슈를 다루며, 주가 변동률 +7.00%를 핵심 내용으로 봅니다.",
-              "implication": "Western Digital Corporation의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.",
-              "check": "거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세"
+              "title": "Should You Wait To Buy Western Digital Stock?",
+              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.입니다.",
+              "implication": "단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             "source": "Yahoo Finance RSS",
-            "publishedAt": "2026-12-16T17:00:02.000Z",
+            "publishedAt": "2026-12-17T12:00:34.000Z",
             "eventType": "general_market",
             "directness": "sector_theme",
             "direction": "positive",
             "freshnessBucket": "under_24h",
-            "url": "https://www.tikr.com/blog/western-digital-soars-7-on-trump-xi-chip-talks-beijing-says-us-will-cooperate?ref=yahoofinance&tlnk=yf-261216-mj2jr4fx&.tsrc=rss"
+            "url": "https://www.trefis.com/stock/wdc/articles/635819/should-you-wait-to-buy-western-digital-stock/2026-12-17?.tsrc=rss"
           }
         ],
         "koreanSummary": {
           "title": "최근 뉴스/동향 한국어 요약",
-          "overview": "종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 \"Western Digital Shares Plummet 55% in 6 Months: Time to Buy?\"입니다.",
-          "directLine": "Western Digital Corporation에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 \"Western Digital Shares Plummet 55% in 6 Months: Time to Buy?\"이며, 실적 재료로 봅니다.",
+          "overview": "섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 \"Nike&#x2019;s earnings test Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest\"입니다.",
+          "directLine": "Western Digital Corporation에 대해 강한 직접 촉매는 확인되지 않았습니다.",
           "bullets": [
             {
-              "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-              "content": "Western Digital Corporation 관련 기사는 Western Digital Shares Plummet 55% in 6 Months: Time to Buy? 이슈를 다루며, 주가 변동률 +55.40%, 동반 비교 수치 +55.00%를 핵심 내용으로 봅니다.",
-              "implication": "Western Digital Corporation의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.",
-              "check": "거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세"
+              "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
+              "content": "Western Digital Corporation 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Key TakeawaysMicron CEO Sanjay Mehrotra said on Dec.입니다.",
+              "implication": "M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.",
+              "check": "M&A의 금액, 기간, 실적 반영 시점"
             },
             {
-              "title": "Western Digital Corporation (WDC) Is a Trending Stock: Facts to Know Before Betting on It",
-              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Recently, Zacks.com users have been paying close attention to Western Digital (WDC).입니다.",
-              "implication": "단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "title": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Micron and Western Digital both ride the AI data center buildout, but their revenue engines look very different.입니다.",
+              "implication": "단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
               "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             {
-              "title": "Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
-              "content": "Western Digital Corporation 관련 기사는 Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate” 이슈를 다루며, 주가 변동률 +7.00%를 핵심 내용으로 봅니다.",
-              "implication": "Western Digital Corporation의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.",
-              "check": "거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세"
+              "title": "Should You Wait To Buy Western Digital Stock?",
+              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.입니다.",
+              "implication": "단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             }
           ],
           "tradingImplication": "매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다."
@@ -4919,7 +4903,7 @@
           "SEC EDGAR RSS: no matching RSS items",
           "Finnhub API: FINNHUB_API_KEY not configured"
         ],
-        "oneLine": "종목 직접 뉴스 확인, 흐름은 긍정 우위. 핵심 확인 뉴스: Western Digital Shares Plummet 55% in 6 Months: Time to Buy?"
+        "oneLine": "섹터/테마 뉴스 중심, 흐름은 긍정 우위. 핵심 확인 뉴스: Nike&#x2019;s earnings test Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest"
       },
       "tieBreakerReason": "최종 원점수 94, 리스크 패널티 -4, 5일 수익률 +10.37%, 상대 거래량 1.19배 순으로 정렬",
       "entryQualityScore": 0,
@@ -4982,14 +4966,14 @@
         "watchItems": [],
         "summary": "직접 감점된 주요 리스크는 없지만 관찰 리스크는 계속 확인해야 한다."
       },
-      "reasonConfidence": "HIGH",
-      "reasonConfidenceExplanation": "직접 촉매: Yahoo Finance RSS / offering / under_24h / mixed - Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth? 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.",
-      "directCatalyst": "직접 촉매: Yahoo Finance RSS / offering / under_24h / mixed - Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?",
+      "reasonConfidence": "MEDIUM",
+      "reasonConfidenceExplanation": "직접 촉매 부재 때문에 HIGH가 아니라 MEDIUM으로 제한했다.",
+      "directCatalyst": "",
       "candidateNewsSummary": {
         "ticker": "SHOP",
-        "checkedAt": "2026-12-17T03:03:10.104Z",
+        "checkedAt": "2026-12-18T01:58:56.552Z",
         "status": "PARTIAL",
-        "source": "MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS",
+        "source": "MarketWatch RSS, Federal Reserve RSS, Yahoo Finance RSS",
         "sourceStatuses": [
           {
             "source": "Yahoo Finance RSS",
@@ -5028,7 +5012,7 @@
             ]
           }
         ],
-        "lastPublishedAt": "2026-12-16T23:27:00.000Z",
+        "lastPublishedAt": "2026-12-18T01:08:00.000Z",
         "freshnessStatus": "FRESH",
         "trendTone": "긍정 우위",
         "directnessLabel": "종목 직접 뉴스 확인",
@@ -5039,7 +5023,7 @@
           "publishedAt": "2026-12-16T16:08:00.000Z",
           "eventType": "offering",
           "direction": "mixed",
-          "freshnessBucket": "under_24h",
+          "freshnessBucket": "under_72h",
           "url": "https://finance.yahoo.com/markets/stocks/articles/shopifys-shop-pay-gains-momentum-160800890.html?.tsrc=rss"
         },
         "items": [
@@ -5057,7 +5041,7 @@
             "eventType": "offering",
             "directness": "direct_ticker",
             "direction": "mixed",
-            "freshnessBucket": "under_24h",
+            "freshnessBucket": "under_72h",
             "url": "https://finance.yahoo.com/markets/stocks/articles/shopifys-shop-pay-gains-momentum-160800890.html?.tsrc=rss"
           },
           {
@@ -5078,21 +5062,21 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-stronger-expected-financial-153317914.html?.tsrc=rss"
           },
           {
-            "title": "Shopify (SHOP) Rolls Out 25 International Storefronts For Shopify Plus",
-            "summary": "Shopify (NasdaqGS:SHOP) has introduced new international commerce tools for Shopify Plus clients focused on multi-market and B2B selling. The rollout includes expansion stores for separate country or regional storefronts and support for up to 25 custom headless storefronts. Shopify Plus users gain access to unlimited B2B catalogs, along with centralized controls for pricing, currencies, tax compliance, and localized content. These Shopify Plus international upgrades reshape how larger brands...",
+            "title": "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
+            "summary": "Shopify (SHOP) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
             "koreanSummary": {
-              "title": "Shopify (SHOP) Rolls Out 25 International Storefronts For Shopify Plus",
-              "content": "Shopify Inc. 관련 애널리스트 상향 뉴스입니다. 기사 스니펫상 핵심 내용은 Shopify (NasdaqGS:SHOP) has introduced new international commerce tools for Shopify Plus clients focused on multi-market and B2B selling.입니다.",
-              "implication": "애널리스트 상향은 단기 수급에 우호적일 수 있으나, 목표가 변화가 이미 주가에 반영됐는지 확인해야 합니다.",
-              "check": "상향 기관, 목표가 변화폭, 같은 섹터 동반 반응"
+              "title": "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
+              "content": "Shopify Inc. 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Shopify (SHOP) has received quite a bit of attention from Zacks.com users lately.입니다.",
+              "implication": "단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             "source": "Yahoo Finance RSS",
-            "publishedAt": "2026-12-15T00:15:30.000Z",
-            "eventType": "analyst_upgrade",
+            "publishedAt": "2026-12-15T13:00:07.000Z",
+            "eventType": "general_market",
             "directness": "direct_ticker",
-            "direction": "positive",
+            "direction": "neutral",
             "freshnessBucket": "under_72h",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-rolls-25-international-001530206.html?.tsrc=rss"
+            "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-shopify-inc-130007297.html?.tsrc=rss"
           }
         ],
         "koreanSummary": {
@@ -5113,10 +5097,10 @@
               "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             {
-              "title": "Shopify (SHOP) Rolls Out 25 International Storefronts For Shopify Plus",
-              "content": "Shopify Inc. 관련 애널리스트 상향 뉴스입니다. 기사 스니펫상 핵심 내용은 Shopify (NasdaqGS:SHOP) has introduced new international commerce tools for Shopify Plus clients focused on multi-market and B2B selling.입니다.",
-              "implication": "애널리스트 상향은 단기 수급에 우호적일 수 있으나, 목표가 변화가 이미 주가에 반영됐는지 확인해야 합니다.",
-              "check": "상향 기관, 목표가 변화폭, 같은 섹터 동반 반응"
+              "title": "Investors Heavily Search Shopify Inc. (SHOP): Here is What You Need to Know",
+              "content": "Shopify Inc. 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Shopify (SHOP) has received quite a bit of attention from Zacks.com users lately.입니다.",
+              "implication": "단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             }
           ],
           "tradingImplication": "매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다."
@@ -5129,9 +5113,9 @@
         "oneLine": "종목 직접 뉴스 확인, 흐름은 긍정 우위. 핵심 확인 뉴스: Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?"
       },
       "tieBreakerReason": "최종 원점수 89, 리스크 패널티 0, 5일 수익률 +9.20%, 상대 거래량 1.91배 순으로 정렬",
-      "entryQualityScore": 32,
+      "entryQualityScore": 31,
       "entryQualityLabel": "낮음",
-      "trendStrengthIndex": 25,
+      "trendStrengthIndex": 23,
       "trendStateLabel": "잠복",
       "trendDecisionLine": "테마 확산도가 낮아 개별 종목 이벤트성 흐름일 수 있다.",
       "exhaustionRisk": 32,
@@ -5144,18 +5128,18 @@
         "label": "자금흐름 예외 조건부",
         "status": "진입 후보",
         "reasons": [
-          "Entry Quality 32 < 50이나 moneyFlow 89, confidence HIGH, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
+          "Entry Quality 31 < 50이나 moneyFlow 89, confidence MEDIUM, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
         ],
         "rescueType": "STRONG_MONEY_FLOW"
       },
       "marketContext": {
         "marketRegime": "위험회피",
         "candidateEnvironment": "제한적",
-        "reason": "전체 시장은 위험회피 / 후보는 당일 음봉 또는 약세 / Entry Quality 32 < 50이나 moneyFlow 89, confidence HIGH, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
+        "reason": "전체 시장은 위험회피 / 후보는 당일 음봉 또는 약세 / Entry Quality 31 < 50이나 moneyFlow 89, confidence MEDIUM, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
       },
       "linkedNarrative": "소프트웨어 실적/AI 수익화",
       "narrativeStatus": "약화",
-      "narrativeScore": 45,
+      "narrativeScore": 43,
       "relatedEtfs": [
         "IGV",
         "AIQ",
@@ -5195,11 +5179,11 @@
         "summary": "1개 감점 리스크로 총 -4점 반영."
       },
       "reasonConfidence": "HIGH",
-      "reasonConfidenceExplanation": "직접 촉매: Yahoo Finance RSS / general_market / under_24h - Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate” 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.",
-      "directCatalyst": "직접 촉매: Yahoo Finance RSS / general_market / under_24h - Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
+      "reasonConfidenceExplanation": "직접 촉매: Yahoo Finance RSS / general_market / under_6h - Micron Technology vs. Western Digital: Which Stock Is a Better Buy? 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.",
+      "directCatalyst": "직접 촉매: Yahoo Finance RSS / general_market / under_6h - Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
       "candidateNewsSummary": {
         "ticker": "WDC",
-        "checkedAt": "2026-12-17T03:03:10.120Z",
+        "checkedAt": "2026-12-18T01:58:56.904Z",
         "status": "PARTIAL",
         "source": "MarketWatch RSS, Yahoo Finance RSS, Federal Reserve RSS",
         "sourceStatuses": [
@@ -5240,95 +5224,87 @@
             ]
           }
         ],
-        "lastPublishedAt": "2026-12-16T23:27:00.000Z",
+        "lastPublishedAt": "2026-12-18T01:08:00.000Z",
         "freshnessStatus": "FRESH",
         "trendTone": "긍정 우위",
-        "directnessLabel": "종목 직접 뉴스 확인",
-        "headline": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-        "directCatalyst": {
-          "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-          "source": "Yahoo Finance RSS",
-          "publishedAt": "2026-12-15T15:25:00.000Z",
-          "eventType": "earnings",
-          "direction": "positive",
-          "freshnessBucket": "under_72h",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-shares-plummet-55-152500729.html?.tsrc=rss"
-        },
+        "directnessLabel": "섹터/테마 뉴스 중심",
+        "headline": "Nike&#x2019;s earnings test Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest",
+        "directCatalyst": null,
         "items": [
           {
-            "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-            "summary": "WDC's 55.4% fall contrasts with rising earnings estimates and AI storage demand. Can growth outweigh valuation and technology risks?",
+            "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
+            "summary": "Key TakeawaysMicron CEO Sanjay Mehrotra said on Dec. 1 that the company’s newest customer agreements run to 2031 and beyond, after many of its first 26 ran five years.",
             "koreanSummary": {
-              "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-              "content": "Western Digital Corporation 관련 기사는 Western Digital Shares Plummet 55% in 6 Months: Time to Buy? 이슈를 다루며, 주가 변동률 +55.40%, 동반 비교 수치 +55.00%를 핵심 내용으로 봅니다.",
-              "implication": "Western Digital Corporation의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.",
-              "check": "거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세"
+              "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
+              "content": "Western Digital Corporation 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Key TakeawaysMicron CEO Sanjay Mehrotra said on Dec.입니다.",
+              "implication": "M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.",
+              "check": "M&A의 금액, 기간, 실적 반영 시점"
             },
             "source": "Yahoo Finance RSS",
-            "publishedAt": "2026-12-15T15:25:00.000Z",
-            "eventType": "earnings",
-            "directness": "direct_ticker",
+            "publishedAt": "2026-12-17T16:42:37.000Z",
+            "eventType": "mna",
+            "directness": "sector_theme",
             "direction": "positive",
-            "freshnessBucket": "under_72h",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-shares-plummet-55-152500729.html?.tsrc=rss"
+            "freshnessBucket": "under_24h",
+            "url": "https://www.tikr.com/blog/new-supply-deals-run-to-2031-and-beyond-says-microns-ceo-western-digital-is-hearing-2031-too?ref=yahoofinance&tlnk=yf-261217-7r9hgcjr&.tsrc=rss"
           },
           {
-            "title": "Western Digital Corporation (WDC) Is a Trending Stock: Facts to Know Before Betting on It",
-            "summary": "Recently, Zacks.com users have been paying close attention to Western Digital (WDC). This makes it worthwhile to examine what the stock has in store.",
+            "title": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+            "summary": "Micron and Western Digital both ride the AI data center buildout, but their revenue engines look very different.",
             "koreanSummary": {
-              "title": "Western Digital Corporation (WDC) Is a Trending Stock: Facts to Know Before Betting on It",
-              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Recently, Zacks.com users have been paying close attention to Western Digital (WDC).입니다.",
-              "implication": "단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "title": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Micron and Western Digital both ride the AI data center buildout, but their revenue engines look very different.입니다.",
+              "implication": "단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
               "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             "source": "Yahoo Finance RSS",
-            "publishedAt": "2026-12-16T13:00:04.000Z",
+            "publishedAt": "2026-12-18T01:01:36.000Z",
             "eventType": "general_market",
-            "directness": "direct_ticker",
-            "direction": "neutral",
-            "freshnessBucket": "under_24h",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-corporation-wdc-trending-130004565.html?.tsrc=rss"
+            "directness": "sector_theme",
+            "direction": "positive",
+            "freshnessBucket": "under_6h",
+            "url": "https://www.fool.com/coverage/better-buy/2026/12/17/micron-technology-vs-western-digital-which-stock-is-a-better-buy/?.tsrc=rss"
           },
           {
-            "title": "Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
-            "summary": "Key TakeawaysWestern Digital shares jumped 7% after Chinese state media said President Trump and Xi Jinping agreed to cooperate in the chip sector. Seagate, Sandisk and AMD rose too, so most of the jump looks like the whole chip group rallying on a vague headline.",
+            "title": "Should You Wait To Buy Western Digital Stock?",
+            "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
             "koreanSummary": {
-              "title": "Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
-              "content": "Western Digital Corporation 관련 기사는 Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate” 이슈를 다루며, 주가 변동률 +7.00%를 핵심 내용으로 봅니다.",
-              "implication": "Western Digital Corporation의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.",
-              "check": "거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세"
+              "title": "Should You Wait To Buy Western Digital Stock?",
+              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.입니다.",
+              "implication": "단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             "source": "Yahoo Finance RSS",
-            "publishedAt": "2026-12-16T17:00:02.000Z",
+            "publishedAt": "2026-12-17T12:00:34.000Z",
             "eventType": "general_market",
             "directness": "sector_theme",
             "direction": "positive",
             "freshnessBucket": "under_24h",
-            "url": "https://www.tikr.com/blog/western-digital-soars-7-on-trump-xi-chip-talks-beijing-says-us-will-cooperate?ref=yahoofinance&tlnk=yf-261216-mj2jr4fx&.tsrc=rss"
+            "url": "https://www.trefis.com/stock/wdc/articles/635819/should-you-wait-to-buy-western-digital-stock/2026-12-17?.tsrc=rss"
           }
         ],
         "koreanSummary": {
           "title": "최근 뉴스/동향 한국어 요약",
-          "overview": "종목 직접 뉴스 확인 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 \"Western Digital Shares Plummet 55% in 6 Months: Time to Buy?\"입니다.",
-          "directLine": "Western Digital Corporation에 대해 직접 촉매로 분류된 뉴스가 확인됐습니다. 핵심은 \"Western Digital Shares Plummet 55% in 6 Months: Time to Buy?\"이며, 실적 재료로 봅니다.",
+          "overview": "섹터/테마 뉴스 중심 상태이며 뉴스 흐름은 긍정 우위입니다. 후보 선정 후 재확인한 핵심 이슈는 \"Nike&#x2019;s earnings test Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest\"입니다.",
+          "directLine": "Western Digital Corporation에 대해 강한 직접 촉매는 확인되지 않았습니다.",
           "bullets": [
             {
-              "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-              "content": "Western Digital Corporation 관련 기사는 Western Digital Shares Plummet 55% in 6 Months: Time to Buy? 이슈를 다루며, 주가 변동률 +55.40%, 동반 비교 수치 +55.00%를 핵심 내용으로 봅니다.",
-              "implication": "Western Digital Corporation의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.",
-              "check": "거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세"
+              "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
+              "content": "Western Digital Corporation 관련 M&A 뉴스입니다. 기사 스니펫상 핵심 내용은 Key TakeawaysMicron CEO Sanjay Mehrotra said on Dec.입니다.",
+              "implication": "M&A 재료는 실적 가시성이나 밸류에이션 기대에 영향을 줄 수 있어 규모와 일정 확인이 중요합니다.",
+              "check": "M&A의 금액, 기간, 실적 반영 시점"
             },
             {
-              "title": "Western Digital Corporation (WDC) Is a Trending Stock: Facts to Know Before Betting on It",
-              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Recently, Zacks.com users have been paying close attention to Western Digital (WDC).입니다.",
-              "implication": "단기 중립 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "title": "Micron Technology vs. Western Digital: Which Stock Is a Better Buy?",
+              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Micron and Western Digital both ride the AI data center buildout, but their revenue engines look very different.입니다.",
+              "implication": "단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
               "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             },
             {
-              "title": "Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
-              "content": "Western Digital Corporation 관련 기사는 Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate” 이슈를 다루며, 주가 변동률 +7.00%를 핵심 내용으로 봅니다.",
-              "implication": "Western Digital Corporation의 당일 상대강도 확인에는 도움이 되지만, 실적/가이던스 같은 새 펀더멘털 변화로 보기는 어렵습니다.",
-              "check": "거래량 동반 여부, 장중 고점 유지, 관련 ETF 동반 강세"
+              "title": "Should You Wait To Buy Western Digital Stock?",
+              "content": "Western Digital Corporation 관련 시장 일반 뉴스입니다. 기사 스니펫상 핵심 내용은 Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.입니다.",
+              "implication": "단기 긍정 뉴스 흐름으로 볼 수 있지만, 단독 매수 근거보다는 가격·거래량 조건을 확인하는 보조 근거로 사용합니다.",
+              "check": "원문 수치, 후속 보도, 가격이 진입 조건을 지키는지"
             }
           ],
           "tradingImplication": "매매 관점에서는 뉴스 자체보다 가격이 진입 조건을 지키는지, 거래량이 동반되는지, 그리고 뉴스가 이미 주가에 반영됐는지를 우선 확인해야 합니다."
@@ -5338,7 +5314,7 @@
           "SEC EDGAR RSS: no matching RSS items",
           "Finnhub API: FINNHUB_API_KEY not configured"
         ],
-        "oneLine": "종목 직접 뉴스 확인, 흐름은 긍정 우위. 핵심 확인 뉴스: Western Digital Shares Plummet 55% in 6 Months: Time to Buy?"
+        "oneLine": "섹터/테마 뉴스 중심, 흐름은 긍정 우위. 핵심 확인 뉴스: Nike&#x2019;s earnings test Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest"
       },
       "tieBreakerReason": "최종 원점수 94, 리스크 패널티 -4, 5일 수익률 +10.37%, 상대 거래량 1.19배 순으로 정렬",
       "entryQualityScore": 0,
@@ -5402,8 +5378,8 @@
         "summary": "직접 감점된 주요 리스크는 없지만 관찰 리스크는 계속 확인해야 한다."
       },
       "reasonConfidence": "HIGH",
-      "reasonConfidenceExplanation": "직접 촉매: Yahoo Finance RSS / analyst_upgrade / under_6h / mixed - Broadcom (AVGO) Stock Fair Value Edges Lower As Analysts Weigh AI Strength And Valuation 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.",
-      "directCatalyst": "직접 촉매: Yahoo Finance RSS / analyst_upgrade / under_6h / mixed - Broadcom (AVGO) Stock Fair Value Edges Lower As Analysts Weigh AI Strength And Valuation",
+      "reasonConfidenceExplanation": "직접 촉매: Yahoo Finance RSS / general_market / under_6h / positive - If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire? 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.",
+      "directCatalyst": "직접 촉매: Yahoo Finance RSS / general_market / under_6h / positive - If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
       "tieBreakerReason": "최종 원점수 84, 리스크 패널티 0, 5일 수익률 +14.01%, 상대 거래량 1.13배 순으로 정렬",
       "entryQualityScore": 41,
       "entryQualityLabel": "관찰",
@@ -5475,8 +5451,8 @@
       },
       "reasonConfidence": "LOW",
       "reasonConfidenceExplanation": "가격/거래량이 약하거나 핵심 보조 근거가 부족해 LOW로 분류했다.",
-      "directCatalyst": "직접 촉매: CNBC Markets RSS / general_market / under_6h - U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-      "tieBreakerReason": "최종 원점수 27, 리스크 패널티 -4, 5일 수익률 -1.62%, 상대 거래량 0.95배 순으로 정렬",
+      "directCatalyst": "직접 촉매: CNBC Markets RSS / general_market / under_6h - Micron&apos;s beat-and-raise wasn&apos;t enough. What&apos;s hitting the stock and how we feel about it",
+      "tieBreakerReason": "최종 원점수 27, 리스크 패널티 -4, 5일 수익률 -1.62%, 상대 거래량 0.96배 순으로 정렬",
       "entryQualityScore": 3,
       "entryQualityLabel": "낮음",
       "trendStrengthIndex": 25,
@@ -5484,7 +5460,7 @@
       "trendDecisionLine": "시장 위험선호가 약해 시장 환경 비우호 구간이다.",
       "exhaustionRisk": 0,
       "exhaustionRiskLabel": "낮음",
-      "relativeVolume": 0.95,
+      "relativeVolume": 0.96,
       "marketDataStatus": "ok",
       "entryCondition": "상대 거래량 1.0배 회복 후 관찰",
       "invalidationCondition": "거래량 회복 실패",
@@ -5493,14 +5469,14 @@
         "status": "관찰",
         "reasons": [
           "Entry Quality 3 < 40",
-          "RVOL 0.95x < 1.00x"
+          "RVOL 0.96x < 1.00x"
         ],
         "rescueType": null
       },
       "marketContext": {
         "marketRegime": "위험회피",
         "candidateEnvironment": "관찰",
-        "reason": "전체 시장은 위험회피 / Entry Quality 3 < 40 / RVOL 0.95x < 1.00x"
+        "reason": "전체 시장은 위험회피 / Entry Quality 3 < 40 / RVOL 0.96x < 1.00x"
       },
       "linkedNarrative": "AI 인프라 재가속",
       "narrativeStatus": "약화",
@@ -5541,8 +5517,8 @@
       },
       "reasonConfidence": "LOW",
       "reasonConfidenceExplanation": "가격/거래량이 약하거나 핵심 보조 근거가 부족해 LOW로 분류했다.",
-      "directCatalyst": "직접 촉매: CNBC Markets RSS / general_market / under_6h - U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-      "tieBreakerReason": "최종 원점수 17, 리스크 패널티 -4, 5일 수익률 +0.95%, 상대 거래량 0.95배 순으로 정렬",
+      "directCatalyst": "직접 촉매: CNBC Markets RSS / general_market / under_6h - Micron&apos;s beat-and-raise wasn&apos;t enough. What&apos;s hitting the stock and how we feel about it",
+      "tieBreakerReason": "최종 원점수 17, 리스크 패널티 -4, 5일 수익률 +0.95%, 상대 거래량 0.96배 순으로 정렬",
       "entryQualityScore": 4,
       "entryQualityLabel": "낮음",
       "trendStrengthIndex": 36,
@@ -5550,7 +5526,7 @@
       "trendDecisionLine": "시장 위험선호가 약해 시장 환경 비우호 구간이다.",
       "exhaustionRisk": 9,
       "exhaustionRiskLabel": "낮음",
-      "relativeVolume": 0.95,
+      "relativeVolume": 0.96,
       "marketDataStatus": "ok",
       "entryCondition": "상대 거래량 1.0배 회복 후 관찰",
       "invalidationCondition": "거래량 회복 실패",
@@ -5559,14 +5535,14 @@
         "status": "관찰",
         "reasons": [
           "Entry Quality 4 < 40",
-          "RVOL 0.95x < 1.00x"
+          "RVOL 0.96x < 1.00x"
         ],
         "rescueType": null
       },
       "marketContext": {
         "marketRegime": "위험회피",
         "candidateEnvironment": "관찰",
-        "reason": "전체 시장은 위험회피 / Entry Quality 4 < 40 / RVOL 0.95x < 1.00x"
+        "reason": "전체 시장은 위험회피 / Entry Quality 4 < 40 / RVOL 0.96x < 1.00x"
       },
       "linkedNarrative": "반도체 설계/공급망 재가속",
       "narrativeStatus": "약화",
@@ -5599,11 +5575,11 @@
       },
       "reasonConfidence": "LOW",
       "reasonConfidenceExplanation": "가격/거래량이 약하거나 핵심 보조 근거가 부족해 LOW로 분류했다.",
-      "directCatalyst": "직접 촉매: CNBC Markets RSS / general_market / under_6h - U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "directCatalyst": "직접 촉매: CNBC Markets RSS / general_market / under_6h - Micron&apos;s beat-and-raise wasn&apos;t enough. What&apos;s hitting the stock and how we feel about it",
       "tieBreakerReason": "최종 원점수 10, 리스크 패널티 0, 5일 수익률 -3.29%, 상대 거래량 0.63배 순으로 정렬",
-      "entryQualityScore": 4,
+      "entryQualityScore": 3,
       "entryQualityLabel": "낮음",
-      "trendStrengthIndex": 25,
+      "trendStrengthIndex": 23,
       "trendStateLabel": "잠복",
       "trendDecisionLine": "테마 확산도가 낮아 개별 종목 이벤트성 흐름일 수 있다.",
       "exhaustionRisk": 32,
@@ -5616,7 +5592,7 @@
         "label": "거래량 확인 전 관찰",
         "status": "관찰",
         "reasons": [
-          "Entry Quality 4 < 40",
+          "Entry Quality 3 < 40",
           "RVOL 0.63x < 1.00x"
         ],
         "rescueType": null
@@ -5624,11 +5600,11 @@
       "marketContext": {
         "marketRegime": "위험회피",
         "candidateEnvironment": "관찰",
-        "reason": "전체 시장은 위험회피 / Entry Quality 4 < 40 / RVOL 0.63x < 1.00x"
+        "reason": "전체 시장은 위험회피 / Entry Quality 3 < 40 / RVOL 0.63x < 1.00x"
       },
       "linkedNarrative": "소프트웨어 실적/AI 수익화",
       "narrativeStatus": "약화",
-      "narrativeScore": 45,
+      "narrativeScore": 43,
       "relatedEtfs": [],
       "closePriceAtRecommendation": 97.9,
       "recommendationDate": "2026-12-16"
@@ -5665,11 +5641,11 @@
       },
       "reasonConfidence": "LOW",
       "reasonConfidenceExplanation": "가격/거래량이 약하거나 핵심 보조 근거가 부족해 LOW로 분류했다.",
-      "directCatalyst": "직접 촉매: CNBC Markets RSS / general_market / under_6h - U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "directCatalyst": "직접 촉매: MarketWatch RSS / earnings / under_6h - Micron&#x2019;s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
       "tieBreakerReason": "최종 원점수 0, 리스크 패널티 -5, 5일 수익률 -1.38%, 상대 거래량 0.99배 순으로 정렬",
       "entryQualityScore": 0,
       "entryQualityLabel": "낮음",
-      "trendStrengthIndex": 25,
+      "trendStrengthIndex": 23,
       "trendStateLabel": "잠복",
       "trendDecisionLine": "테마 확산도가 낮아 개별 종목 이벤트성 흐름일 수 있다.",
       "exhaustionRisk": 32,
@@ -5695,7 +5671,7 @@
       },
       "linkedNarrative": "소프트웨어 실적/AI 수익화",
       "narrativeStatus": "약화",
-      "narrativeScore": 45,
+      "narrativeScore": 43,
       "relatedEtfs": [],
       "closePriceAtRecommendation": 55.75,
       "recommendationDate": "2026-12-16"
@@ -5724,7 +5700,7 @@
       },
       "reasonConfidence": "LOW",
       "reasonConfidenceExplanation": "가격/거래량이 약하거나 핵심 보조 근거가 부족해 LOW로 분류했다.",
-      "directCatalyst": "직접 촉매: CNBC Markets RSS / general_market / under_6h - U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "directCatalyst": "직접 촉매: CNBC Markets RSS / general_market / under_6h - Micron&apos;s beat-and-raise wasn&apos;t enough. What&apos;s hitting the stock and how we feel about it",
       "tieBreakerReason": "최종 원점수 48, 리스크 패널티 0, 5일 수익률 -0.99%, 상대 거래량 0.96배 순으로 정렬",
       "entryQualityScore": 22,
       "entryQualityLabel": "낮음",
@@ -5785,13 +5761,13 @@
       "watchItems": [],
       "summary": "직접 감점된 주요 리스크는 없지만 관찰 리스크는 계속 확인해야 한다."
     },
-    "reasonConfidence": "HIGH",
-    "reasonConfidenceExplanation": "직접 촉매: Yahoo Finance RSS / offering / under_24h / mixed - Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth? 가격/거래량, 관련 ETF 동반 강세, 유동성 근거가 함께 확인되어 HIGH로 분류했다.",
-    "directCatalyst": "직접 촉매: Yahoo Finance RSS / offering / under_24h / mixed - Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?",
+    "reasonConfidence": "MEDIUM",
+    "reasonConfidenceExplanation": "직접 촉매 부재 때문에 HIGH가 아니라 MEDIUM으로 제한했다.",
+    "directCatalyst": "",
     "tieBreakerReason": "최종 원점수 89, 리스크 패널티 0, 5일 수익률 +9.20%, 상대 거래량 1.91배 순으로 정렬",
-    "entryQualityScore": 32,
+    "entryQualityScore": 31,
     "entryQualityLabel": "낮음",
-    "trendStrengthIndex": 25,
+    "trendStrengthIndex": 23,
     "trendStateLabel": "잠복",
     "trendDecisionLine": "테마 확산도가 낮아 개별 종목 이벤트성 흐름일 수 있다.",
     "exhaustionRisk": 32,
@@ -5804,18 +5780,18 @@
       "label": "자금흐름 예외 조건부",
       "status": "진입 후보",
       "reasons": [
-        "Entry Quality 32 < 50이나 moneyFlow 89, confidence HIGH, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
+        "Entry Quality 31 < 50이나 moneyFlow 89, confidence MEDIUM, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
       ],
       "rescueType": "STRONG_MONEY_FLOW"
     },
     "marketContext": {
       "marketRegime": "위험회피",
       "candidateEnvironment": "제한적",
-      "reason": "전체 시장은 위험회피 / 후보는 당일 음봉 또는 약세 / Entry Quality 32 < 50이나 moneyFlow 89, confidence HIGH, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
+      "reason": "전체 시장은 위험회피 / 후보는 당일 음봉 또는 약세 / Entry Quality 31 < 50이나 moneyFlow 89, confidence MEDIUM, RVOL 1.91x로 강한 자금흐름 예외 조건 충족"
     },
     "linkedNarrative": "소프트웨어 실적/AI 수익화",
     "narrativeStatus": "약화",
-    "narrativeScore": 45,
+    "narrativeScore": 43,
     "relatedEtfs": [
       "IGV",
       "AIQ",
@@ -5826,17 +5802,17 @@
   },
   "dataReliability": {
     "priceVolumeStatus": "PARTIAL",
-    "priceVolumeFreshOkCount": 164,
-    "priceVolumeStaleFallbackCount": 1,
+    "priceVolumeFreshOkCount": 165,
+    "priceVolumeStaleFallbackCount": 0,
     "priceVolumeExpiredFallbackCount": 0,
     "priceVolumeMissingCount": 2,
-    "priceAsOfDate": "2026-12-16",
-    "priceAsOfLabel": "2026-12-16 US regular close",
-    "reportGeneratedAtKST": "2026-12-17 12:03",
+    "priceAsOfDate": "2026-12-17",
+    "priceAsOfLabel": "2026-12-17 US regular close",
+    "reportGeneratedAtKST": "2026-12-18 10:58",
     "newsStatus": "PARTIAL",
-    "newsFetchedAt": "2026-12-17T03:03:09.973Z",
-    "newsLastUpdatedAt": "2026-12-17T03:03:09.973Z",
-    "latestNewsPublishedAt": "2026-12-17T02:50:00.000Z",
+    "newsFetchedAt": "2026-12-18T01:58:56.265Z",
+    "newsLastUpdatedAt": "2026-12-18T01:58:56.265Z",
+    "latestNewsPublishedAt": "2026-12-18T01:48:52.000Z",
     "newsFreshnessStatus": "FRESH",
     "newsSources": "Yahoo Finance RSS, MarketWatch RSS, CNBC Markets RSS, SEC EDGAR RSS, Federal Reserve RSS, Finnhub API",
     "newsSourceStatus": "Yahoo Finance RSS CONNECTED, MarketWatch RSS CONNECTED, CNBC Markets RSS PARTIAL, SEC EDGAR RSS PARTIAL, Federal Reserve RSS CONNECTED, Finnhub API DISABLED",
@@ -5849,23 +5825,22 @@
     "analysisReliability": "LOW",
     "executionReliability": "LOW",
     "reliabilityNotes": [
-      "가격/거래량 stale fallback 1개 사용",
       "테마 확산 판단 제한",
       "거래대금 유동성 낮음 또는 확인 불가",
       "프리/애프터마켓 확인 불가"
     ],
     "providers": "yfinance, Yahoo Finance RSS, MarketWatch RSS, CNBC Markets RSS, SEC EDGAR RSS, Federal Reserve RSS, Finnhub API, config fallback sample, price-volume dollar-volume fallback",
-    "recommendationSession": "2026-12-16 US regular session",
+    "recommendationSession": "2026-12-17 US regular session",
     "grade": "LOW",
     "warning": "이 리포트는 투자판단 보조용이며, REAL_TEST 모드에서는 일부 데이터가 누락되거나 지연될 수 있다. 실제 주문 전 현재가, 뉴스, 프리마켓/정규장 거래량을 별도 확인해야 한다."
   },
   "todayDecision": {
-    "label": "조건부 진입",
+    "label": "매매 보류",
     "screeningUnavailable": false,
     "entryReadyCount": 0,
     "conditionalCount": 2,
-    "watchCount": 76,
-    "banCount": 77,
+    "watchCount": 75,
+    "banCount": 78,
     "actionCandidateCount": 2,
     "mainLimiters": [
       "Entry Quality < 40",
@@ -5880,7 +5855,7 @@
     "items": [
       {
         "label": "RVOL < 1.00x",
-        "count": 75
+        "count": 74
       },
       {
         "label": "거래대금 유동성 낮음",
