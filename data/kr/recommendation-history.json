@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T02:15:21.983Z",
+  "updatedAt": "2026-12-21T02:01:34.361Z",
   "description": "DailyTradingThesisAgent recommendation tracking history. STOCK tracks first regular session; ETF tracks one-week theme/swing window.",
   "items": [
     {
@@ -20,11 +20,11 @@
       "trackingSessionDate": "2026-12-18",
       "trackingStatus": "complete",
       "intradayHighAfterRecommendation": 422000,
-      "trackingClose": 418500,
+      "trackingClose": 412000,
       "highReturnPct": 0.84,
-      "closeReturnPct": 0,
-      "resultLabel": "추적 대기",
-      "resultComment": "아직 추적 거래일 데이터가 완성되지 않음 (일봉 기준)"
+      "closeReturnPct": -1.55,
+      "resultLabel": "실패",
+      "resultComment": "추천 이후 의미 있는 장중 기회가 부족하고 종가도 약함 (일봉 기준)"
     },
     {
       "reportDate": "2026-12-17",
@@ -4000,9 +4000,9 @@
       "trackingEndDate": "2026-06-26",
       "trackingStatus": "complete",
       "weeklyHigh": 150735,
-      "latestClose": 80540,
+      "latestClose": 80565,
       "weeklyHighReturnPct": 2.6,
-      "latestCloseReturnPct": -45.18,
+      "latestCloseReturnPct": -45.16,
       "resultLabel": "단기 고점 후 반납",
       "resultComment": "1주 내 상승 기회는 있었지만 현재가는 반납"
     },
